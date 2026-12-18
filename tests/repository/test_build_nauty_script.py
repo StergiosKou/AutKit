@@ -39,6 +39,23 @@ def _native_nauty_cflags() -> str:
     return f"-O3 -DNDEBUG -fPIC {flags}".rstrip()
 
 
+@cache
+def _portable_arch_flags(target: str | None = None) -> str:
+    """The portable baseline `native_arch_flags.sh --portable` gives `target`, by default the host compiler's."""
+    env = {k: v for k, v in os.environ.items() if k != "AUTKIT_COMPILER_TARGET"}
+    if target is not None:
+        env["AUTKIT_COMPILER_TARGET"] = target
+    return subprocess.run(
+        ["bash", str(ROOT / "scripts" / "native_arch_flags.sh"), "--portable", shutil.which("cc") or "cc"],
+        cwd=ROOT,
+        env=env,
+        check=True,
+        capture_output=True,
+        text=True,
+        timeout=30,
+    ).stdout.strip()
+
+
 def _valid_nauty_stub_source(wordsize: int) -> str:
     return textwrap.dedent(
         f"""\
@@ -75,7 +92,10 @@ def _write_stamp(
         return hashlib.sha256(path.read_bytes()).hexdigest()
 
     if requested_flags is None:
-        requested_flags = "-O3 -DNDEBUG -fPIC" if mode in {"portable", "portable-custom"} else _native_nauty_cflags()
+        if mode in {"portable", "portable-custom"}:
+            requested_flags = f"-O3 -DNDEBUG -fPIC {_portable_arch_flags()}".rstrip()
+        else:
+            requested_flags = _native_nauty_cflags()
     lines = (
         "schema=autkit-nauty-artifacts-v4",
         f"mode={mode}",
@@ -277,20 +297,28 @@ def test_auto_mode_builds_no_unverified_nauty_directory(tmp_path: Path, dirname:
 
 @pytest.mark.slow
 @pytest.mark.parametrize(
-    ("portable", "expected_mode", "expected_flags"),
+    ("portable", "target"),
     [
-        (False, "native", None),
-        (True, "portable", "-O3 -DNDEBUG -fPIC"),
+        (False, None),
+        (True, "x86_64-linux-gnu"),
+        (True, "arm64-apple-darwin24.6.0"),
+        (True, "aarch64-linux-gnu"),
+        (True, "riscv64-linux-gnu"),
     ],
 )
 def test_source_mode_uses_effective_flags_and_stages_requested_wordsize(
     tmp_path: Path,
     portable: bool,
-    expected_mode: str,
-    expected_flags: str | None,
+    target: str | None,
 ) -> None:
-    if expected_flags is None:
-        expected_flags = _native_nauty_cflags()
+    if portable:
+        expected_mode = "portable"
+        arch = _portable_arch_flags(str(target))
+        expected_flags = f"-O3 -DNDEBUG -fPIC {arch}".rstrip()
+        # nauty keeps hardware popcount on the x86-64-v2 baseline and on Apple arm64 only.
+        keeps_popcnt = bool({"-march=x86-64-v2", "-mpopcnt"} & set(arch.split())) or "-apple-" in str(target)
+    else:
+        expected_mode, expected_flags = "native", _native_nauty_cflags()
     td_path = tmp_path
     source = td_path / "nauty"
     prefix = td_path / "local"
@@ -342,6 +370,9 @@ def test_source_mode_uses_effective_flags_and_stages_requested_wordsize(
     env = {**os.environ, "NAUTY_WORDSIZE": "64"}
     env.pop("NAUTY_CFLAGS", None)
     env.pop("NAUTY_PORTABLE", None)
+    env.pop("AUTKIT_COMPILER_TARGET", None)
+    if target is not None:
+        env["AUTKIT_COMPILER_TARGET"] = target
     proc = _run(command, env=env)
 
     combined = proc.stdout + proc.stderr
@@ -351,7 +382,7 @@ def test_source_mode_uses_effective_flags_and_stages_requested_wordsize(
     assert f"CFLAGS={expected_flags}" in configured_args
     if portable:
         assert "--enable-generic" in configured_args
-        assert "--disable-popcnt" in configured_args
+        assert ("--disable-popcnt" in configured_args) is not keeps_popcnt
     else:
         assert "--enable-generic" not in configured_args
         assert "--disable-popcnt" not in configured_args

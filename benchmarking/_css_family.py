@@ -64,13 +64,19 @@ def timed_calls(code: tuple, options: dict[str, Any], *, repeats: int, timeout: 
 
     Timings cover the full API call; the time is the median over the repeats.
     Stop at the first non-ok result. Return median seconds, status, order,
-    scope, stop reason and error text. Return the last result only if all
-    repeats succeed with the same order; differing orders give status
-    `inconsistent`.
+    scope, stop reason and error text. Repeats whose codeword search finished
+    must agree on the order; differing orders give status `inconsistent`. A
+    search cut off by its budget may find less of the group, so a repeat with
+    stop `timeout` is left out of that check: the lane then reports stop
+    `timeout` and the largest group found, and the error text lists differing
+    orders.
     """
     times: list[float] = []
+    finished: set[int] = set()  # orders of the repeats whose search finished
     orders: set[int] = set()
+    cut = False
     result: dict[str, Any] | None = None
+    kept: tuple[dict[str, Any], dict[str, Any]] | None = None  # the largest group found, with its summary
     try:
         warm_up(code[0].shape[1], **options, timeout_sec=timeout)
         for _ in range(repeats):
@@ -80,6 +86,12 @@ def timed_calls(code: tuple, options: dict[str, Any], *, repeats: int, timeout: 
             if summary["status"] != "ok":
                 break
             orders.add(summary["order"])
+            if summary["low_weight_stop"] == "timeout":
+                cut = True
+            else:
+                finished.add(summary["order"])
+            if kept is None or summary["order"] >= kept[1]["order"]:
+                kept = (result, summary)
     except Exception as exc:  # noqa: BLE001 - keep failed routes in the table
         error = {
             "status": "error",
@@ -91,8 +103,11 @@ def timed_calls(code: tuple, options: dict[str, Any], *, repeats: int, timeout: 
         }
         return {**error, "stop": None, "result": None}
     assert result is not None
-    status = "inconsistent" if summary["status"] == "ok" and len(orders) > 1 else summary["status"]
-    error = f"orders over the repeats: {sorted(orders)}" if status == "inconsistent" else result.get("error", "")
+    if summary["status"] == "ok":
+        assert kept is not None
+        result, summary = kept
+    status = "inconsistent" if summary["status"] == "ok" and len(finished) > 1 else summary["status"]
+    error = f"orders over the repeats: {sorted(orders)}" if len(orders) > 1 else result.get("error", "")
     return {
         "status": status,
         "order": summary["order"] if status == "ok" else None,
@@ -100,7 +115,7 @@ def timed_calls(code: tuple, options: dict[str, Any], *, repeats: int, timeout: 
         "certificate_scope": summary["certificate_scope"] if status == "ok" else None,
         "sec": median(times),
         "error": error,
-        "stop": summary["low_weight_stop"],
+        "stop": "timeout" if cut and status == "ok" else summary["low_weight_stop"],
         "result": result if status == "ok" else None,
     }
 

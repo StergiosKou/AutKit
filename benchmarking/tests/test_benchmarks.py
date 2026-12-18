@@ -269,6 +269,33 @@ def test_css_family_requires_a_group_order(monkeypatch) -> None:
     assert "invalid group order" in cell["status"] and cell["order"] is None and cell["result"] is None
 
 
+@pytest.mark.parametrize(
+    ("stops", "status", "order", "stop"),
+    [
+        # Searches cut off by their budget may find less of the group: the lane keeps the largest group found.
+        (["timeout", "timeout", "timeout"], "ok", 2160, "timeout"),
+        (["saturated", "timeout", "saturated"], "ok", 2160, "timeout"),
+        # Searches that finished must agree.
+        (["saturated", "saturated", "timeout"], "inconsistent", None, "timeout"),
+    ],
+)
+def test_css_family_compares_only_finished_searches(monkeypatch, stops, status, order, stop) -> None:
+    from benchmarking import _css_family
+
+    orders = iter([2160, 1, 2160])
+    stop_iter = iter(stops)
+
+    def fake_timed(*_args, **_kwargs):
+        result = {"status": "ok", "automorphisms": {"order_int": next(orders)}}
+        return result | {"raw": {"low_weight_stop_reason": next(stop_iter)}}, 0.01
+
+    monkeypatch.setattr(_css_family, "warm_up", lambda *_, **__: None)
+    monkeypatch.setattr(_css_family, "timed", fake_timed)
+    cell = _css_family.timed_calls((np.zeros((1, 2)),), {}, repeats=3, timeout=1)
+    assert (cell["status"], cell["order"], cell["stop"]) == (status, order, stop)
+    assert cell["error"] == "orders over the repeats: [1, 2160]"
+
+
 def test_qecc_k0_no_timer_isolated(tmp_path) -> None:
     """The [[n,0]] tables with no call timer, one process per code: n5k0 matches Magma, a code past its kill is
     recorded as did-not-finish (not a failure), and the selection must not mix isolation with in-process extras."""

@@ -38,6 +38,11 @@ fi
 NAUTY_NATIVE_ARCH_FLAGS="$(
   bash "${ROOT_DIR}/scripts/native_arch_flags.sh" "${CC:-cc}"
 )"
+# The redistributable baseline the rest of a portable build uses: x86-64-v2 on
+# x86-64, no flags elsewhere.
+NAUTY_PORTABLE_ARCH_FLAGS="$(
+  bash "${ROOT_DIR}/scripts/native_arch_flags.sh" --portable "${CC:-cc}"
+)"
 PREFIX="${PREFIX:-${ROOT_DIR}/third_party/local}"
 SRC_ROOT="${SRC_ROOT:-${ROOT_DIR}/third_party/src}"
 JOBS="${JOBS:-}"
@@ -184,7 +189,7 @@ if [[ "${NAUTY_CFLAGS_EXPLICIT}" == "1" ]]; then
     NAUTY_BUILD_MODE_EFFECTIVE="custom"
   fi
 elif [[ "${NAUTY_PORTABLE}" == "1" ]]; then
-  NAUTY_CFLAGS_EFFECTIVE="-O3 -DNDEBUG -fPIC"
+  NAUTY_CFLAGS_EFFECTIVE="-O3 -DNDEBUG -fPIC${NAUTY_PORTABLE_ARCH_FLAGS:+ ${NAUTY_PORTABLE_ARCH_FLAGS}}"
   NAUTY_BUILD_MODE_EFFECTIVE="portable"
 else
   NAUTY_CFLAGS_EFFECTIVE="-O3 -DNDEBUG -fPIC${NAUTY_NATIVE_ARCH_FLAGS:+ ${NAUTY_NATIVE_ARCH_FLAGS}}"
@@ -194,15 +199,29 @@ fi
 if [[ "${NAUTY_PORTABLE}" == "1" ]]; then
   # Nauty's configure independently probes the build host and appends
   # -mpopcnt/-march=native through MORECFLAGS unless those probes are disabled.
-  # Always pass --enable-generic so -march=native is never injected; omit
-  # --disable-popcnt only when portable CFLAGS explicitly guarantee POPCNT
-  # (such as the x86-64-v2 baseline or -mpopcnt).
+  # Always pass --enable-generic so -march=native is never injected. Omit
+  # --disable-popcnt where the baseline makes hardware popcount pay: portable
+  # CFLAGS that guarantee POPCNT (the x86-64-v2 baseline or -mpopcnt), and
+  # Apple arm64, whose default target is tuned for Apple cores and runs dense
+  # nauty about three times faster with it. Generic arm64 keeps nauty's table
+  # lookup, which measured faster than the armv8-a popcount sequence on
+  # Neoverse cores. AUTKIT_COMPILER_TARGET overrides -dumpmachine, as in
+  # native_arch_flags.sh.
+  nauty_target="${AUTKIT_COMPILER_TARGET:-}"
+  if [[ -z "${nauty_target}" ]]; then
+    read -r -a nauty_cc_argv <<< "${CC:-cc}"
+    nauty_target="$("${nauty_cc_argv[@]}" -dumpmachine 2>/dev/null || true)"
+  fi
+  nauty_target="$(printf '%s' "${nauty_target}" | tr '[:upper:]' '[:lower:]')"
   case " ${NAUTY_CFLAGS_EFFECTIVE} " in
     *" -march=x86-64-v2 "*|*" -mpopcnt "*)
       NAUTY_CONFIGURE_MODE_ARGS=(--enable-generic)
       ;;
     *)
-      NAUTY_CONFIGURE_MODE_ARGS=(--enable-generic --disable-popcnt)
+      case "${nauty_target}" in
+        arm64-apple-*|aarch64-apple-*) NAUTY_CONFIGURE_MODE_ARGS=(--enable-generic) ;;
+        *) NAUTY_CONFIGURE_MODE_ARGS=(--enable-generic --disable-popcnt) ;;
+      esac
       ;;
   esac
 fi
