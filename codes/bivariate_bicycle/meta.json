@@ -1,0 +1,148 @@
+{
+ "description": "Bivariate bicycle CSS codes.",
+ "source": "CSS matrices H_X = [A|B], H_Z = [B^T|A^T] built from the (l, m, A, B) parameter records of examples/bivariate_bicycle.py in m-webster/codeDistancePYPI examples at commit a4afe9c09bbf5790da9ecc05b65c5b62343979ad (MIT, see codes/NOTICE.md)",
+ "licence": "MIT (codeDistancePYPI)",
+ "aut_order_source": "aut_order is the order returned by an AutKit find_code_automorphisms run of this kind: full = certified full code group (group_scope full-code-group), uncertified = order of the validated group an uncertified search returned, a lower bound that divides the full order",
+ "cases": {
+  "n72_k12": {
+   "kind": "css",
+   "n": 72,
+   "k": 12,
+   "aut_order": 864,
+   "aut_order_scope": "full"
+  },
+  "n90_k8": {
+   "kind": "css",
+   "n": 90,
+   "k": 8,
+   "aut_order": 360,
+   "aut_order_scope": "full"
+  },
+  "n108_k8": {
+   "kind": "css",
+   "n": 108,
+   "k": 8,
+   "aut_order": 216,
+   "aut_order_scope": "full"
+  },
+  "n144_k12": {
+   "kind": "css",
+   "n": 144,
+   "k": 12,
+   "aut_order": 288,
+   "aut_order_scope": "full"
+  },
+  "n216_k8": {
+   "kind": "css",
+   "n": 216,
+   "k": 8,
+   "aut_order": 23328,
+   "aut_order_scope": "uncertified"
+  },
+  "n288_k12": {
+   "kind": "css",
+   "n": 288,
+   "k": 12,
+   "aut_order": 1728,
+   "aut_order_scope": "uncertified"
+  },
+  "n360_k12": {
+   "kind": "css",
+   "n": 360,
+   "k": 12,
+   "aut_order": 720,
+   "aut_order_scope": "uncertified"
+  },
+  "n576_k8": {
+   "kind": "css",
+   "n": 576,
+   "k": 8,
+   "aut_order": 576,
+   "aut_order_scope": "uncertified"
+  },
+  "n648_k4": {
+   "kind": "css",
+   "n": 648,
+   "k": 4,
+   "aut_order": 648,
+   "aut_order_scope": "uncertified"
+  },
+  "n756_k16": {
+   "kind": "css",
+   "n": 756,
+   "k": 16,
+   "aut_order": 756,
+   "aut_order_scope": "uncertified"
+  },
+  "n864_k4": {
+   "kind": "css",
+   "n": 864,
+   "k": 4,
+   "aut_order": 864,
+   "aut_order_scope": "uncertified"
+  },
+  "n1080_k4": {
+   "kind": "css",
+   "n": 1080,
+   "k": 4,
+   "aut_order": 1080,
+   "aut_order_scope": "uncertified"
+  },
+  "n1152_k4": {
+   "kind": "css",
+   "n": 1152,
+   "k": 4,
+   "aut_order": 1152,
+   "aut_order_scope": "uncertified"
+  },
+  "n1296_k4": {
+   "kind": "css",
+   "n": 1296,
+   "k": 4,
+   "aut_order": 1296,
+   "aut_order_scope": "uncertified"
+  },
+  "n1728_k4": {
+   "kind": "css",
+   "n": 1728,
+   "k": 4,
+   "aut_order": 1728,
+   "aut_order_scope": "uncertified"
+  },
+  "n2016_k8": {
+   "kind": "css",
+   "n": 2016,
+   "k": 8,
+   "aut_order": 2032128,
+   "aut_order_scope": "uncertified"
+  },
+  "n2160_k8": {
+   "kind": "css",
+   "n": 2160,
+   "k": 8,
+   "aut_order": 2160,
+   "aut_order_scope": "uncertified"
+  },
+  "n2520_k8": {
+   "kind": "css",
+   "n": 2520,
+   "k": 8,
+   "aut_order": 3175200,
+   "aut_order_scope": "uncertified"
+  },
+  "n2592_k8": {
+   "kind": "css",
+   "n": 2592,
+   "k": 8,
+   "aut_order": 3359232,
+   "aut_order_scope": "uncertified"
+  },
+  "n3024_k4": {
+   "kind": "css",
+   "n": 3024,
+   "k": 4,
+   "aut_order": 3024,
+   "aut_order_scope": "uncertified"
+  }
+ }
+}

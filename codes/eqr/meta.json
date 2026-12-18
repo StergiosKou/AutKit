@@ -1,0 +1,23 @@
+{
+ "description": "Extended quadratic-residue codes: the [24,12,8] extended Golay code (|Aut| = |M24|) and the [42,21,10] extended QR code (|Aut| = |PSL(2,41)|).",
+ "source": "standard constructions; parity checks converted from repository .alist files",
+ "licence": "repository MIT licence",
+ "cases": {
+  "n24_k12_d8": {
+   "kind": "classical",
+   "n": 24,
+   "k": 12,
+   "d": 8,
+   "aut_order": 244823040,
+   "aut_order_scope": "full"
+  },
+  "n42_k21_d10": {
+   "kind": "classical",
+   "n": 42,
+   "k": 21,
+   "d": 10,
+   "aut_order": 34440,
+   "aut_order_scope": "full"
+  }
+ }
+}

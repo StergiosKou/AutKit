@@ -1,0 +1,261 @@
+{
+ "description": "Stabilizer codes of the codetables.de tables as [X|Z] matrices, packed in codetables.npz (key n{n}k{k}). aut_order is the Magma order from benchmarking/reference/magma_codetables.",
+ "source": "maintainer-generated stabilizer matrices of the codetables.de codes (M. Grassl)",
+ "licence": "repository MIT licence",
+ "container": "codetables.npz",
+ "cases": {
+  "n10k1": {
+   "kind": "qpcm",
+   "n": 10,
+   "k": 1,
+   "aut_order": 9,
+   "aut_order_scope": "full"
+  },
+  "n10k3": {
+   "kind": "qpcm",
+   "n": 10,
+   "k": 3,
+   "aut_order": 1344,
+   "aut_order_scope": "full"
+  },
+  "n10k5": {
+   "kind": "qpcm",
+   "n": 10,
+   "k": 5,
+   "aut_order": 36864,
+   "aut_order_scope": "full"
+  },
+  "n11k1": {
+   "kind": "qpcm",
+   "n": 11,
+   "k": 1,
+   "aut_order": 54,
+   "aut_order_scope": "full"
+  },
+  "n11k3": {
+   "kind": "qpcm",
+   "n": 11,
+   "k": 3,
+   "aut_order": 8064,
+   "aut_order_scope": "full"
+  },
+  "n11k5": {
+   "kind": "qpcm",
+   "n": 11,
+   "k": 5,
+   "aut_order": 360,
+   "aut_order_scope": "full"
+  },
+  "n12k1": {
+   "kind": "qpcm",
+   "n": 12,
+   "k": 1,
+   "aut_order": 108,
+   "aut_order_scope": "full"
+  },
+  "n12k6": {
+   "kind": "qpcm",
+   "n": 12,
+   "k": 6,
+   "aut_order": 1296,
+   "aut_order_scope": "full"
+  },
+  "n13k1": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 1,
+   "aut_order": 432,
+   "aut_order_scope": "full"
+  },
+  "n13k6": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 6,
+   "aut_order": 2592,
+   "aut_order_scope": "full"
+  },
+  "n14k1": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 1,
+   "aut_order": 2592,
+   "aut_order_scope": "full"
+  },
+  "n14k7": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 7,
+   "aut_order": 3456,
+   "aut_order_scope": "full"
+  },
+  "n15k1": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 1,
+   "aut_order": 20736,
+   "aut_order_scope": "full"
+  },
+  "n15k7": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 7,
+   "aut_order": 13824,
+   "aut_order_scope": "full"
+  },
+  "n16k1": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 1,
+   "aut_order": 320,
+   "aut_order_scope": "full"
+  },
+  "n16k8": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 8,
+   "aut_order": 8064,
+   "aut_order_scope": "full"
+  },
+  "n17k1": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 1,
+   "aut_order": 48960,
+   "aut_order_scope": "full"
+  },
+  "n17k8": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 8,
+   "aut_order": 48,
+   "aut_order_scope": "full"
+  },
+  "n23k1": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 1,
+   "aut_order": 2256076800,
+   "aut_order_scope": "full"
+  },
+  "n24k2": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 2,
+   "aut_order": 4,
+   "aut_order_scope": "full"
+  },
+  "n3k1": {
+   "kind": "qpcm",
+   "n": 3,
+   "k": 1,
+   "aut_order": 48,
+   "aut_order_scope": "full"
+  },
+  "n40k2": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 2
+  },
+  "n40k20": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 20
+  },
+  "n40k4": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 4
+  },
+  "n4k1": {
+   "kind": "qpcm",
+   "n": 4,
+   "k": 1,
+   "aut_order": 32,
+   "aut_order_scope": "full"
+  },
+  "n4k2": {
+   "kind": "qpcm",
+   "n": 4,
+   "k": 2,
+   "aut_order": 144,
+   "aut_order_scope": "full"
+  },
+  "n5k1": {
+   "kind": "qpcm",
+   "n": 5,
+   "k": 1,
+   "aut_order": 360,
+   "aut_order_scope": "full"
+  },
+  "n5k2": {
+   "kind": "qpcm",
+   "n": 5,
+   "k": 2,
+   "aut_order": 288,
+   "aut_order_scope": "full"
+  },
+  "n6k1": {
+   "kind": "qpcm",
+   "n": 6,
+   "k": 1,
+   "aut_order": 720,
+   "aut_order_scope": "full"
+  },
+  "n6k3": {
+   "kind": "qpcm",
+   "n": 6,
+   "k": 3,
+   "aut_order": 192,
+   "aut_order_scope": "full"
+  },
+  "n7k1": {
+   "kind": "qpcm",
+   "n": 7,
+   "k": 1,
+   "aut_order": 1008,
+   "aut_order_scope": "full"
+  },
+  "n7k3": {
+   "kind": "qpcm",
+   "n": 7,
+   "k": 3,
+   "aut_order": 384,
+   "aut_order_scope": "full"
+  },
+  "n8k1": {
+   "kind": "qpcm",
+   "n": 8,
+   "k": 1,
+   "aut_order": 17280,
+   "aut_order_scope": "full"
+  },
+  "n8k3": {
+   "kind": "qpcm",
+   "n": 8,
+   "k": 3,
+   "aut_order": 168,
+   "aut_order_scope": "full"
+  },
+  "n8k4": {
+   "kind": "qpcm",
+   "n": 8,
+   "k": 4,
+   "aut_order": 34560,
+   "aut_order_scope": "full"
+  },
+  "n9k1": {
+   "kind": "qpcm",
+   "n": 9,
+   "k": 1,
+   "aut_order": 138240,
+   "aut_order_scope": "full"
+  },
+  "n9k4": {
+   "kind": "qpcm",
+   "n": 9,
+   "k": 4,
+   "aut_order": 207360,
+   "aut_order_scope": "full"
+  }
+ }
+}

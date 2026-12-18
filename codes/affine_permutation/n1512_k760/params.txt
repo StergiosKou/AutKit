@@ -1,0 +1,51 @@
+126 3 12
+126312002
+85 85 1 1 1 1
+29 72 66 36 99 99
+1 1 43 85 1 1
+15 117 13 120 111 96
+# solutions_found 60
+# distance_bound_overall 28
+# latent_method Psi_3 kernel -> u^T H~X, v^T H~Z
+# latent_note probabilistic search over Psi_3 / Psi_3^T kernels
+# latent_x_upper 36
+# latent_z_upper 36
+# latent_min_upper 36
+# latent_x_support [(0,36) (0,78) (0,120) (1,15) (1,57) (1,99) (2,15) (2,57) (2,99) (3,29) (3,71) (3,113) (4,30) (4,72) (4,114) (5,24) (5,66) (5,108) (6,36) (6,78) (6,120) (7,27) (7,69) (7,111) ...]
+# latent_z_support [(0,6) (0,48) (0,90) (1,29) (1,71) (1,113) (2,9) (2,51) (2,93) (3,27) (3,69) (3,111) (4,30) (4,72) (4,114) (5,15) (5,57) (5,99) (6,6) (6,48) (6,90) (7,18) (7,60) (7,102) ...]
+# nonlatent_method m-block-constant compression kernel -> lift
+# nonlatent_note probabilistic search over all divisors m>=2 of P (best m_X=7, m_Z=14)
+# nonlatent_x_upper 28
+# nonlatent_z_upper 28
+# nonlatent_min_upper 28
+# nonlatent_x_m 7
+# nonlatent_z_m 14
+# nonlatent_x_support [(0,3) (0,21) (0,39) (0,57) (0,75) (0,93) (0,111) (1,7) (1,25) (1,43) (1,61) (1,79) (1,97) (1,115) (4,0) (4,18) (4,36) (4,54) (4,72) (4,90) (4,108) (5,9) (5,27) (5,45) ...]
+# nonlatent_z_support [(7,0) (7,9) (7,18) (7,27) (7,36) (7,45) (7,54) (7,63) (7,72) (7,81) (7,90) (7,99) (7,108) (7,117) (11,6) (11,15) (11,24) (11,33) (11,42) (11,51) (11,60) (11,69) (11,78) (11,87) ...]
+# cycle8_ets_method external enumerate_cycle8_ets
+# cycle8_ets_note disabled
+# cycle8_ets_x_upper n/a
+# cycle8_ets_z_upper n/a
+# cycle8_ets_min_upper n/a
+# table_note selected for exploratory girth-6 table after exact weight-4/6 screening
+# exact_odd_weight_le7 impossible_by_column_weight_3
+# exact_X_weight4_syndrome_zero not_found
+# exact_X_weight6_syndrome_zero not_found
+# exact_Z_weight4_syndrome_zero not_found
+# exact_Z_weight6_syndrome_zero not_found
+# exact_lower_bound 8
+# table_extra_upper_bounds file=H_P126_J3_L12_dmax2_nc0-3_1-2_seed126312002.txt P=126 overall=28 latent=36 nonlatent=28 nonlatentX=28 nonlatentZ=28 nonlatentXm=7 nonlatentZm=14 directX=84 directZ=144 crtX=28 crtZ=42 crtXnote=q1=18, q2=7 crtZnote=q1=7, q2=18 fiberX=28 fiberZ=28 fiberXnote=m=14, Q=9, fiber={0,2,4,6,8,10,12} fiberZnote=m=14, Q=9, fiber={0,2,4,6,8,10,12}
+# fiber_quotient_min_upper 28
+# crt_min_upper 28
+# direct_css_min_upper 84
+# decoder_fail_min_upper 12
+# decoder_fail_evidence best_pp
+# decoder_fail_rounds 1
+# decoder_fail_trials_at_p003 5000
+# table_best_upper 12
+# fer_plot_svg p126_fer_vs_p_decoder.svg
+# fer_plot_csv p126_fer_vs_p_decoder.csv
+# fer_plot_note BP+PP decoder FER sweep over p; 95% CI included in CSV and SVG; zero-failure markers are plotted at 1/(2N); max_failures=20
+# fer_decoder_logical_min_upper 10
+# fer_decoder_logical_p 0.03
+# fer_decoder_logical_source external:fail_noises_p0.030.json

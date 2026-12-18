@@ -1,0 +1,67 @@
+name: Source and report contracts
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  source-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install development tools
+        id: install
+        env:
+          AUTKIT_PURE_PYTHON: "1"
+        run: |
+          python -m pip install -e '.[dev,bench]' clang-tidy==22.1.8
+          python -m pip check
+
+      - name: Lint (ruff, ruff format, clang-tidy)
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: timeout 600 make lint
+
+      - name: Public API types
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: timeout 120 make check-types
+
+      - name: Documentation and benchmark contracts
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: |
+          timeout 120 python -m pytest -q -m "" \
+            tests/repository/test_doc_examples.py::test_every_python_fence_parses_and_every_autkit_fence_is_checked \
+            tests/repository/test_doc_examples.py::test_doc_examples_type_check \
+            tests/repository/test_doc_examples.py::test_local_markdown_links_resolve \
+            tests/repository/test_build_nauty_script.py::test_bundled_archive_is_verified_before_replacing_sources_or_building \
+            tests/repository/test_bootstrap.py::test_profiles_plan_only_their_targets \
+            tests/quantum/test_dem_matrices.py::test_separator_bearing_dem_fails_closed \
+            tests/quantum/test_detector_datasets.py::test_real_decomposed_surface_code_dem_fails_closed \
+            tests/quantum/test_dem_matrices.py::test_effect_parity_prior_matches_independent_high_precision_odd_parity_oracle \
+            tests/quantum/test_dem_matrices.py::test_compact_provenance_reconstructs_surviving_source_ordinals_exactly_once \
+            tests/quantum/test_dem_matrices.py::test_declared_size_budgets_fail_before_iteration_or_allocation \
+            tests/quantum/test_dem_matrices.py::test_output_budget_fails_before_dense_matrix_materialization \
+            tests/examples/test_codes_corpus.py
+
+      - name: Source-distribution build and clean install
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: |
+          python -m build --sdist
+          test -n "$(find dist -maxdepth 1 -name '*.tar.gz' -print -quit)"
+          test -z "$(find dist -maxdepth 1 -name '*.whl' -print -quit)"
+          mkdir -p tmp/sdist-install/source
+          tar -xzf "$(find dist -maxdepth 1 -name '*.tar.gz' -print -quit)" \
+            --strip-components=1 -C tmp/sdist-install/source
+          timeout 1200 env SOURCE_ROOT="$PWD/tmp/sdist-install/source" PORTABLE=1 \
+            scripts/install_smoke_clean_venv.sh
+
+      - name: Remove package scratch
+        if: always()
+        run: rm -rf dist tmp/sdist-install

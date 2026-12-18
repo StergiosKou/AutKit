@@ -1,0 +1,5 @@
+# Preserve byte-for-byte third-party/reference datasets. Some upstream Matrix
+# Market and code-table files intentionally retain CRLF/trailing whitespace;
+# source-code whitespace checks do not apply to these data payloads.
+codes/tanner/** -whitespace
+codes/circuits/** -whitespace

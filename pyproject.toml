@@ -1,0 +1,183 @@
+# Package metadata, dependency groups, console entrypoints, and tool settings for autkit.
+[build-system]
+# The build hook in setup.py compiles the native backend: nanobind supplies the
+# extension headers and runtime sources; NumPy (and psutil on macOS) let the
+# Leon build smoke-test desauto before promoting it.
+requires = [
+    "setuptools>=77",
+    "nanobind>=2",
+    "numpy>=1.26",
+    "psutil>=5.9; sys_platform == \"darwin\"",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autkit"
+version = "0.1.0"
+description = "Automorphism finding, code isomorphism, and logical Clifford analysis for classical and quantum codes."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Stergios Koutsioumpas", email = "s.koutsioump@gmail.com" },
+    { name = "Mark Webster", email = "mark.acacia@gmail.com" },
+]
+keywords = [
+    "automorphism group",
+    "binary linear codes",
+    "low-weight codewords",
+    "quantum error correction",
+    "CSS codes",
+    "stabilizer codes",
+    "code isomorphism",
+    "logical Clifford gates",
+    "fold-transversal gates",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: C++",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Scientific/Engineering",
+    "Typing :: Typed",
+]
+license = "MIT AND Apache-2.0 AND BSD-3-Clause AND LicenseRef-Leon-Educational-Research-Only"
+license-files = [
+    "LICENSE",
+    "third_party/leon/LICENSE.leon",
+    "third_party/nauty/COPYRIGHT",
+    "third_party/nauty/LICENSE-2.0.txt",
+    "third_party/nanobind/LICENSE",
+    "third_party/nanobind/LICENSE.robin-map",
+]
+dependencies = [
+    # The packed prefilter carries a NumPy-1.x-compatible SWAR popcount.
+    "numpy>=1.26",
+    # macOS lacks Linux procfs; bounded subprocess cleanup needs PID-safe tracking.
+    "psutil>=5.9; sys_platform == \"darwin\"",
+]
+
+[project.optional-dependencies]
+# Groups mirror common contributor workflows: Qiskit circuits, Stim export,
+# benchmark checks, and development checks.
+qiskit = [
+    "qiskit>=1.1,<3",
+]
+sparse = [
+    "scipy>=1.11",
+]
+stim = [
+    "stim>=1.16,<1.17",
+]
+stimflow = [
+    "stim>=1.16,<1.17",
+    # Pin the optional adapter API; upstream does not promise compatibility.
+    "stimflow==0.1.0",
+]
+bench = [
+    # Independent group-order checks, sparse matrix loaders, and the detector-error-model panel codes.
+    "scipy>=1.11",
+    "sympy>=1.12",
+    "stim>=1.16,<1.17",
+]
+dev = [
+    "pytest>=8",
+    "pytest-xdist>=3.5",
+    # Ruff 0.16 rewrites fenced examples in user docs; keep their established layout.
+    "ruff>=0.15,<0.16",
+    "mypy==2.1.0",
+    # `make` rebuilds the in-process extensions in the development environment.
+    "nanobind>=2",
+    "stim>=1.16,<1.17",
+    "build>=1",
+]
+
+[project.urls]
+Homepage = "https://github.com/StergiosKou/autkit"
+Documentation = "https://github.com/StergiosKou/autkit/tree/main/docs"
+Repository = "https://github.com/StergiosKou/autkit"
+Issues = "https://github.com/StergiosKou/autkit/issues"
+Changelog = "https://github.com/StergiosKou/autkit/blob/main/CHANGELOG.md"
+
+[project.scripts]
+# One CLI: `autkit <command>` with the commands automorphisms, gates and
+# doctor. See autkit.console.cli.
+autkit = "autkit.console.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["autkit*"]
+
+[tool.setuptools.package-data]
+autkit = ["*.pyi", "**/*.pyi", "py.typed"]
+
+[tool.cibuildwheel]
+# CPython wheels for every version `requires-python` allows, on manylinux_2_28
+# (x86-64 and ARM64) and macOS. Free-threaded and musl builds are left out.
+build-frontend = "build"
+build = ["cp310-*", "cp311-*", "cp312-*", "cp313-*", "cp314-*", "cp315-*"]
+skip = ["cp3??t-*", "*-musllinux_*"]
+manylinux-x86_64-image = "manylinux_2_28"
+manylinux-aarch64-image = "manylinux_2_28"
+# Each wheel is checked from outside the checkout: native helpers, then the quickstart.
+test-command = "autkit doctor --smoke-desauto && python {project}/scripts/wheel_smoke.py"
+
+[tool.cibuildwheel.macos]
+# Bundle Homebrew's libomp so the kernels run multithreaded; its bottles need macOS 15.
+before-all = "brew untap aws/tap >/dev/null 2>&1 || true; brew install libomp"
+environment = { MACOSX_DEPLOYMENT_TARGET = "15.0" }
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+extend-exclude = [
+    "third_party/leon",
+    "src/autkit.egg-info",
+    "tmp",
+]
+
+[tool.ruff.lint]
+# `make lint` (and plain `ruff check`) enforce this set over the whole tree.
+select = ["F", "E", "W", "B", "SIM", "UP", "PERF"]
+
+[tool.ruff.lint.per-file-ignores]
+# Tests intentionally carry import-path bootstraps, long golden-output strings,
+# and direct clarity-first assertions. Keep wide lint strict for `src/` while
+# allowing readability-focused smoke and regression fixtures.
+"tests/**/*.py" = ["B009", "B905", "E402", "E501", "PERF203", "PERF401", "SIM102"]
+"benchmarking/tests/**/*.py" = ["B009", "B905", "E402", "E501", "PERF203", "PERF401", "SIM102"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "src", "tests"]
+# Plain `pytest` runs the fast tier. `pytest -m ""` (or `make test-all`) runs every tier.
+addopts = ["-m", "not slow and not medium"]
+markers = [
+    "medium: takes 5 s or more; `make test-medium`, included in CI via `make test-ci`",
+    "slow: takes 30 s or more, or builds a whole native component; `make test-slow`, nightly/manual release verification",
+]
+norecursedirs = [
+    "tmp",
+    "third_party",
+    "build",
+]
+
+[tool.mypy]
+# `make check-types` runs strict mypy on the typed public modules. This block only
+# makes the `mypy src/autkit` invocation reproducible and silences third-party libraries that ship no type
+# stubs; it does NOT relax any check on autkit's own code.
+
+[[tool.mypy.overrides]]
+module = ["stim", "stimflow", "qiskit", "qiskit.*"]
+ignore_missing_imports = true

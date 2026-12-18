@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: >-
+  If you use AutKit in your research, please cite Koutsioumpas and Webster
+  (2026), given below. If you use the desauto backend, please also cite Leon
+  (1991); if you use the nauty or Traces backend, please also cite McKay and
+  Piperno (2014). Both are listed under references.
+title: "AutKit: automorphism finding, code isomorphism, and logical Clifford analysis for classical and quantum codes"
+abstract: >-
+  AutKit computes automorphism groups and isomorphisms of classical and
+  quantum stabilizer (CSS and general) error-correcting codes, including
+  low-weight codeword search, exact automorphism backends (Leon's desauto,
+  nauty Traces and dense nauty), and transversal, fold and
+  diagonal logical-gate searches.
+type: software
+authors:
+  - family-names: "Koutsioumpas"
+    given-names: "Stergios"
+    affiliation: "School of Informatics, The University of Edinburgh"
+    email: "s.koutsioump@gmail.com"
+  - family-names: "Webster"
+    given-names: "Mark"
+    affiliation: "Department of Physics & Astronomy, University College London"
+    email: "mark.acacia@gmail.com"
+version: "0.1.0"
+license-url: "https://github.com/StergiosKou/autkit/blob/main/LICENSE"
+repository-code: "https://github.com/StergiosKou/autkit"
+keywords:
+  - "quantum error correction"
+  - "automorphism group"
+  - "CSS codes"
+  - "low-weight codewords"
+  - "transversal gates"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Koutsioumpas"
+      given-names: "Stergios"
+    - family-names: "Webster"
+      given-names: "Mark"
+  title: "Automorphism Finding and Logical Clifford Analysis for Quantum and Classical Codes"
+  journal: "arXiv preprint arXiv:2612.29357"
+  year: 2026
+  doi: "10.48550/arXiv.2612.29357"
+  url: "https://arxiv.org/abs/2612.29357"
+references:
+  - type: article
+    authors:
+      - family-names: "Leon"
+        given-names: "Jeffrey S."
+    title: "Permutation group algorithms based on partitions, I: Theory and algorithms"
+    journal: "Journal of Symbolic Computation"
+    volume: 12
+    issue: "4-5"
+    start: 533
+    end: 583
+    year: 1991
+    doi: "10.1016/S0747-7171(08)80103-4"
+  - type: article
+    authors:
+      - family-names: "McKay"
+        given-names: "Brendan D."
+      - family-names: "Piperno"
+        given-names: "Adolfo"
+    title: "Practical graph isomorphism, II"
+    journal: "Journal of Symbolic Computation"
+    volume: 60
+    start: 94
+    end: 112
+    year: 2014
+    doi: "10.1016/j.jsc.2013.09.003"

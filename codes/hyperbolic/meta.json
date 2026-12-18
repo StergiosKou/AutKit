@@ -1,0 +1,323 @@
+{
+ "description": "Hyperbolic colour (colour_*) and surface (surface_*) CSS codes built from the {3,8} RG complexes. RG-3-{8,10,12}.txt.gz are the upstream RG complex lists, gzip-compressed (source_sha256 is of the uncompressed text).",
+ "source": "CSS matrices of the colour and surface codes built from the RG complex lists of examples/hyperbolic_codes/ in m-webster/codeDistancePYPI examples at commit a4afe9c09bbf5790da9ecc05b65c5b62343979ad (MIT, see codes/NOTICE.md)",
+ "licence": "MIT (codeDistancePYPI)",
+ "aut_order_source": "aut_order is the order returned by an AutKit find_code_automorphisms run of this kind: full = certified full code group (group_scope full-code-group), uncertified = order of the validated group an uncertified search returned, a lower bound that divides the full order",
+ "cases": {
+  "colour_n2_k0": {
+   "kind": "css",
+   "n": 2,
+   "k": 0,
+   "aut_order": 12,
+   "aut_order_scope": "full"
+  },
+  "colour_n4_k2": {
+   "kind": "css",
+   "n": 4,
+   "k": 2,
+   "aut_order": 144,
+   "aut_order_scope": "full"
+  },
+  "colour_n8_k0": {
+   "kind": "css",
+   "n": 8,
+   "k": 0,
+   "aut_order": 8064,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n16_k8": {
+   "kind": "css",
+   "n": 16,
+   "k": 8,
+   "aut_order": 2064384,
+   "aut_order_scope": "full"
+  },
+  "colour_n32_k12": {
+   "kind": "css",
+   "n": 32,
+   "k": 12,
+   "aut_order": 1152,
+   "aut_order_scope": "full"
+  },
+  "colour_n56_k14": {
+   "kind": "css",
+   "n": 56,
+   "k": 14,
+   "aut_order": 241920,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n56_k14_b": {
+   "kind": "css",
+   "n": 56,
+   "k": 14,
+   "aut_order": 2016,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n64_k20": {
+   "kind": "css",
+   "n": 64,
+   "k": 20,
+   "aut_order": 2304,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n112_k28": {
+   "kind": "css",
+   "n": 112,
+   "k": 28,
+   "aut_order": 4032,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n112_k28_b": {
+   "kind": "css",
+   "n": 112,
+   "k": 28,
+   "aut_order": 4032,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n120_k30": {
+   "kind": "css",
+   "n": 120,
+   "k": 30,
+   "aut_order": 4320,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n168_k46": {
+   "kind": "css",
+   "n": 168,
+   "k": 46,
+   "aut_order": 6048,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n240_k60": {
+   "kind": "css",
+   "n": 240,
+   "k": 60,
+   "aut_order": 8640,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n256_k68": {
+   "kind": "css",
+   "n": 256,
+   "k": 68,
+   "aut_order": 9216,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n336_k88": {
+   "kind": "css",
+   "n": 336,
+   "k": 88,
+   "aut_order": 12096,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n336_k88_b": {
+   "kind": "css",
+   "n": 336,
+   "k": 88,
+   "aut_order": 12096,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n360_k90": {
+   "kind": "css",
+   "n": 360,
+   "k": 90,
+   "aut_order": 12960,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n512_k132": {
+   "kind": "css",
+   "n": 512,
+   "k": 132,
+   "aut_order": 18432,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n672_k172": {
+   "kind": "css",
+   "n": 672,
+   "k": 172,
+   "aut_order": 24192,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n720_k184": {
+   "kind": "css",
+   "n": 720,
+   "k": 184,
+   "aut_order": 25920,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n720_k180": {
+   "kind": "css",
+   "n": 720,
+   "k": 180,
+   "aut_order": 25920,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n816_k204": {
+   "kind": "css",
+   "n": 816,
+   "k": 204,
+   "aut_order": 29376,
+   "aut_order_scope": "uncertified"
+  },
+  "colour_n816_k204_b": {
+   "kind": "css",
+   "n": 816,
+   "k": 204,
+   "aut_order": 29376,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n3_k0": {
+   "kind": "css",
+   "n": 3,
+   "k": 0,
+   "aut_order": 24,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n6_k1": {
+   "kind": "css",
+   "n": 6,
+   "k": 1,
+   "aut_order": 48,
+   "aut_order_scope": "full"
+  },
+  "surface_n12_k0": {
+   "kind": "css",
+   "n": 12,
+   "k": 0,
+   "aut_order": 48,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n24_k4": {
+   "kind": "css",
+   "n": 24,
+   "k": 4,
+   "aut_order": 96,
+   "aut_order_scope": "full"
+  },
+  "surface_n48_k6": {
+   "kind": "css",
+   "n": 48,
+   "k": 6,
+   "aut_order": 192,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n84_k9": {
+   "kind": "css",
+   "n": 84,
+   "k": 9,
+   "aut_order": 336,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n84_k9_b": {
+   "kind": "css",
+   "n": 84,
+   "k": 9,
+   "aut_order": 336,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n96_k10": {
+   "kind": "css",
+   "n": 96,
+   "k": 10,
+   "aut_order": 384,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n168_k16": {
+   "kind": "css",
+   "n": 168,
+   "k": 16,
+   "aut_order": 672,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n168_k16_b": {
+   "kind": "css",
+   "n": 168,
+   "k": 16,
+   "aut_order": 672,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n180_k17": {
+   "kind": "css",
+   "n": 180,
+   "k": 17,
+   "aut_order": 720,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n252_k23": {
+   "kind": "css",
+   "n": 252,
+   "k": 23,
+   "aut_order": 1008,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n360_k32": {
+   "kind": "css",
+   "n": 360,
+   "k": 32,
+   "aut_order": 1440,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n384_k34": {
+   "kind": "css",
+   "n": 384,
+   "k": 34,
+   "aut_order": 1536,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n504_k44": {
+   "kind": "css",
+   "n": 504,
+   "k": 44,
+   "aut_order": 2016,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n504_k44_b": {
+   "kind": "css",
+   "n": 504,
+   "k": 44,
+   "aut_order": 2016,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n540_k47": {
+   "kind": "css",
+   "n": 540,
+   "k": 47,
+   "aut_order": 2160,
+   "aut_order_scope": "uncertified"
+  },
+  "surface_n768_k66": {
+   "kind": "css",
+   "n": 768,
+   "k": 66
+  },
+  "surface_n1008_k86": {
+   "kind": "css",
+   "n": 1008,
+   "k": 86
+  },
+  "surface_n1080_k92": {
+   "kind": "css",
+   "n": 1080,
+   "k": 92
+  },
+  "surface_n1080_k92_b": {
+   "kind": "css",
+   "n": 1080,
+   "k": 92
+  },
+  "surface_n1224_k104": {
+   "kind": "css",
+   "n": 1224,
+   "k": 104
+  },
+  "surface_n1224_k104_b": {
+   "kind": "css",
+   "n": 1224,
+   "k": 104
+  }
+ },
+ "source_sha256": {
+  "RG-3-10.txt": "b8e87a6c1ec33bf518e47c0dee4b7b5641f5ce0fc87bf9ebf777a48a4a61354d",
+  "RG-3-12.txt": "8ab688f7703fbfa198be19898d8d40ab84be5a6db709641cda0c7d568f136a34",
+  "RG-3-8.txt": "d696755c95fe45f6335400b470b43341d5b53cdd9b9a48779a4562ec07518370"
+ }
+}

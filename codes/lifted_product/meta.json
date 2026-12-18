@@ -1,0 +1,141 @@
+{
+ "description": "Quasi-cyclic lifted-product CSS codes.",
+ "source": "CSS matrices built by the quasi-cyclic lifted-product construction from the parameter records of examples/lifted_product.py in m-webster/codeDistancePYPI examples at commit a4afe9c09bbf5790da9ecc05b65c5b62343979ad (MIT, see codes/NOTICE.md)",
+ "licence": "MIT (codeDistancePYPI)",
+ "aut_order_source": "aut_order is the order returned by an AutKit find_code_automorphisms run of this kind: full = certified full code group (group_scope full-code-group), uncertified = order of the validated group an uncertified search returned, a lower bound that divides the full order",
+ "cases": {
+  "n34_k20": {
+   "kind": "css",
+   "n": 34,
+   "k": 20,
+   "aut_order": 1036800,
+   "aut_order_scope": "full"
+  },
+  "n136_k32": {
+   "kind": "css",
+   "n": 136,
+   "k": 32,
+   "aut_order": 8,
+   "aut_order_scope": "uncertified"
+  },
+  "n238_k44": {
+   "kind": "css",
+   "n": 238,
+   "k": 44,
+   "aut_order": 14,
+   "aut_order_scope": "uncertified"
+  },
+  "n340_k56": {
+   "kind": "css",
+   "n": 340,
+   "k": 56,
+   "aut_order": 20,
+   "aut_order_scope": "uncertified"
+  },
+  "n442_k68": {
+   "kind": "css",
+   "n": 442,
+   "k": 68,
+   "aut_order": 26,
+   "aut_order_scope": "uncertified"
+  },
+  "n544_k80": {
+   "kind": "css",
+   "n": 544,
+   "k": 80,
+   "aut_order": 32,
+   "aut_order_scope": "uncertified"
+  },
+  "n714_k100": {
+   "kind": "css",
+   "n": 714,
+   "k": 100,
+   "aut_order": 42,
+   "aut_order_scope": "uncertified"
+  },
+  "n1020_k136": {
+   "kind": "css",
+   "n": 1020,
+   "k": 136,
+   "aut_order": 60,
+   "aut_order_scope": "uncertified"
+  },
+  "n1054_k140": {
+   "kind": "css",
+   "n": 1054,
+   "k": 140,
+   "aut_order": 930,
+   "aut_order_scope": "uncertified"
+  },
+  "n1428_k184": {
+   "kind": "css",
+   "n": 1428,
+   "k": 184,
+   "aut_order": 84,
+   "aut_order_scope": "uncertified"
+  },
+  "n1768_k224": {
+   "kind": "css",
+   "n": 1768,
+   "k": 224,
+   "aut_order": 104,
+   "aut_order_scope": "uncertified"
+  },
+  "n1972_k248": {
+   "kind": "css",
+   "n": 1972,
+   "k": 248,
+   "aut_order": 116,
+   "aut_order_scope": "uncertified"
+  },
+  "n2040_k256": {
+   "kind": "css",
+   "n": 2040,
+   "k": 256,
+   "aut_order": 120,
+   "aut_order_scope": "uncertified"
+  },
+  "n2074_k260": {
+   "kind": "css",
+   "n": 2074,
+   "k": 260,
+   "aut_order": 122,
+   "aut_order_scope": "uncertified"
+  },
+  "n2278_k284": {
+   "kind": "css",
+   "n": 2278,
+   "k": 284,
+   "aut_order": 134,
+   "aut_order_scope": "uncertified"
+  },
+  "n2482_k308": {
+   "kind": "css",
+   "n": 2482,
+   "k": 308,
+   "aut_order": 146,
+   "aut_order_scope": "uncertified"
+  },
+  "n2720_k336": {
+   "kind": "css",
+   "n": 2720,
+   "k": 336,
+   "aut_order": 160,
+   "aut_order_scope": "uncertified"
+  },
+  "n2890_k356": {
+   "kind": "css",
+   "n": 2890,
+   "k": 356,
+   "aut_order": 170,
+   "aut_order_scope": "uncertified"
+  },
+  "n3230_k396": {
+   "kind": "css",
+   "n": 3230,
+   "k": 396,
+   "aut_order": 190,
+   "aut_order_scope": "uncertified"
+  }
+ }
+}

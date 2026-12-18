@@ -1,0 +1,90 @@
+name: Release verification
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-verification-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  source-checks:
+    uses: ./.github/workflows/source-checks.yml
+
+  full-suite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install complete development environment (portable native build)
+        env:
+          PORTABLE: "1"
+        run: |
+          python -m pip install -U pip
+          timeout 900 python -m pip install -e '.[dev,bench,qiskit]'
+          python -m pip check
+          autkit doctor --profile development
+
+      - name: Complete repository suite
+        run: timeout 2400 make test-all
+
+      # test-all includes transport parity, executable examples and live stub
+      # checks. Keep those independent oracles, but execute each only once.
+      - name: Deterministic correctness and performance anchors
+        run: |
+          timeout 300 python -m benchmarking.bench_backends --tier small
+          timeout 180 python -m benchmarking.bench_quantum_codetables --corpus codetables \
+            --codes n28k1,n28k2,n28k14,n29k0,n29k2,n29k15,n30k2,n30k4,n31k0,n31k2,n31k3,n31k11,n32k0,n32k2,n32k3,n32k4,n32k5,n32k12 \
+            --low-weight-timeout-sec 1.0 --rank-aware-exit
+          timeout 180 python -m benchmarking.bench_classical_codetables --min-n 28 --max-n 32
+
+      - name: Clean source-distribution Stim-extra DEM smoke
+        run: |
+          python -m build --sdist
+          mkdir -p tmp/release-sdist/source
+          tar -xzf "$(find dist -maxdepth 1 -name '*.tar.gz' -print -quit)" \
+            --strip-components=1 -C tmp/release-sdist/source
+          python -m venv tmp/release-sdist/stim-venv
+          STIM_PYTHON="$PWD/tmp/release-sdist/stim-venv/bin/python"
+          "$STIM_PYTHON" -m pip install -U pip
+          AUTKIT_PURE_PYTHON=1 "$STIM_PYTHON" -m pip install "$PWD/tmp/release-sdist/source[stim]"
+          cd "$RUNNER_TEMP"
+          "$STIM_PYTHON" - <<'PY'
+          import numpy as np
+          import stim
+
+          from autkit.quantum.dem_matrices import prepare_dem_code_matrix
+
+          circuit = stim.Circuit(
+              """
+              R 0
+              X_ERROR(0.125) 0
+              M 0
+              DETECTOR rec[-1]
+              """
+          )
+          prepared = prepare_dem_code_matrix(
+              circuit,
+              row_scope="detectors",
+              duplicate_semantics="mechanisms",
+          )
+          np.testing.assert_array_equal(prepared.matrix, [[1]])
+          np.testing.assert_array_equal(prepared.probabilities, [0.125])
+          assert prepared.report.structural_sha256
+          PY
+
+  # The ASan+UBSan, TSan and valgrind jobs live in lw-sanitizers.yml, which
+  # also runs on pull requests touching the native code.
+  sanitizers:
+    uses: ./.github/workflows/lw-sanitizers.yml

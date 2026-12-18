@@ -1,0 +1,63 @@
+MIT License
+
+Copyright (c) 2026 S. Koutsioumpas
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+Third-party components
+
+The MIT license above covers the autkit maintainer's own code. This
+repository also bundles code under separate terms:
+
+- codes/tanner/, codes/circuits/, codes/codetables_gf2/, codes/codetables_qecc/,
+  codes/hyperbolic/, codes/lifted_product/ and codes/bivariate_bicycle/ —
+  corpus data from m-webster/codeDistancePYPI, Copyright (c) 2026 Mark Alan
+  Webster, Abraham Jacob, Oscar Higgott, under the MIT license;
+  codes/affine_permutation/ — Kenta Kasai's published APM code parameters, redistributed
+  with attribution. Provenance and notices are in codes/NOTICE.md.
+
+- Code adapted from CSSLO (https://github.com/m-webster/CSSLO) by Mark
+  Webster: src/autkit/_linalg/_xcp_algebra.py, src/autkit/quantum/css_logical.py,
+  the depth-one helpers action2CP and depth_one_t in
+  src/autkit/quantum/depth_one.py, and the C++ ports in
+  src/cpp/core/css_logical/ (css_logical_comm.cpp, css_logical_diag.cpp,
+  css_logical_common.hpp, css_logical_orbit.hpp) and
+  src/cpp/cli/css_logical_depth1.cpp.
+  Mark Webster, the copyright holder, licenses this code to autkit under the
+  MIT License above. src/autkit/_linalg/_integer_matrix.py is
+  adapted from the same author's codeDistancePYPI (MIT, notice in
+  codes/NOTICE.md) and CSSLO.
+
+- third_party/leon/ — Jeffrey S. Leon's 1992 partition-backtrack programs,
+  Copyright (C) 1992 Jeffrey S. Leon. Used here for educational and research
+  purposes under the notice preserved in third_party/leon/LICENSE.leon and in the
+  original program entry points that carry it; any other use requires
+  permission from the author. Maintainer modifications are logged in
+  third_party/leon/CHANGES.md.
+
+- third_party/nauty/ — the unmodified nauty 2.9.3 release archive (nauty and
+  Traces), Copyright Brendan McKay, Adolfo Piperno and the contributors named
+  in third_party/nauty/COPYRIGHT, licensed under the Apache License 2.0
+  (third_party/nauty/LICENSE-2.0.txt). Built packages link it statically.
+
+- Built packages also contain the nanobind runtime, Copyright (c) 2022 Wenzel
+  Jakob (BSD-3-Clause, third_party/nanobind/LICENSE), and robin-map, Copyright
+  (c) 2017 Thibaut Goetghebuer-Planchon (MIT,
+  third_party/nanobind/LICENSE.robin-map).

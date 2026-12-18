@@ -1,0 +1,43 @@
+name: Performance regression
+description: Report a slowdown, high memory use, or scaling issue.
+labels: ["performance"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Include the method labels and thread/timeout settings so the run can be reproduced.
+  - type: textarea
+    id: regression
+    attributes:
+      label: What regressed?
+      description: Slower runtime, higher memory, or worse scaling, with numbers.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction command
+      description: Exact command or script, including method, threads, timeout, and code size.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: measurements
+    attributes:
+      label: Measurements
+      description: |
+        Before/after timings or peak memory. Include `binding_transport`,
+        `binding_io`, effective threads, timeout, and method labels if reported.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: baseline
+    attributes:
+      label: Good vs bad version / commit
+  - type: input
+    id: env
+    attributes:
+      label: OS, Python version, cores, RAM, build mode
+    validations:
+      required: true

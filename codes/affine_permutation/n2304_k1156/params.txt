@@ -1,0 +1,29 @@
+192 3 12
+1924120265
+1 65 1 1 1 1
+143 135 9 72 60 144
+1 1 1 65 1 1
+168 48 85 171 123 69
+# solutions_found 1
+# distance_bound_overall 32
+# latent_method Psi_3 kernel -> u^T H~X, v^T H~Z
+# latent_note probabilistic search over Psi_3 / Psi_3^T kernels
+# latent_x_upper 36
+# latent_z_upper 36
+# latent_min_upper 36
+# latent_x_support [(0,8) (0,72) (0,136) (1,60) (1,124) (1,188) (2,16) (2,80) (2,144) (3,15) (3,79) (3,143) (4,7) (4,71) (4,135) (5,9) (5,73) (5,137) (6,43) (6,107) (6,171) (7,59) (7,123) (7,187) ...]
+# latent_z_support [(0,21) (0,85) (0,149) (1,43) (1,107) (1,171) (2,16) (2,80) (2,144) (3,24) (3,88) (3,152) (4,59) (4,123) (4,187) (5,5) (5,69) (5,133) (6,56) (6,120) (6,184) (7,55) (7,119) (7,183) ...]
+# nonlatent_method m-block-constant compression kernel -> lift
+# nonlatent_note probabilistic search over all divisors m>=2 of P (best m_X=8, m_Z=16)
+# nonlatent_x_upper 32
+# nonlatent_z_upper 32
+# nonlatent_min_upper 32
+# nonlatent_x_m 8
+# nonlatent_z_m 16
+# nonlatent_x_support [(1,8) (1,20) (1,32) (1,44) (1,56) (1,68) (1,80) (1,92) (1,104) (1,116) (1,128) (1,140) (1,152) (1,164) (1,176) (1,188) (10,8) (10,20) (10,32) (10,44) (10,56) (10,68) (10,80) (10,92) ...]
+# nonlatent_z_support [(4,10) (4,22) (4,34) (4,46) (4,58) (4,70) (4,82) (4,94) (4,106) (4,118) (4,130) (4,142) (4,154) (4,166) (4,178) (4,190) (7,10) (7,22) (7,34) (7,46) (7,58) (7,70) (7,82) (7,94) ...]
+# cycle8_ets_method external enumerate_cycle8_ets
+# cycle8_ets_note disabled
+# cycle8_ets_x_upper n/a
+# cycle8_ets_z_upper n/a
+# cycle8_ets_min_upper n/a

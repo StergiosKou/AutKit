@@ -1,0 +1,46 @@
+# Community / citation metadata (setuptools does not auto-include these).
+include CITATION.cff CHANGELOG.md CONTRIBUTING.md
+
+# Include the native build inputs required by source-checkout installs.
+include Makefile
+include scripts/build_leon.sh
+include scripts/build_nauty.sh
+include scripts/find_machine_specific_flags.sh
+include scripts/make_python.sh
+include scripts/native_arch_flags.sh
+include scripts/write_build_flags_stamp.sh
+include scripts/python_ldshared_flags.py
+recursive-include src/cpp *.cpp *.hpp *.md
+prune src/cpp/tests
+# The Stern sanitizer and test driver; no packaged build links it.
+exclude src/cpp/cli/stern_low_weight_main.cpp
+recursive-include src/autkit *.pyi
+include src/autkit/py.typed
+recursive-include docs *.md
+
+# Exclude development-only and vendored/build artifacts from source distributions.
+prune build
+prune dist
+prune bin
+prune tests
+recursive-include examples *.py *.sh *.md *.ipynb
+prune benchmarking
+prune codes
+prune third_party
+
+# The bundled Leon sources build the Desauto backend and the pinned nauty
+# release archive builds nauty/Traces; built objects stay out.
+recursive-include third_party/leon/src *.c *.h
+include third_party/leon/src/Makefile
+include third_party/leon/CHANGES.md third_party/leon/LICENSE.leon
+include third_party/nauty/nauty2_9_3.tar.gz third_party/nauty/COPYRIGHT third_party/nauty/LICENSE-2.0.txt
+include third_party/nanobind/LICENSE third_party/nanobind/LICENSE.robin-map
+
+# Safety nets for accidental checked-in binaries/libs outside excluded trees.
+global-exclude *.log *.tmp *.py[cod] .DS_Store
+global-exclude *.o
+global-exclude *.a
+global-exclude *.la
+global-exclude *.so
+global-exclude *.dylib
+global-exclude *.pyd *.dll *.lib *.exp *.obj *.pdb

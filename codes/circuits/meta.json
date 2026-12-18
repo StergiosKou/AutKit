@@ -1,0 +1,340 @@
+{
+ "description": "Noisy Stim memory circuits (surface, colour and bivariate-bicycle codes) for detector-error-model workflows.",
+ "source": "m-webster/codeDistancePYPI examples at commit a4afe9c09bbf5790da9ecc05b65c5b62343979ad (MIT, see codes/NOTICE.md)",
+ "licence": "MIT (codeDistancePYPI)",
+ "cases": {
+  "surface_d3": {
+   "kind": "circuit",
+   "qubits": 17,
+   "d_reported": 3,
+   "rounds": 3,
+   "p": 0.0005,
+   "noise": "si1000",
+   "upstream": "01_surfacecodes/01_r=3,d=3,p=0.0005,noise=si1000,c=surface_code_Z,q=17,gates=cz.stim"
+  },
+  "surface_d5": {
+   "kind": "circuit",
+   "qubits": 49,
+   "d_reported": 5,
+   "rounds": 5,
+   "p": 0.0005,
+   "noise": "si1000",
+   "upstream": "01_surfacecodes/02_r=5,d=5,p=0.0005,noise=si1000,c=surface_code_Z,q=49,gates=cz.stim"
+  },
+  "surface_d7": {
+   "kind": "circuit",
+   "qubits": 97,
+   "d_reported": 7,
+   "rounds": 7,
+   "p": 0.0005,
+   "noise": "si1000",
+   "upstream": "01_surfacecodes/03_r=7,d=7,p=0.0005,noise=si1000,c=surface_code_Z,q=97,gates=cz.stim"
+  },
+  "surface_d9": {
+   "kind": "circuit",
+   "qubits": 161,
+   "d_reported": 9,
+   "rounds": 9,
+   "p": 0.0005,
+   "noise": "si1000",
+   "upstream": "01_surfacecodes/04_r=9,d=9,p=0.0005,noise=si1000,c=surface_code_Z,q=161,gates=cz.stim"
+  },
+  "surface_d11": {
+   "kind": "circuit",
+   "qubits": 241,
+   "d_reported": 11,
+   "rounds": 11,
+   "p": 0.0005,
+   "noise": "si1000",
+   "upstream": "01_surfacecodes/05_r=11,d=11,p=0.0005,noise=si1000,c=surface_code_Z,q=241,gates=cz.stim"
+  },
+  "color_midout_d3": {
+   "kind": "circuit",
+   "qubits": 9,
+   "d_reported": 3,
+   "rounds": 3,
+   "p": 0.0005,
+   "noise": "uniform",
+   "upstream": "03_colorcodes_midout/01_r=3,d=3,p=0.0005,noise=uniform,c=midout_color_code_Z,q=9,gates=all.stim"
+  },
+  "color_midout_d5": {
+   "kind": "circuit",
+   "qubits": 23,
+   "d_reported": 5,
+   "rounds": 5,
+   "p": 0.0005,
+   "noise": "uniform",
+   "upstream": "03_colorcodes_midout/02_r=5,d=5,p=0.0005,noise=uniform,c=midout_color_code_Z,q=23,gates=all.stim"
+  },
+  "color_midout_d7": {
+   "kind": "circuit",
+   "qubits": 43,
+   "d_reported": 7,
+   "rounds": 7,
+   "p": 0.0005,
+   "noise": "uniform",
+   "upstream": "03_colorcodes_midout/03_r=7,d=7,p=0.0005,noise=uniform,c=midout_color_code_Z,q=43,gates=all.stim"
+  },
+  "color_midout_d9": {
+   "kind": "circuit",
+   "qubits": 69,
+   "d_reported": 9,
+   "rounds": 9,
+   "p": 0.0005,
+   "noise": "uniform",
+   "upstream": "03_colorcodes_midout/04_r=9,d=9,p=0.0005,noise=uniform,c=midout_color_code_Z,q=69,gates=all.stim"
+  },
+  "color_midout_d11": {
+   "kind": "circuit",
+   "qubits": 101,
+   "d_reported": 11,
+   "rounds": 11,
+   "p": 0.0005,
+   "noise": "uniform",
+   "upstream": "03_colorcodes_midout/05_r=11,d=11,p=0.0005,noise=uniform,c=midout_color_code_Z,q=101,gates=all.stim"
+  },
+  "color_superdense_d3": {
+   "kind": "circuit",
+   "qubits": 13,
+   "d_reported": 3,
+   "rounds": 3,
+   "p": 0.0005,
+   "noise": "uniform",
+   "upstream": "04_colorcodes_superdense/01_r=3,d=3,p=0.0005,noise=uniform,c=superdense_color_code_Z,q=13,gates=all.stim"
+  },
+  "color_superdense_d5": {
+   "kind": "circuit",
+   "qubits": 37,
+   "d_reported": 5,
+   "rounds": 5,
+   "p": 0.0005,
+   "noise": "uniform",
+   "upstream": "04_colorcodes_superdense/02_r=5,d=5,p=0.0005,noise=uniform,c=superdense_color_code_Z,q=37,gates=all.stim"
+  },
+  "color_superdense_d7": {
+   "kind": "circuit",
+   "qubits": 73,
+   "d_reported": 7,
+   "rounds": 7,
+   "p": 0.0005,
+   "noise": "uniform",
+   "upstream": "04_colorcodes_superdense/03_r=7,d=7,p=0.0005,noise=uniform,c=superdense_color_code_Z,q=73,gates=all.stim"
+  },
+  "color_superdense_d9": {
+   "kind": "circuit",
+   "qubits": 121,
+   "d_reported": 9,
+   "rounds": 9,
+   "p": 0.0005,
+   "noise": "uniform",
+   "upstream": "04_colorcodes_superdense/04_r=9,d=9,p=0.0005,noise=uniform,c=superdense_color_code_Z,q=121,gates=all.stim"
+  },
+  "color_superdense_d11": {
+   "kind": "circuit",
+   "qubits": 181,
+   "d_reported": 11,
+   "rounds": 11,
+   "p": 0.0005,
+   "noise": "uniform",
+   "upstream": "04_colorcodes_superdense/05_r=11,d=11,p=0.0005,noise=uniform,c=superdense_color_code_Z,q=181,gates=all.stim"
+  },
+  "color_mpp_d15": {
+   "kind": "circuit",
+   "qubits": 169,
+   "d_reported": 15,
+   "rounds": 1,
+   "p": 0.161473,
+   "noise": "data_qubit_X",
+   "upstream": "04_colorcodes_superdense/06_r=1,d=15,p=0.161473,noise=data_qubit_X,c=color_code_mpp,q=169,gates=mpp.stim"
+  },
+  "bb_n72_si1000": {
+   "kind": "circuit",
+   "qubits": 144,
+   "d_reported": 6,
+   "rounds": 6,
+   "p": 0.009,
+   "noise": "si1000",
+   "upstream": "05_bivariatebicyclecodes/01_r=6,d=6,p=0.009,noise=si1000,c=bivariate_bicycle_Z,nkd=[[72,12,6]],q=144,iscolored=True,A_poly=x^3+y+y^2,B_poly=y^3+x+x^2.stim"
+  },
+  "bb_n90_si1000": {
+   "kind": "circuit",
+   "qubits": 180,
+   "d_reported": 10,
+   "rounds": 10,
+   "p": 0.009,
+   "noise": "si1000",
+   "upstream": "05_bivariatebicyclecodes/02_r=10,d=10,p=0.009,noise=si1000,c=bivariate_bicycle_Z,nkd=[[90,8,10]],q=180,iscolored=True,A_poly=x^9+y+y^2,B_poly=x^7+1+x^2.stim"
+  },
+  "bb_n108_si1000": {
+   "kind": "circuit",
+   "qubits": 216,
+   "d_reported": 10,
+   "rounds": 10,
+   "p": 0.009,
+   "noise": "si1000",
+   "upstream": "05_bivariatebicyclecodes/03_r=10,d=10,p=0.009,noise=si1000,c=bivariate_bicycle_Z,nkd=[[108,8,10]],q=216,iscolored=True,A_poly=x^3+y+y^2,B_poly=y^3+x+x^2.stim"
+  },
+  "bb_n144_si1000": {
+   "kind": "circuit",
+   "qubits": 288,
+   "d_reported": 12,
+   "rounds": 12,
+   "p": 0.009,
+   "noise": "si1000",
+   "upstream": "05_bivariatebicyclecodes/04_r=12,d=12,p=0.009,noise=si1000,c=bivariate_bicycle_Z,nkd=[[144,12,12]],q=288,iscolored=True,A_poly=x^3+y+y^2,B_poly=y^3+x+x^2.stim"
+  },
+  "bb_n288_si1000": {
+   "kind": "circuit",
+   "qubits": 576,
+   "d_reported": 18,
+   "rounds": 18,
+   "p": 0.009,
+   "noise": "si1000",
+   "upstream": "05_bivariatebicyclecodes/05_r=18,d=18,p=0.009,noise=si1000,c=bivariate_bicycle_Z,nkd=[[288,12,18]],q=576,iscolored=True,A_poly=x^3+y^2+y^7,B_poly=y^3+x+x^2.stim"
+  },
+  "bb_n360_si1000": {
+   "kind": "circuit",
+   "qubits": 720,
+   "d_reported": 24,
+   "rounds": 24,
+   "p": 0.009,
+   "noise": "si1000",
+   "upstream": "05_bivariatebicyclecodes/06_r=24,d=24,p=0.009,noise=si1000,c=bivariate_bicycle_Z,nkd=[[360,12,24]],q=720,iscolored=True,A_poly=x^9+y+y^2,B_poly=y^3+x^25+x^26.stim"
+  },
+  "bb_n756_si1000": {
+   "kind": "circuit",
+   "qubits": 1512,
+   "d_reported": 34,
+   "rounds": 34,
+   "p": 0.009,
+   "noise": "si1000",
+   "upstream": "05_bivariatebicyclecodes/07_r=34,d=34,p=0.009,noise=si1000,c=bivariate_bicycle_Z,nkd=[[756,16,34]],q=1512,iscolored=True,A_poly=x^3+y^10+y^17,B_poly=y^5+x^3+x^19.stim"
+  },
+  "bb_n72_nlr5wb": {
+   "kind": "circuit",
+   "qubits": 144,
+   "d_reported": 6,
+   "rounds": 6,
+   "p": 0.009,
+   "noise": "nlr5wb",
+   "upstream": "06_bivariatebicyclecodes_nlr5wb/01_r=6,d=6,p=0.009,noise=nlr5wb,c=bivariate_bicycle_Z,k=12,q=144,iscolored=True,A_poly=x^3+y+y^2,B_poly=y^3+x+x^2.stim"
+  },
+  "bb_n90_nlr5wb": {
+   "kind": "circuit",
+   "qubits": 180,
+   "d_reported": 10,
+   "rounds": 10,
+   "p": 0.009,
+   "noise": "nlr5wb",
+   "upstream": "06_bivariatebicyclecodes_nlr5wb/02_r=10,d=10,p=0.009,noise=nlr5wb,c=bivariate_bicycle_Z,k=8,q=180,iscolored=True,A_poly=x^9+y+y^2,B_poly=x^7+1+x^2.stim"
+  },
+  "bb_n108_nlr5wb": {
+   "kind": "circuit",
+   "qubits": 216,
+   "d_reported": 10,
+   "rounds": 10,
+   "p": 0.009,
+   "noise": "nlr5wb",
+   "upstream": "06_bivariatebicyclecodes_nlr5wb/03_r=10,d=10,p=0.009,noise=nlr5wb,c=bivariate_bicycle_Z,k=8,q=216,iscolored=True,A_poly=x^3+y+y^2,B_poly=y^3+x+x^2.stim"
+  },
+  "bb_n144_nlr5wb": {
+   "kind": "circuit",
+   "qubits": 288,
+   "d_reported": 12,
+   "rounds": 12,
+   "p": 0.009,
+   "noise": "nlr5wb",
+   "upstream": "06_bivariatebicyclecodes_nlr5wb/04_r=12,d=12,p=0.009,noise=nlr5wb,c=bivariate_bicycle_Z,k=12,q=288,iscolored=True,A_poly=x^3+y+y^2,B_poly=y^3+x+x^2.stim"
+  },
+  "bb_n288_nlr5wb": {
+   "kind": "circuit",
+   "qubits": 576,
+   "d_reported": 18,
+   "rounds": 18,
+   "p": 0.009,
+   "noise": "nlr5wb",
+   "upstream": "06_bivariatebicyclecodes_nlr5wb/05_r=18,d=18,p=0.009,noise=nlr5wb,c=bivariate_bicycle_Z,k=12,q=576,iscolored=True,A_poly=x^3+y^2+y^7,B_poly=y^3+x+x^2.stim"
+  },
+  "bb_n360_nlr5wb": {
+   "kind": "circuit",
+   "qubits": 720,
+   "d_reported": 24,
+   "rounds": 24,
+   "p": 0.009,
+   "noise": "nlr5wb",
+   "upstream": "06_bivariatebicyclecodes_nlr5wb/06_r=24,d=24,p=0.009,noise=nlr5wb,c=bivariate_bicycle_Z,k=12,q=720,iscolored=True,A_poly=x^9+y+y^2,B_poly=y^3+x^25+x^26.stim"
+  },
+  "bb_n756_nlr5wb": {
+   "kind": "circuit",
+   "qubits": 1512,
+   "d_reported": 34,
+   "rounds": 34,
+   "p": 0.009,
+   "noise": "nlr5wb",
+   "upstream": "06_bivariatebicyclecodes_nlr5wb/07_r=34,d=34,p=0.009,noise=nlr5wb,c=bivariate_bicycle_Z,k=16,q=1512,iscolored=True,A_poly=x^3+y^10+y^17,B_poly=y^5+x^3+x^19.stim"
+  },
+  "bb_n72_nlr10wb": {
+   "kind": "circuit",
+   "qubits": 144,
+   "d_reported": 6,
+   "rounds": 6,
+   "p": 0.009,
+   "noise": "nlr10wb",
+   "upstream": "07_bivariatebicyclecodes_nlr10wb/01_r=6,d=6,p=0.009,noise=nlr10wb,c=bivariate_bicycle_Z,k=12,q=144,iscolored=True,A_poly=x^3+y+y^2,B_poly=y^3+x+x^2.stim"
+  },
+  "bb_n90_nlr10wb": {
+   "kind": "circuit",
+   "qubits": 180,
+   "d_reported": 10,
+   "rounds": 10,
+   "p": 0.009,
+   "noise": "nlr10wb",
+   "upstream": "07_bivariatebicyclecodes_nlr10wb/02_r=10,d=10,p=0.009,noise=nlr10wb,c=bivariate_bicycle_Z,k=8,q=180,iscolored=True,A_poly=x^9+y+y^2,B_poly=x^7+1+x^2.stim"
+  },
+  "bb_n108_nlr10wb": {
+   "kind": "circuit",
+   "qubits": 216,
+   "d_reported": 10,
+   "rounds": 10,
+   "p": 0.009,
+   "noise": "nlr10wb",
+   "upstream": "07_bivariatebicyclecodes_nlr10wb/03_r=10,d=10,p=0.009,noise=nlr10wb,c=bivariate_bicycle_Z,k=8,q=216,iscolored=True,A_poly=x^3+y+y^2,B_poly=y^3+x+x^2.stim"
+  },
+  "bb_n144_nlr10wb": {
+   "kind": "circuit",
+   "qubits": 288,
+   "d_reported": 12,
+   "rounds": 12,
+   "p": 0.009,
+   "noise": "nlr10wb",
+   "upstream": "07_bivariatebicyclecodes_nlr10wb/04_r=12,d=12,p=0.009,noise=nlr10wb,c=bivariate_bicycle_Z,k=12,q=288,iscolored=True,A_poly=x^3+y+y^2,B_poly=y^3+x+x^2.stim"
+  },
+  "bb_n288_nlr10wb": {
+   "kind": "circuit",
+   "qubits": 576,
+   "d_reported": 18,
+   "rounds": 18,
+   "p": 0.009,
+   "noise": "nlr10wb",
+   "upstream": "07_bivariatebicyclecodes_nlr10wb/05_r=18,d=18,p=0.009,noise=nlr10wb,c=bivariate_bicycle_Z,k=12,q=576,iscolored=True,A_poly=x^3+y^2+y^7,B_poly=y^3+x+x^2.stim"
+  },
+  "bb_n360_nlr10wb": {
+   "kind": "circuit",
+   "qubits": 720,
+   "d_reported": 24,
+   "rounds": 24,
+   "p": 0.009,
+   "noise": "nlr10wb",
+   "upstream": "07_bivariatebicyclecodes_nlr10wb/06_r=24,d=24,p=0.009,noise=nlr10wb,c=bivariate_bicycle_Z,k=12,q=720,iscolored=True,A_poly=x^9+y+y^2,B_poly=y^3+x^25+x^26.stim"
+  },
+  "bb_n756_nlr10wb": {
+   "kind": "circuit",
+   "qubits": 1512,
+   "d_reported": 34,
+   "rounds": 34,
+   "p": 0.009,
+   "noise": "nlr10wb",
+   "upstream": "07_bivariatebicyclecodes_nlr10wb/07_r=34,d=34,p=0.009,noise=nlr10wb,c=bivariate_bicycle_Z,k=16,q=1512,iscolored=True,A_poly=x^3+y^10+y^17,B_poly=y^5+x^3+x^19.stim"
+  }
+ }
+}

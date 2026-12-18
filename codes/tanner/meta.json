@@ -1,0 +1,134 @@
+{
+ "description": "Quasi-cyclic Tanner CSS codes in Matrix Market (.mtx) form, the upstream sparse format.",
+ "source": "m-webster/codeDistancePYPI examples at commit a4afe9c09bbf5790da9ecc05b65c5b62343979ad (MIT, see codes/NOTICE.md)",
+ "licence": "MIT (codeDistancePYPI)",
+ "cases": {
+  "n36_k8": {
+   "kind": "css",
+   "n": 36,
+   "k": 8,
+   "d": 4
+  },
+  "n72_k8": {
+   "kind": "css",
+   "n": 72,
+   "k": 8,
+   "d_reported": 8
+  },
+  "n108_k2": {
+   "kind": "css",
+   "n": 108,
+   "k": 2,
+   "d_reported": 12
+  },
+  "n144_k2": {
+   "kind": "css",
+   "n": 144,
+   "k": 2,
+   "d_reported": 13
+  },
+  "n180_k2": {
+   "kind": "css",
+   "n": 180,
+   "k": 2,
+   "d_reported": 17
+  },
+  "n216_k4": {
+   "kind": "css",
+   "n": 216,
+   "k": 4,
+   "d_reported": 18
+  },
+  "n252_k2": {
+   "kind": "css",
+   "n": 252,
+   "k": 2,
+   "d_reported": 21
+  },
+  "n288_k2": {
+   "kind": "css",
+   "n": 288,
+   "k": 2,
+   "d_reported": 24
+  },
+  "n324_k4": {
+   "kind": "css",
+   "n": 324,
+   "k": 4,
+   "d_reported": 25
+  },
+  "n360_k4": {
+   "kind": "css",
+   "n": 360,
+   "k": 4,
+   "d_reported": 24
+  },
+  "n396_k4": {
+   "kind": "css",
+   "n": 396,
+   "k": 4,
+   "d_reported": 26
+  },
+  "n432_k8": {
+   "kind": "css",
+   "n": 432,
+   "k": 8,
+   "d_reported": 33
+  },
+  "n468_k4": {
+   "kind": "css",
+   "n": 468,
+   "k": 4,
+   "d_reported": 31
+  },
+  "n496_k2": {
+   "kind": "css",
+   "n": 496,
+   "k": 2,
+   "d_reported": 32
+  },
+  "n504_k2": {
+   "kind": "css",
+   "n": 504,
+   "k": 2,
+   "d_reported": 45
+  },
+  "n540_k4": {
+   "kind": "css",
+   "n": 540,
+   "k": 4,
+   "d_reported": 40
+  },
+  "n576_k2": {
+   "kind": "css",
+   "n": 576,
+   "k": 2,
+   "d_reported": 57,
+   "note": "upstream ships this matrix twice, labelled d=57 and d=59"
+  },
+  "n612_k2": {
+   "kind": "css",
+   "n": 612,
+   "k": 2,
+   "d_reported": 52
+  },
+  "n648_k10": {
+   "kind": "css",
+   "n": 648,
+   "k": 10,
+   "d_reported": 71
+  },
+  "n648_k14": {
+   "kind": "css",
+   "n": 648,
+   "k": 14,
+   "d_reported": 50
+  },
+  "n684_k2": {
+   "kind": "css",
+   "n": 684,
+   "k": 2,
+   "d_reported": 29
+  }
+ }
+}

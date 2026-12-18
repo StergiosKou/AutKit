@@ -1,0 +1,51 @@
+{
+ "description": "Bivariate-bicycle-type CSS codes; HX/HZ supplied by the maintainer (QGPU set).",
+ "source": "maintainer-supplied",
+ "licence": "repository MIT licence",
+ "cases": {
+  "n24_k8_d3": {
+   "kind": "css",
+   "n": 24,
+   "k": 8,
+   "d": 3,
+   "aut_order": 384,
+   "aut_order_scope": "full"
+  },
+  "n40_k8_d5": {
+   "kind": "css",
+   "n": 40,
+   "k": 8,
+   "d": 5
+  },
+  "n56_k8_d7": {
+   "kind": "css",
+   "n": 56,
+   "k": 8,
+   "d": 7,
+   "aut_order": 28,
+   "aut_order_scope": "uncertified"
+  },
+  "n88_k8_d10": {
+   "kind": "css",
+   "n": 88,
+   "k": 8,
+   "d": 10,
+   "aut_order": 44,
+   "aut_order_scope": "uncertified"
+  },
+  "n104_k8_d11": {
+   "kind": "css",
+   "n": 104,
+   "k": 8,
+   "d": 11
+  },
+  "n136_k8_d14": {
+   "kind": "css",
+   "n": 136,
+   "k": 8,
+   "d": 14,
+   "aut_order": 136,
+   "aut_order_scope": "uncertified"
+  }
+ }
+}

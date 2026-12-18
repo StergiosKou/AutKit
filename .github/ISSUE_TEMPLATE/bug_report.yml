@@ -1,0 +1,41 @@
+name: Bug report
+description: Report incorrect behavior or unexpected process termination.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please provide a minimal, reproducible example.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you observe, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Code and/or commands. Include the code or matrix shape if relevant.
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: payload
+    attributes:
+      label: Relevant output / payload
+      description: Paste the payload fields, traceback, or CLI output.
+      render: shell
+  - type: input
+    id: version
+    attributes:
+      label: AutKit version / commit
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: OS, Python version, build mode (PORTABLE vs native)
+    validations:
+      required: true

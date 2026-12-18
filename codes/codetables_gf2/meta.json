@@ -1,0 +1,12618 @@
+{
+ "description": "Binary linear codes of the codetables.de tables as generator matrices (role g), packed in codetables_gf2.npz (key n{n}k{k}); d_reported is the table distance. `sample` lists the 125-code benchmark sample; `aliases` maps entries identical to an existing corpus case to that case.",
+ "source": "m-webster/codeDistancePYPI examples at commit a4afe9c09bbf5790da9ecc05b65c5b62343979ad (MIT, see codes/NOTICE.md): codeTables/GF2_32.txt, GF2_64.txt, GF2_sample.txt",
+ "licence": "MIT (codeDistancePYPI)",
+ "source_sha256": {
+  "GF2_32.txt": "cecc7cbba99c177d141ba5673eff1038beefc9c6e08becc567e56e1bdf2ab0e0",
+  "GF2_64.txt": "85def022d8b3bbc15bc94e4b7691ff182abe16ea88c25f3da5162d16d07c646d",
+  "GF2_sample.txt": "aa1dc69fb79251bbb9456dffff1c94551376b36858f6676022ec76894b552f39"
+ },
+ "container": "codetables_gf2.npz",
+ "container_role": "g",
+ "sample": [
+  "codetables_gf2/n100k52",
+  "codetables_gf2/n101k53",
+  "codetables_gf2/n102k54",
+  "codetables_gf2/n103k34",
+  "codetables_gf2/n104k28",
+  "codetables_gf2/n105k54",
+  "codetables_gf2/n106k44",
+  "codetables_gf2/n107k45",
+  "codetables_gf2/n108k55",
+  "codetables_gf2/n109k37",
+  "codetables_gf2/n10k3",
+  "codetables_gf2/n110k33",
+  "codetables_gf2/n111k57",
+  "codetables_gf2/n112k36",
+  "codetables_gf2/n113k26",
+  "codetables_gf2/n114k27",
+  "codetables_gf2/n115k29",
+  "codetables_gf2/n116k28",
+  "codetables_gf2/n117k29",
+  "codetables_gf2/n118k29",
+  "codetables_gf2/n119k28",
+  "codetables_gf2/n11k3",
+  "codetables_gf2/n120k29",
+  "codetables_gf2/n121k29",
+  "codetables_gf2/n122k47",
+  "codetables_gf2/n123k48",
+  "codetables_gf2/n124k49",
+  "codetables_gf2/n125k50",
+  "codetables_gf2/n126k50",
+  "codetables_gf2/n127k30",
+  "codetables_gf2/n128k44",
+  "codetables_gf2/n12k3",
+  "codetables_gf2/n13k5",
+  "codetables_gf2/n14k6",
+  "codetables_gf2/n15k7",
+  "codetables_gf2/n16k8",
+  "codetables_gf2/n17k12",
+  "codetables_gf2/n18k13",
+  "codetables_gf2/n19k14",
+  "codetables_gf2/n20k5",
+  "codetables_gf2/n21k5",
+  "codetables_gf2/n22k6",
+  "codetables_gf2/n23k7",
+  "codetables_gf2/n24k3",
+  "codetables_gf2/n25k15",
+  "codetables_gf2/n26k9",
+  "codetables_gf2/n27k10",
+  "codetables_gf2/n28k18",
+  "codetables_gf2/n29k6",
+  "codetables_gf2/n30k6",
+  "codetables_gf2/n31k3",
+  "codetables_gf2/n32k8",
+  "codetables_gf2/n33k18",
+  "codetables_gf2/n34k4",
+  "codetables_gf2/n35k20",
+  "codetables_gf2/n36k5",
+  "codetables_gf2/n37k6",
+  "codetables_gf2/n38k3",
+  "codetables_gf2/n39k7",
+  "codetables_gf2/n40k13",
+  "codetables_gf2/n41k8",
+  "codetables_gf2/n42k9",
+  "codetables_gf2/n43k22",
+  "codetables_gf2/n44k23",
+  "codetables_gf2/n45k24",
+  "codetables_gf2/n46k15",
+  "codetables_gf2/n47k25",
+  "codetables_gf2/n48k26",
+  "codetables_gf2/n49k4",
+  "codetables_gf2/n4k3",
+  "codetables_gf2/n50k19",
+  "codetables_gf2/n51k28",
+  "codetables_gf2/n52k15",
+  "codetables_gf2/n53k16",
+  "codetables_gf2/n54k31",
+  "codetables_gf2/n55k23",
+  "codetables_gf2/n56k17",
+  "codetables_gf2/n57k18",
+  "codetables_gf2/n58k3",
+  "codetables_gf2/n59k19",
+  "codetables_gf2/n5k3",
+  "codetables_gf2/n60k20",
+  "codetables_gf2/n61k18",
+  "codetables_gf2/n62k21",
+  "codetables_gf2/n63k23",
+  "codetables_gf2/n64k24",
+  "codetables_gf2/n65k31",
+  "codetables_gf2/n66k32",
+  "codetables_gf2/n67k33",
+  "codetables_gf2/n68k34",
+  "codetables_gf2/n69k35",
+  "codetables_gf2/n6k3",
+  "codetables_gf2/n70k36",
+  "codetables_gf2/n71k12",
+  "codetables_gf2/n72k37",
+  "codetables_gf2/n73k38",
+  "codetables_gf2/n74k9",
+  "codetables_gf2/n75k28",
+  "codetables_gf2/n76k40",
+  "codetables_gf2/n77k40",
+  "codetables_gf2/n78k29",
+  "codetables_gf2/n79k20",
+  "codetables_gf2/n7k3",
+  "codetables_gf2/n80k47",
+  "codetables_gf2/n81k48",
+  "codetables_gf2/n82k43",
+  "codetables_gf2/n83k41",
+  "codetables_gf2/n84k42",
+  "codetables_gf2/n85k23",
+  "codetables_gf2/n86k23",
+  "codetables_gf2/n87k45",
+  "codetables_gf2/n88k49",
+  "codetables_gf2/n89k32",
+  "codetables_gf2/n8k3",
+  "codetables_gf2/n90k33",
+  "codetables_gf2/n91k26",
+  "codetables_gf2/n92k52",
+  "codetables_gf2/n93k53",
+  "codetables_gf2/n94k54",
+  "codetables_gf2/n95k46",
+  "codetables_gf2/n96k48",
+  "codetables_gf2/n97k50",
+  "codetables_gf2/n98k51",
+  "codetables_gf2/n99k52",
+  "codetables_gf2/n9k5"
+ ],
+ "aliases": {
+  "n42k21": "eqr/n42_k21_d10"
+ },
+ "cases": {
+  "n2k1": {
+   "kind": "classical",
+   "n": 2,
+   "k": 1,
+   "d_reported": 2
+  },
+  "n3k1": {
+   "kind": "classical",
+   "n": 3,
+   "k": 1,
+   "d_reported": 3
+  },
+  "n3k2": {
+   "kind": "classical",
+   "n": 3,
+   "k": 2,
+   "d_reported": 2
+  },
+  "n4k1": {
+   "kind": "classical",
+   "n": 4,
+   "k": 1,
+   "d_reported": 4
+  },
+  "n4k2": {
+   "kind": "classical",
+   "n": 4,
+   "k": 2,
+   "d_reported": 2
+  },
+  "n4k3": {
+   "kind": "classical",
+   "n": 4,
+   "k": 3,
+   "d_reported": 2
+  },
+  "n5k1": {
+   "kind": "classical",
+   "n": 5,
+   "k": 1,
+   "d_reported": 5
+  },
+  "n5k2": {
+   "kind": "classical",
+   "n": 5,
+   "k": 2,
+   "d_reported": 3
+  },
+  "n5k3": {
+   "kind": "classical",
+   "n": 5,
+   "k": 3,
+   "d_reported": 2
+  },
+  "n5k4": {
+   "kind": "classical",
+   "n": 5,
+   "k": 4,
+   "d_reported": 2
+  },
+  "n6k1": {
+   "kind": "classical",
+   "n": 6,
+   "k": 1,
+   "d_reported": 6
+  },
+  "n6k2": {
+   "kind": "classical",
+   "n": 6,
+   "k": 2,
+   "d_reported": 4
+  },
+  "n6k3": {
+   "kind": "classical",
+   "n": 6,
+   "k": 3,
+   "d_reported": 3
+  },
+  "n6k4": {
+   "kind": "classical",
+   "n": 6,
+   "k": 4,
+   "d_reported": 2
+  },
+  "n6k5": {
+   "kind": "classical",
+   "n": 6,
+   "k": 5,
+   "d_reported": 2
+  },
+  "n7k1": {
+   "kind": "classical",
+   "n": 7,
+   "k": 1,
+   "d_reported": 7
+  },
+  "n7k2": {
+   "kind": "classical",
+   "n": 7,
+   "k": 2,
+   "d_reported": 4
+  },
+  "n7k3": {
+   "kind": "classical",
+   "n": 7,
+   "k": 3,
+   "d_reported": 4
+  },
+  "n7k4": {
+   "kind": "classical",
+   "n": 7,
+   "k": 4,
+   "d_reported": 3
+  },
+  "n7k5": {
+   "kind": "classical",
+   "n": 7,
+   "k": 5,
+   "d_reported": 2
+  },
+  "n7k6": {
+   "kind": "classical",
+   "n": 7,
+   "k": 6,
+   "d_reported": 2
+  },
+  "n8k1": {
+   "kind": "classical",
+   "n": 8,
+   "k": 1,
+   "d_reported": 8
+  },
+  "n8k2": {
+   "kind": "classical",
+   "n": 8,
+   "k": 2,
+   "d_reported": 5
+  },
+  "n8k3": {
+   "kind": "classical",
+   "n": 8,
+   "k": 3,
+   "d_reported": 4
+  },
+  "n8k4": {
+   "kind": "classical",
+   "n": 8,
+   "k": 4,
+   "d_reported": 4
+  },
+  "n8k5": {
+   "kind": "classical",
+   "n": 8,
+   "k": 5,
+   "d_reported": 2
+  },
+  "n8k6": {
+   "kind": "classical",
+   "n": 8,
+   "k": 6,
+   "d_reported": 2
+  },
+  "n8k7": {
+   "kind": "classical",
+   "n": 8,
+   "k": 7,
+   "d_reported": 2
+  },
+  "n9k1": {
+   "kind": "classical",
+   "n": 9,
+   "k": 1,
+   "d_reported": 9
+  },
+  "n9k2": {
+   "kind": "classical",
+   "n": 9,
+   "k": 2,
+   "d_reported": 6
+  },
+  "n9k3": {
+   "kind": "classical",
+   "n": 9,
+   "k": 3,
+   "d_reported": 4
+  },
+  "n9k4": {
+   "kind": "classical",
+   "n": 9,
+   "k": 4,
+   "d_reported": 4
+  },
+  "n9k5": {
+   "kind": "classical",
+   "n": 9,
+   "k": 5,
+   "d_reported": 3
+  },
+  "n9k6": {
+   "kind": "classical",
+   "n": 9,
+   "k": 6,
+   "d_reported": 2
+  },
+  "n9k7": {
+   "kind": "classical",
+   "n": 9,
+   "k": 7,
+   "d_reported": 2
+  },
+  "n9k8": {
+   "kind": "classical",
+   "n": 9,
+   "k": 8,
+   "d_reported": 2
+  },
+  "n10k1": {
+   "kind": "classical",
+   "n": 10,
+   "k": 1,
+   "d_reported": 10
+  },
+  "n10k2": {
+   "kind": "classical",
+   "n": 10,
+   "k": 2,
+   "d_reported": 6
+  },
+  "n10k3": {
+   "kind": "classical",
+   "n": 10,
+   "k": 3,
+   "d_reported": 5
+  },
+  "n10k4": {
+   "kind": "classical",
+   "n": 10,
+   "k": 4,
+   "d_reported": 4
+  },
+  "n10k5": {
+   "kind": "classical",
+   "n": 10,
+   "k": 5,
+   "d_reported": 4
+  },
+  "n10k6": {
+   "kind": "classical",
+   "n": 10,
+   "k": 6,
+   "d_reported": 3
+  },
+  "n10k7": {
+   "kind": "classical",
+   "n": 10,
+   "k": 7,
+   "d_reported": 2
+  },
+  "n10k8": {
+   "kind": "classical",
+   "n": 10,
+   "k": 8,
+   "d_reported": 2
+  },
+  "n10k9": {
+   "kind": "classical",
+   "n": 10,
+   "k": 9,
+   "d_reported": 2
+  },
+  "n11k1": {
+   "kind": "classical",
+   "n": 11,
+   "k": 1,
+   "d_reported": 11
+  },
+  "n11k2": {
+   "kind": "classical",
+   "n": 11,
+   "k": 2,
+   "d_reported": 7
+  },
+  "n11k3": {
+   "kind": "classical",
+   "n": 11,
+   "k": 3,
+   "d_reported": 6
+  },
+  "n11k4": {
+   "kind": "classical",
+   "n": 11,
+   "k": 4,
+   "d_reported": 5
+  },
+  "n11k5": {
+   "kind": "classical",
+   "n": 11,
+   "k": 5,
+   "d_reported": 4
+  },
+  "n11k6": {
+   "kind": "classical",
+   "n": 11,
+   "k": 6,
+   "d_reported": 4
+  },
+  "n11k7": {
+   "kind": "classical",
+   "n": 11,
+   "k": 7,
+   "d_reported": 3
+  },
+  "n11k8": {
+   "kind": "classical",
+   "n": 11,
+   "k": 8,
+   "d_reported": 2
+  },
+  "n11k9": {
+   "kind": "classical",
+   "n": 11,
+   "k": 9,
+   "d_reported": 2
+  },
+  "n11k10": {
+   "kind": "classical",
+   "n": 11,
+   "k": 10,
+   "d_reported": 2
+  },
+  "n12k1": {
+   "kind": "classical",
+   "n": 12,
+   "k": 1,
+   "d_reported": 12
+  },
+  "n12k2": {
+   "kind": "classical",
+   "n": 12,
+   "k": 2,
+   "d_reported": 8
+  },
+  "n12k3": {
+   "kind": "classical",
+   "n": 12,
+   "k": 3,
+   "d_reported": 6
+  },
+  "n12k4": {
+   "kind": "classical",
+   "n": 12,
+   "k": 4,
+   "d_reported": 6
+  },
+  "n12k5": {
+   "kind": "classical",
+   "n": 12,
+   "k": 5,
+   "d_reported": 4
+  },
+  "n12k6": {
+   "kind": "classical",
+   "n": 12,
+   "k": 6,
+   "d_reported": 4
+  },
+  "n12k7": {
+   "kind": "classical",
+   "n": 12,
+   "k": 7,
+   "d_reported": 4
+  },
+  "n12k8": {
+   "kind": "classical",
+   "n": 12,
+   "k": 8,
+   "d_reported": 3
+  },
+  "n12k9": {
+   "kind": "classical",
+   "n": 12,
+   "k": 9,
+   "d_reported": 2
+  },
+  "n12k10": {
+   "kind": "classical",
+   "n": 12,
+   "k": 10,
+   "d_reported": 2
+  },
+  "n12k11": {
+   "kind": "classical",
+   "n": 12,
+   "k": 11,
+   "d_reported": 2
+  },
+  "n13k1": {
+   "kind": "classical",
+   "n": 13,
+   "k": 1,
+   "d_reported": 13
+  },
+  "n13k2": {
+   "kind": "classical",
+   "n": 13,
+   "k": 2,
+   "d_reported": 8
+  },
+  "n13k3": {
+   "kind": "classical",
+   "n": 13,
+   "k": 3,
+   "d_reported": 7
+  },
+  "n13k4": {
+   "kind": "classical",
+   "n": 13,
+   "k": 4,
+   "d_reported": 6
+  },
+  "n13k5": {
+   "kind": "classical",
+   "n": 13,
+   "k": 5,
+   "d_reported": 5
+  },
+  "n13k6": {
+   "kind": "classical",
+   "n": 13,
+   "k": 6,
+   "d_reported": 4
+  },
+  "n13k7": {
+   "kind": "classical",
+   "n": 13,
+   "k": 7,
+   "d_reported": 4
+  },
+  "n13k8": {
+   "kind": "classical",
+   "n": 13,
+   "k": 8,
+   "d_reported": 4
+  },
+  "n13k9": {
+   "kind": "classical",
+   "n": 13,
+   "k": 9,
+   "d_reported": 3
+  },
+  "n13k10": {
+   "kind": "classical",
+   "n": 13,
+   "k": 10,
+   "d_reported": 2
+  },
+  "n13k11": {
+   "kind": "classical",
+   "n": 13,
+   "k": 11,
+   "d_reported": 2
+  },
+  "n13k12": {
+   "kind": "classical",
+   "n": 13,
+   "k": 12,
+   "d_reported": 2
+  },
+  "n14k1": {
+   "kind": "classical",
+   "n": 14,
+   "k": 1,
+   "d_reported": 14
+  },
+  "n14k2": {
+   "kind": "classical",
+   "n": 14,
+   "k": 2,
+   "d_reported": 9
+  },
+  "n14k3": {
+   "kind": "classical",
+   "n": 14,
+   "k": 3,
+   "d_reported": 8
+  },
+  "n14k4": {
+   "kind": "classical",
+   "n": 14,
+   "k": 4,
+   "d_reported": 7
+  },
+  "n14k5": {
+   "kind": "classical",
+   "n": 14,
+   "k": 5,
+   "d_reported": 6
+  },
+  "n14k6": {
+   "kind": "classical",
+   "n": 14,
+   "k": 6,
+   "d_reported": 5
+  },
+  "n14k7": {
+   "kind": "classical",
+   "n": 14,
+   "k": 7,
+   "d_reported": 4
+  },
+  "n14k8": {
+   "kind": "classical",
+   "n": 14,
+   "k": 8,
+   "d_reported": 4
+  },
+  "n14k9": {
+   "kind": "classical",
+   "n": 14,
+   "k": 9,
+   "d_reported": 4
+  },
+  "n14k10": {
+   "kind": "classical",
+   "n": 14,
+   "k": 10,
+   "d_reported": 3
+  },
+  "n14k11": {
+   "kind": "classical",
+   "n": 14,
+   "k": 11,
+   "d_reported": 2
+  },
+  "n14k12": {
+   "kind": "classical",
+   "n": 14,
+   "k": 12,
+   "d_reported": 2
+  },
+  "n14k13": {
+   "kind": "classical",
+   "n": 14,
+   "k": 13,
+   "d_reported": 2
+  },
+  "n15k1": {
+   "kind": "classical",
+   "n": 15,
+   "k": 1,
+   "d_reported": 15
+  },
+  "n15k2": {
+   "kind": "classical",
+   "n": 15,
+   "k": 2,
+   "d_reported": 10
+  },
+  "n15k3": {
+   "kind": "classical",
+   "n": 15,
+   "k": 3,
+   "d_reported": 8
+  },
+  "n15k4": {
+   "kind": "classical",
+   "n": 15,
+   "k": 4,
+   "d_reported": 8
+  },
+  "n15k5": {
+   "kind": "classical",
+   "n": 15,
+   "k": 5,
+   "d_reported": 7
+  },
+  "n15k6": {
+   "kind": "classical",
+   "n": 15,
+   "k": 6,
+   "d_reported": 6
+  },
+  "n15k7": {
+   "kind": "classical",
+   "n": 15,
+   "k": 7,
+   "d_reported": 5
+  },
+  "n15k8": {
+   "kind": "classical",
+   "n": 15,
+   "k": 8,
+   "d_reported": 4
+  },
+  "n15k9": {
+   "kind": "classical",
+   "n": 15,
+   "k": 9,
+   "d_reported": 4
+  },
+  "n15k10": {
+   "kind": "classical",
+   "n": 15,
+   "k": 10,
+   "d_reported": 4
+  },
+  "n15k11": {
+   "kind": "classical",
+   "n": 15,
+   "k": 11,
+   "d_reported": 3
+  },
+  "n15k12": {
+   "kind": "classical",
+   "n": 15,
+   "k": 12,
+   "d_reported": 2
+  },
+  "n15k13": {
+   "kind": "classical",
+   "n": 15,
+   "k": 13,
+   "d_reported": 2
+  },
+  "n15k14": {
+   "kind": "classical",
+   "n": 15,
+   "k": 14,
+   "d_reported": 2
+  },
+  "n16k1": {
+   "kind": "classical",
+   "n": 16,
+   "k": 1,
+   "d_reported": 16
+  },
+  "n16k2": {
+   "kind": "classical",
+   "n": 16,
+   "k": 2,
+   "d_reported": 10
+  },
+  "n16k3": {
+   "kind": "classical",
+   "n": 16,
+   "k": 3,
+   "d_reported": 8
+  },
+  "n16k4": {
+   "kind": "classical",
+   "n": 16,
+   "k": 4,
+   "d_reported": 8
+  },
+  "n16k5": {
+   "kind": "classical",
+   "n": 16,
+   "k": 5,
+   "d_reported": 8
+  },
+  "n16k6": {
+   "kind": "classical",
+   "n": 16,
+   "k": 6,
+   "d_reported": 6
+  },
+  "n16k7": {
+   "kind": "classical",
+   "n": 16,
+   "k": 7,
+   "d_reported": 6
+  },
+  "n16k8": {
+   "kind": "classical",
+   "n": 16,
+   "k": 8,
+   "d_reported": 5
+  },
+  "n16k9": {
+   "kind": "classical",
+   "n": 16,
+   "k": 9,
+   "d_reported": 4
+  },
+  "n16k10": {
+   "kind": "classical",
+   "n": 16,
+   "k": 10,
+   "d_reported": 4
+  },
+  "n16k11": {
+   "kind": "classical",
+   "n": 16,
+   "k": 11,
+   "d_reported": 4
+  },
+  "n16k12": {
+   "kind": "classical",
+   "n": 16,
+   "k": 12,
+   "d_reported": 2
+  },
+  "n16k13": {
+   "kind": "classical",
+   "n": 16,
+   "k": 13,
+   "d_reported": 2
+  },
+  "n16k14": {
+   "kind": "classical",
+   "n": 16,
+   "k": 14,
+   "d_reported": 2
+  },
+  "n16k15": {
+   "kind": "classical",
+   "n": 16,
+   "k": 15,
+   "d_reported": 2
+  },
+  "n17k1": {
+   "kind": "classical",
+   "n": 17,
+   "k": 1,
+   "d_reported": 17
+  },
+  "n17k2": {
+   "kind": "classical",
+   "n": 17,
+   "k": 2,
+   "d_reported": 11
+  },
+  "n17k3": {
+   "kind": "classical",
+   "n": 17,
+   "k": 3,
+   "d_reported": 9
+  },
+  "n17k4": {
+   "kind": "classical",
+   "n": 17,
+   "k": 4,
+   "d_reported": 8
+  },
+  "n17k5": {
+   "kind": "classical",
+   "n": 17,
+   "k": 5,
+   "d_reported": 8
+  },
+  "n17k6": {
+   "kind": "classical",
+   "n": 17,
+   "k": 6,
+   "d_reported": 7
+  },
+  "n17k7": {
+   "kind": "classical",
+   "n": 17,
+   "k": 7,
+   "d_reported": 6
+  },
+  "n17k8": {
+   "kind": "classical",
+   "n": 17,
+   "k": 8,
+   "d_reported": 6
+  },
+  "n17k9": {
+   "kind": "classical",
+   "n": 17,
+   "k": 9,
+   "d_reported": 5
+  },
+  "n17k10": {
+   "kind": "classical",
+   "n": 17,
+   "k": 10,
+   "d_reported": 4
+  },
+  "n17k11": {
+   "kind": "classical",
+   "n": 17,
+   "k": 11,
+   "d_reported": 4
+  },
+  "n17k12": {
+   "kind": "classical",
+   "n": 17,
+   "k": 12,
+   "d_reported": 3
+  },
+  "n17k13": {
+   "kind": "classical",
+   "n": 17,
+   "k": 13,
+   "d_reported": 2
+  },
+  "n17k14": {
+   "kind": "classical",
+   "n": 17,
+   "k": 14,
+   "d_reported": 2
+  },
+  "n17k15": {
+   "kind": "classical",
+   "n": 17,
+   "k": 15,
+   "d_reported": 2
+  },
+  "n17k16": {
+   "kind": "classical",
+   "n": 17,
+   "k": 16,
+   "d_reported": 2
+  },
+  "n18k1": {
+   "kind": "classical",
+   "n": 18,
+   "k": 1,
+   "d_reported": 18
+  },
+  "n18k2": {
+   "kind": "classical",
+   "n": 18,
+   "k": 2,
+   "d_reported": 12
+  },
+  "n18k3": {
+   "kind": "classical",
+   "n": 18,
+   "k": 3,
+   "d_reported": 10
+  },
+  "n18k4": {
+   "kind": "classical",
+   "n": 18,
+   "k": 4,
+   "d_reported": 8
+  },
+  "n18k5": {
+   "kind": "classical",
+   "n": 18,
+   "k": 5,
+   "d_reported": 8
+  },
+  "n18k6": {
+   "kind": "classical",
+   "n": 18,
+   "k": 6,
+   "d_reported": 8
+  },
+  "n18k7": {
+   "kind": "classical",
+   "n": 18,
+   "k": 7,
+   "d_reported": 7
+  },
+  "n18k8": {
+   "kind": "classical",
+   "n": 18,
+   "k": 8,
+   "d_reported": 6
+  },
+  "n18k9": {
+   "kind": "classical",
+   "n": 18,
+   "k": 9,
+   "d_reported": 6
+  },
+  "n18k10": {
+   "kind": "classical",
+   "n": 18,
+   "k": 10,
+   "d_reported": 4
+  },
+  "n18k11": {
+   "kind": "classical",
+   "n": 18,
+   "k": 11,
+   "d_reported": 4
+  },
+  "n18k12": {
+   "kind": "classical",
+   "n": 18,
+   "k": 12,
+   "d_reported": 4
+  },
+  "n18k13": {
+   "kind": "classical",
+   "n": 18,
+   "k": 13,
+   "d_reported": 3
+  },
+  "n18k14": {
+   "kind": "classical",
+   "n": 18,
+   "k": 14,
+   "d_reported": 2
+  },
+  "n18k15": {
+   "kind": "classical",
+   "n": 18,
+   "k": 15,
+   "d_reported": 2
+  },
+  "n18k16": {
+   "kind": "classical",
+   "n": 18,
+   "k": 16,
+   "d_reported": 2
+  },
+  "n18k17": {
+   "kind": "classical",
+   "n": 18,
+   "k": 17,
+   "d_reported": 2
+  },
+  "n19k1": {
+   "kind": "classical",
+   "n": 19,
+   "k": 1,
+   "d_reported": 19
+  },
+  "n19k2": {
+   "kind": "classical",
+   "n": 19,
+   "k": 2,
+   "d_reported": 12
+  },
+  "n19k3": {
+   "kind": "classical",
+   "n": 19,
+   "k": 3,
+   "d_reported": 10
+  },
+  "n19k4": {
+   "kind": "classical",
+   "n": 19,
+   "k": 4,
+   "d_reported": 9
+  },
+  "n19k5": {
+   "kind": "classical",
+   "n": 19,
+   "k": 5,
+   "d_reported": 8
+  },
+  "n19k6": {
+   "kind": "classical",
+   "n": 19,
+   "k": 6,
+   "d_reported": 8
+  },
+  "n19k7": {
+   "kind": "classical",
+   "n": 19,
+   "k": 7,
+   "d_reported": 8
+  },
+  "n19k8": {
+   "kind": "classical",
+   "n": 19,
+   "k": 8,
+   "d_reported": 7
+  },
+  "n19k9": {
+   "kind": "classical",
+   "n": 19,
+   "k": 9,
+   "d_reported": 6
+  },
+  "n19k10": {
+   "kind": "classical",
+   "n": 19,
+   "k": 10,
+   "d_reported": 5
+  },
+  "n19k11": {
+   "kind": "classical",
+   "n": 19,
+   "k": 11,
+   "d_reported": 4
+  },
+  "n19k12": {
+   "kind": "classical",
+   "n": 19,
+   "k": 12,
+   "d_reported": 4
+  },
+  "n19k13": {
+   "kind": "classical",
+   "n": 19,
+   "k": 13,
+   "d_reported": 4
+  },
+  "n19k14": {
+   "kind": "classical",
+   "n": 19,
+   "k": 14,
+   "d_reported": 3
+  },
+  "n19k15": {
+   "kind": "classical",
+   "n": 19,
+   "k": 15,
+   "d_reported": 2
+  },
+  "n19k16": {
+   "kind": "classical",
+   "n": 19,
+   "k": 16,
+   "d_reported": 2
+  },
+  "n19k17": {
+   "kind": "classical",
+   "n": 19,
+   "k": 17,
+   "d_reported": 2
+  },
+  "n19k18": {
+   "kind": "classical",
+   "n": 19,
+   "k": 18,
+   "d_reported": 2
+  },
+  "n20k1": {
+   "kind": "classical",
+   "n": 20,
+   "k": 1,
+   "d_reported": 20
+  },
+  "n20k2": {
+   "kind": "classical",
+   "n": 20,
+   "k": 2,
+   "d_reported": 13
+  },
+  "n20k3": {
+   "kind": "classical",
+   "n": 20,
+   "k": 3,
+   "d_reported": 11
+  },
+  "n20k4": {
+   "kind": "classical",
+   "n": 20,
+   "k": 4,
+   "d_reported": 10
+  },
+  "n20k5": {
+   "kind": "classical",
+   "n": 20,
+   "k": 5,
+   "d_reported": 9
+  },
+  "n20k6": {
+   "kind": "classical",
+   "n": 20,
+   "k": 6,
+   "d_reported": 8
+  },
+  "n20k7": {
+   "kind": "classical",
+   "n": 20,
+   "k": 7,
+   "d_reported": 8
+  },
+  "n20k8": {
+   "kind": "classical",
+   "n": 20,
+   "k": 8,
+   "d_reported": 8
+  },
+  "n20k9": {
+   "kind": "classical",
+   "n": 20,
+   "k": 9,
+   "d_reported": 7
+  },
+  "n20k10": {
+   "kind": "classical",
+   "n": 20,
+   "k": 10,
+   "d_reported": 6
+  },
+  "n20k11": {
+   "kind": "classical",
+   "n": 20,
+   "k": 11,
+   "d_reported": 5
+  },
+  "n20k12": {
+   "kind": "classical",
+   "n": 20,
+   "k": 12,
+   "d_reported": 4
+  },
+  "n20k13": {
+   "kind": "classical",
+   "n": 20,
+   "k": 13,
+   "d_reported": 4
+  },
+  "n20k14": {
+   "kind": "classical",
+   "n": 20,
+   "k": 14,
+   "d_reported": 4
+  },
+  "n20k15": {
+   "kind": "classical",
+   "n": 20,
+   "k": 15,
+   "d_reported": 3
+  },
+  "n20k16": {
+   "kind": "classical",
+   "n": 20,
+   "k": 16,
+   "d_reported": 2
+  },
+  "n20k17": {
+   "kind": "classical",
+   "n": 20,
+   "k": 17,
+   "d_reported": 2
+  },
+  "n20k18": {
+   "kind": "classical",
+   "n": 20,
+   "k": 18,
+   "d_reported": 2
+  },
+  "n20k19": {
+   "kind": "classical",
+   "n": 20,
+   "k": 19,
+   "d_reported": 2
+  },
+  "n21k1": {
+   "kind": "classical",
+   "n": 21,
+   "k": 1,
+   "d_reported": 21
+  },
+  "n21k2": {
+   "kind": "classical",
+   "n": 21,
+   "k": 2,
+   "d_reported": 14
+  },
+  "n21k3": {
+   "kind": "classical",
+   "n": 21,
+   "k": 3,
+   "d_reported": 12
+  },
+  "n21k4": {
+   "kind": "classical",
+   "n": 21,
+   "k": 4,
+   "d_reported": 10
+  },
+  "n21k5": {
+   "kind": "classical",
+   "n": 21,
+   "k": 5,
+   "d_reported": 10
+  },
+  "n21k6": {
+   "kind": "classical",
+   "n": 21,
+   "k": 6,
+   "d_reported": 8
+  },
+  "n21k7": {
+   "kind": "classical",
+   "n": 21,
+   "k": 7,
+   "d_reported": 8
+  },
+  "n21k8": {
+   "kind": "classical",
+   "n": 21,
+   "k": 8,
+   "d_reported": 8
+  },
+  "n21k9": {
+   "kind": "classical",
+   "n": 21,
+   "k": 9,
+   "d_reported": 8
+  },
+  "n21k10": {
+   "kind": "classical",
+   "n": 21,
+   "k": 10,
+   "d_reported": 7
+  },
+  "n21k11": {
+   "kind": "classical",
+   "n": 21,
+   "k": 11,
+   "d_reported": 6
+  },
+  "n21k12": {
+   "kind": "classical",
+   "n": 21,
+   "k": 12,
+   "d_reported": 5
+  },
+  "n21k13": {
+   "kind": "classical",
+   "n": 21,
+   "k": 13,
+   "d_reported": 4
+  },
+  "n21k14": {
+   "kind": "classical",
+   "n": 21,
+   "k": 14,
+   "d_reported": 4
+  },
+  "n21k15": {
+   "kind": "classical",
+   "n": 21,
+   "k": 15,
+   "d_reported": 4
+  },
+  "n21k16": {
+   "kind": "classical",
+   "n": 21,
+   "k": 16,
+   "d_reported": 3
+  },
+  "n21k17": {
+   "kind": "classical",
+   "n": 21,
+   "k": 17,
+   "d_reported": 2
+  },
+  "n21k18": {
+   "kind": "classical",
+   "n": 21,
+   "k": 18,
+   "d_reported": 2
+  },
+  "n21k19": {
+   "kind": "classical",
+   "n": 21,
+   "k": 19,
+   "d_reported": 2
+  },
+  "n21k20": {
+   "kind": "classical",
+   "n": 21,
+   "k": 20,
+   "d_reported": 2
+  },
+  "n22k1": {
+   "kind": "classical",
+   "n": 22,
+   "k": 1,
+   "d_reported": 22
+  },
+  "n22k2": {
+   "kind": "classical",
+   "n": 22,
+   "k": 2,
+   "d_reported": 14
+  },
+  "n22k3": {
+   "kind": "classical",
+   "n": 22,
+   "k": 3,
+   "d_reported": 12
+  },
+  "n22k4": {
+   "kind": "classical",
+   "n": 22,
+   "k": 4,
+   "d_reported": 11
+  },
+  "n22k5": {
+   "kind": "classical",
+   "n": 22,
+   "k": 5,
+   "d_reported": 10
+  },
+  "n22k6": {
+   "kind": "classical",
+   "n": 22,
+   "k": 6,
+   "d_reported": 9
+  },
+  "n22k7": {
+   "kind": "classical",
+   "n": 22,
+   "k": 7,
+   "d_reported": 8
+  },
+  "n22k8": {
+   "kind": "classical",
+   "n": 22,
+   "k": 8,
+   "d_reported": 8
+  },
+  "n22k9": {
+   "kind": "classical",
+   "n": 22,
+   "k": 9,
+   "d_reported": 8
+  },
+  "n22k10": {
+   "kind": "classical",
+   "n": 22,
+   "k": 10,
+   "d_reported": 8
+  },
+  "n22k11": {
+   "kind": "classical",
+   "n": 22,
+   "k": 11,
+   "d_reported": 7
+  },
+  "n22k12": {
+   "kind": "classical",
+   "n": 22,
+   "k": 12,
+   "d_reported": 6
+  },
+  "n22k13": {
+   "kind": "classical",
+   "n": 22,
+   "k": 13,
+   "d_reported": 5
+  },
+  "n22k14": {
+   "kind": "classical",
+   "n": 22,
+   "k": 14,
+   "d_reported": 4
+  },
+  "n22k15": {
+   "kind": "classical",
+   "n": 22,
+   "k": 15,
+   "d_reported": 4
+  },
+  "n22k16": {
+   "kind": "classical",
+   "n": 22,
+   "k": 16,
+   "d_reported": 4
+  },
+  "n22k17": {
+   "kind": "classical",
+   "n": 22,
+   "k": 17,
+   "d_reported": 3
+  },
+  "n22k18": {
+   "kind": "classical",
+   "n": 22,
+   "k": 18,
+   "d_reported": 2
+  },
+  "n22k19": {
+   "kind": "classical",
+   "n": 22,
+   "k": 19,
+   "d_reported": 2
+  },
+  "n22k20": {
+   "kind": "classical",
+   "n": 22,
+   "k": 20,
+   "d_reported": 2
+  },
+  "n22k21": {
+   "kind": "classical",
+   "n": 22,
+   "k": 21,
+   "d_reported": 2
+  },
+  "n23k1": {
+   "kind": "classical",
+   "n": 23,
+   "k": 1,
+   "d_reported": 23
+  },
+  "n23k2": {
+   "kind": "classical",
+   "n": 23,
+   "k": 2,
+   "d_reported": 15
+  },
+  "n23k3": {
+   "kind": "classical",
+   "n": 23,
+   "k": 3,
+   "d_reported": 12
+  },
+  "n23k4": {
+   "kind": "classical",
+   "n": 23,
+   "k": 4,
+   "d_reported": 12
+  },
+  "n23k5": {
+   "kind": "classical",
+   "n": 23,
+   "k": 5,
+   "d_reported": 11
+  },
+  "n23k6": {
+   "kind": "classical",
+   "n": 23,
+   "k": 6,
+   "d_reported": 10
+  },
+  "n23k7": {
+   "kind": "classical",
+   "n": 23,
+   "k": 7,
+   "d_reported": 9
+  },
+  "n23k8": {
+   "kind": "classical",
+   "n": 23,
+   "k": 8,
+   "d_reported": 8
+  },
+  "n23k9": {
+   "kind": "classical",
+   "n": 23,
+   "k": 9,
+   "d_reported": 8
+  },
+  "n23k10": {
+   "kind": "classical",
+   "n": 23,
+   "k": 10,
+   "d_reported": 8
+  },
+  "n23k11": {
+   "kind": "classical",
+   "n": 23,
+   "k": 11,
+   "d_reported": 8
+  },
+  "n23k12": {
+   "kind": "classical",
+   "n": 23,
+   "k": 12,
+   "d_reported": 7
+  },
+  "n23k13": {
+   "kind": "classical",
+   "n": 23,
+   "k": 13,
+   "d_reported": 6
+  },
+  "n23k14": {
+   "kind": "classical",
+   "n": 23,
+   "k": 14,
+   "d_reported": 5
+  },
+  "n23k15": {
+   "kind": "classical",
+   "n": 23,
+   "k": 15,
+   "d_reported": 4
+  },
+  "n23k16": {
+   "kind": "classical",
+   "n": 23,
+   "k": 16,
+   "d_reported": 4
+  },
+  "n23k17": {
+   "kind": "classical",
+   "n": 23,
+   "k": 17,
+   "d_reported": 4
+  },
+  "n23k18": {
+   "kind": "classical",
+   "n": 23,
+   "k": 18,
+   "d_reported": 3
+  },
+  "n23k19": {
+   "kind": "classical",
+   "n": 23,
+   "k": 19,
+   "d_reported": 2
+  },
+  "n23k20": {
+   "kind": "classical",
+   "n": 23,
+   "k": 20,
+   "d_reported": 2
+  },
+  "n23k21": {
+   "kind": "classical",
+   "n": 23,
+   "k": 21,
+   "d_reported": 2
+  },
+  "n23k22": {
+   "kind": "classical",
+   "n": 23,
+   "k": 22,
+   "d_reported": 2
+  },
+  "n24k1": {
+   "kind": "classical",
+   "n": 24,
+   "k": 1,
+   "d_reported": 24
+  },
+  "n24k2": {
+   "kind": "classical",
+   "n": 24,
+   "k": 2,
+   "d_reported": 16
+  },
+  "n24k3": {
+   "kind": "classical",
+   "n": 24,
+   "k": 3,
+   "d_reported": 13
+  },
+  "n24k4": {
+   "kind": "classical",
+   "n": 24,
+   "k": 4,
+   "d_reported": 12
+  },
+  "n24k5": {
+   "kind": "classical",
+   "n": 24,
+   "k": 5,
+   "d_reported": 12
+  },
+  "n24k6": {
+   "kind": "classical",
+   "n": 24,
+   "k": 6,
+   "d_reported": 10
+  },
+  "n24k7": {
+   "kind": "classical",
+   "n": 24,
+   "k": 7,
+   "d_reported": 10
+  },
+  "n24k8": {
+   "kind": "classical",
+   "n": 24,
+   "k": 8,
+   "d_reported": 8
+  },
+  "n24k9": {
+   "kind": "classical",
+   "n": 24,
+   "k": 9,
+   "d_reported": 8
+  },
+  "n24k10": {
+   "kind": "classical",
+   "n": 24,
+   "k": 10,
+   "d_reported": 8
+  },
+  "n24k11": {
+   "kind": "classical",
+   "n": 24,
+   "k": 11,
+   "d_reported": 8
+  },
+  "n24k12": {
+   "kind": "classical",
+   "n": 24,
+   "k": 12,
+   "d_reported": 8
+  },
+  "n24k13": {
+   "kind": "classical",
+   "n": 24,
+   "k": 13,
+   "d_reported": 6
+  },
+  "n24k14": {
+   "kind": "classical",
+   "n": 24,
+   "k": 14,
+   "d_reported": 6
+  },
+  "n24k15": {
+   "kind": "classical",
+   "n": 24,
+   "k": 15,
+   "d_reported": 4
+  },
+  "n24k16": {
+   "kind": "classical",
+   "n": 24,
+   "k": 16,
+   "d_reported": 4
+  },
+  "n24k17": {
+   "kind": "classical",
+   "n": 24,
+   "k": 17,
+   "d_reported": 4
+  },
+  "n24k18": {
+   "kind": "classical",
+   "n": 24,
+   "k": 18,
+   "d_reported": 4
+  },
+  "n24k19": {
+   "kind": "classical",
+   "n": 24,
+   "k": 19,
+   "d_reported": 3
+  },
+  "n24k20": {
+   "kind": "classical",
+   "n": 24,
+   "k": 20,
+   "d_reported": 2
+  },
+  "n24k21": {
+   "kind": "classical",
+   "n": 24,
+   "k": 21,
+   "d_reported": 2
+  },
+  "n24k22": {
+   "kind": "classical",
+   "n": 24,
+   "k": 22,
+   "d_reported": 2
+  },
+  "n24k23": {
+   "kind": "classical",
+   "n": 24,
+   "k": 23,
+   "d_reported": 2
+  },
+  "n25k1": {
+   "kind": "classical",
+   "n": 25,
+   "k": 1,
+   "d_reported": 25
+  },
+  "n25k2": {
+   "kind": "classical",
+   "n": 25,
+   "k": 2,
+   "d_reported": 16
+  },
+  "n25k3": {
+   "kind": "classical",
+   "n": 25,
+   "k": 3,
+   "d_reported": 14
+  },
+  "n25k4": {
+   "kind": "classical",
+   "n": 25,
+   "k": 4,
+   "d_reported": 12
+  },
+  "n25k5": {
+   "kind": "classical",
+   "n": 25,
+   "k": 5,
+   "d_reported": 12
+  },
+  "n25k6": {
+   "kind": "classical",
+   "n": 25,
+   "k": 6,
+   "d_reported": 11
+  },
+  "n25k7": {
+   "kind": "classical",
+   "n": 25,
+   "k": 7,
+   "d_reported": 10
+  },
+  "n25k8": {
+   "kind": "classical",
+   "n": 25,
+   "k": 8,
+   "d_reported": 9
+  },
+  "n25k9": {
+   "kind": "classical",
+   "n": 25,
+   "k": 9,
+   "d_reported": 8
+  },
+  "n25k10": {
+   "kind": "classical",
+   "n": 25,
+   "k": 10,
+   "d_reported": 8
+  },
+  "n25k11": {
+   "kind": "classical",
+   "n": 25,
+   "k": 11,
+   "d_reported": 8
+  },
+  "n25k12": {
+   "kind": "classical",
+   "n": 25,
+   "k": 12,
+   "d_reported": 8
+  },
+  "n25k13": {
+   "kind": "classical",
+   "n": 25,
+   "k": 13,
+   "d_reported": 6
+  },
+  "n25k14": {
+   "kind": "classical",
+   "n": 25,
+   "k": 14,
+   "d_reported": 6
+  },
+  "n25k15": {
+   "kind": "classical",
+   "n": 25,
+   "k": 15,
+   "d_reported": 5
+  },
+  "n25k16": {
+   "kind": "classical",
+   "n": 25,
+   "k": 16,
+   "d_reported": 4
+  },
+  "n25k17": {
+   "kind": "classical",
+   "n": 25,
+   "k": 17,
+   "d_reported": 4
+  },
+  "n25k18": {
+   "kind": "classical",
+   "n": 25,
+   "k": 18,
+   "d_reported": 4
+  },
+  "n25k19": {
+   "kind": "classical",
+   "n": 25,
+   "k": 19,
+   "d_reported": 4
+  },
+  "n25k20": {
+   "kind": "classical",
+   "n": 25,
+   "k": 20,
+   "d_reported": 3
+  },
+  "n25k21": {
+   "kind": "classical",
+   "n": 25,
+   "k": 21,
+   "d_reported": 2
+  },
+  "n25k22": {
+   "kind": "classical",
+   "n": 25,
+   "k": 22,
+   "d_reported": 2
+  },
+  "n25k23": {
+   "kind": "classical",
+   "n": 25,
+   "k": 23,
+   "d_reported": 2
+  },
+  "n25k24": {
+   "kind": "classical",
+   "n": 25,
+   "k": 24,
+   "d_reported": 2
+  },
+  "n26k1": {
+   "kind": "classical",
+   "n": 26,
+   "k": 1,
+   "d_reported": 26
+  },
+  "n26k2": {
+   "kind": "classical",
+   "n": 26,
+   "k": 2,
+   "d_reported": 17
+  },
+  "n26k3": {
+   "kind": "classical",
+   "n": 26,
+   "k": 3,
+   "d_reported": 14
+  },
+  "n26k4": {
+   "kind": "classical",
+   "n": 26,
+   "k": 4,
+   "d_reported": 13
+  },
+  "n26k5": {
+   "kind": "classical",
+   "n": 26,
+   "k": 5,
+   "d_reported": 12
+  },
+  "n26k6": {
+   "kind": "classical",
+   "n": 26,
+   "k": 6,
+   "d_reported": 12
+  },
+  "n26k7": {
+   "kind": "classical",
+   "n": 26,
+   "k": 7,
+   "d_reported": 11
+  },
+  "n26k8": {
+   "kind": "classical",
+   "n": 26,
+   "k": 8,
+   "d_reported": 10
+  },
+  "n26k9": {
+   "kind": "classical",
+   "n": 26,
+   "k": 9,
+   "d_reported": 9
+  },
+  "n26k10": {
+   "kind": "classical",
+   "n": 26,
+   "k": 10,
+   "d_reported": 8
+  },
+  "n26k11": {
+   "kind": "classical",
+   "n": 26,
+   "k": 11,
+   "d_reported": 8
+  },
+  "n26k12": {
+   "kind": "classical",
+   "n": 26,
+   "k": 12,
+   "d_reported": 8
+  },
+  "n26k13": {
+   "kind": "classical",
+   "n": 26,
+   "k": 13,
+   "d_reported": 7
+  },
+  "n26k14": {
+   "kind": "classical",
+   "n": 26,
+   "k": 14,
+   "d_reported": 6
+  },
+  "n26k15": {
+   "kind": "classical",
+   "n": 26,
+   "k": 15,
+   "d_reported": 6
+  },
+  "n26k16": {
+   "kind": "classical",
+   "n": 26,
+   "k": 16,
+   "d_reported": 5
+  },
+  "n26k17": {
+   "kind": "classical",
+   "n": 26,
+   "k": 17,
+   "d_reported": 4
+  },
+  "n26k18": {
+   "kind": "classical",
+   "n": 26,
+   "k": 18,
+   "d_reported": 4
+  },
+  "n26k19": {
+   "kind": "classical",
+   "n": 26,
+   "k": 19,
+   "d_reported": 4
+  },
+  "n26k20": {
+   "kind": "classical",
+   "n": 26,
+   "k": 20,
+   "d_reported": 4
+  },
+  "n26k21": {
+   "kind": "classical",
+   "n": 26,
+   "k": 21,
+   "d_reported": 3
+  },
+  "n26k22": {
+   "kind": "classical",
+   "n": 26,
+   "k": 22,
+   "d_reported": 2
+  },
+  "n26k23": {
+   "kind": "classical",
+   "n": 26,
+   "k": 23,
+   "d_reported": 2
+  },
+  "n26k24": {
+   "kind": "classical",
+   "n": 26,
+   "k": 24,
+   "d_reported": 2
+  },
+  "n26k25": {
+   "kind": "classical",
+   "n": 26,
+   "k": 25,
+   "d_reported": 2
+  },
+  "n27k1": {
+   "kind": "classical",
+   "n": 27,
+   "k": 1,
+   "d_reported": 27
+  },
+  "n27k2": {
+   "kind": "classical",
+   "n": 27,
+   "k": 2,
+   "d_reported": 18
+  },
+  "n27k3": {
+   "kind": "classical",
+   "n": 27,
+   "k": 3,
+   "d_reported": 15
+  },
+  "n27k4": {
+   "kind": "classical",
+   "n": 27,
+   "k": 4,
+   "d_reported": 14
+  },
+  "n27k5": {
+   "kind": "classical",
+   "n": 27,
+   "k": 5,
+   "d_reported": 13
+  },
+  "n27k6": {
+   "kind": "classical",
+   "n": 27,
+   "k": 6,
+   "d_reported": 12
+  },
+  "n27k7": {
+   "kind": "classical",
+   "n": 27,
+   "k": 7,
+   "d_reported": 12
+  },
+  "n27k8": {
+   "kind": "classical",
+   "n": 27,
+   "k": 8,
+   "d_reported": 10
+  },
+  "n27k9": {
+   "kind": "classical",
+   "n": 27,
+   "k": 9,
+   "d_reported": 10
+  },
+  "n27k10": {
+   "kind": "classical",
+   "n": 27,
+   "k": 10,
+   "d_reported": 9
+  },
+  "n27k11": {
+   "kind": "classical",
+   "n": 27,
+   "k": 11,
+   "d_reported": 8
+  },
+  "n27k12": {
+   "kind": "classical",
+   "n": 27,
+   "k": 12,
+   "d_reported": 8
+  },
+  "n27k13": {
+   "kind": "classical",
+   "n": 27,
+   "k": 13,
+   "d_reported": 8
+  },
+  "n27k14": {
+   "kind": "classical",
+   "n": 27,
+   "k": 14,
+   "d_reported": 7
+  },
+  "n27k15": {
+   "kind": "classical",
+   "n": 27,
+   "k": 15,
+   "d_reported": 6
+  },
+  "n27k16": {
+   "kind": "classical",
+   "n": 27,
+   "k": 16,
+   "d_reported": 6
+  },
+  "n27k17": {
+   "kind": "classical",
+   "n": 27,
+   "k": 17,
+   "d_reported": 5
+  },
+  "n27k18": {
+   "kind": "classical",
+   "n": 27,
+   "k": 18,
+   "d_reported": 4
+  },
+  "n27k19": {
+   "kind": "classical",
+   "n": 27,
+   "k": 19,
+   "d_reported": 4
+  },
+  "n27k20": {
+   "kind": "classical",
+   "n": 27,
+   "k": 20,
+   "d_reported": 4
+  },
+  "n27k21": {
+   "kind": "classical",
+   "n": 27,
+   "k": 21,
+   "d_reported": 4
+  },
+  "n27k22": {
+   "kind": "classical",
+   "n": 27,
+   "k": 22,
+   "d_reported": 3
+  },
+  "n27k23": {
+   "kind": "classical",
+   "n": 27,
+   "k": 23,
+   "d_reported": 2
+  },
+  "n27k24": {
+   "kind": "classical",
+   "n": 27,
+   "k": 24,
+   "d_reported": 2
+  },
+  "n27k25": {
+   "kind": "classical",
+   "n": 27,
+   "k": 25,
+   "d_reported": 2
+  },
+  "n27k26": {
+   "kind": "classical",
+   "n": 27,
+   "k": 26,
+   "d_reported": 2
+  },
+  "n28k1": {
+   "kind": "classical",
+   "n": 28,
+   "k": 1,
+   "d_reported": 28
+  },
+  "n28k2": {
+   "kind": "classical",
+   "n": 28,
+   "k": 2,
+   "d_reported": 18
+  },
+  "n28k3": {
+   "kind": "classical",
+   "n": 28,
+   "k": 3,
+   "d_reported": 16
+  },
+  "n28k4": {
+   "kind": "classical",
+   "n": 28,
+   "k": 4,
+   "d_reported": 14
+  },
+  "n28k5": {
+   "kind": "classical",
+   "n": 28,
+   "k": 5,
+   "d_reported": 14
+  },
+  "n28k6": {
+   "kind": "classical",
+   "n": 28,
+   "k": 6,
+   "d_reported": 12
+  },
+  "n28k7": {
+   "kind": "classical",
+   "n": 28,
+   "k": 7,
+   "d_reported": 12
+  },
+  "n28k8": {
+   "kind": "classical",
+   "n": 28,
+   "k": 8,
+   "d_reported": 11
+  },
+  "n28k9": {
+   "kind": "classical",
+   "n": 28,
+   "k": 9,
+   "d_reported": 10
+  },
+  "n28k10": {
+   "kind": "classical",
+   "n": 28,
+   "k": 10,
+   "d_reported": 10
+  },
+  "n28k11": {
+   "kind": "classical",
+   "n": 28,
+   "k": 11,
+   "d_reported": 8
+  },
+  "n28k12": {
+   "kind": "classical",
+   "n": 28,
+   "k": 12,
+   "d_reported": 8
+  },
+  "n28k13": {
+   "kind": "classical",
+   "n": 28,
+   "k": 13,
+   "d_reported": 8
+  },
+  "n28k14": {
+   "kind": "classical",
+   "n": 28,
+   "k": 14,
+   "d_reported": 8
+  },
+  "n28k15": {
+   "kind": "classical",
+   "n": 28,
+   "k": 15,
+   "d_reported": 6
+  },
+  "n28k16": {
+   "kind": "classical",
+   "n": 28,
+   "k": 16,
+   "d_reported": 6
+  },
+  "n28k17": {
+   "kind": "classical",
+   "n": 28,
+   "k": 17,
+   "d_reported": 6
+  },
+  "n28k18": {
+   "kind": "classical",
+   "n": 28,
+   "k": 18,
+   "d_reported": 5
+  },
+  "n28k19": {
+   "kind": "classical",
+   "n": 28,
+   "k": 19,
+   "d_reported": 4
+  },
+  "n28k20": {
+   "kind": "classical",
+   "n": 28,
+   "k": 20,
+   "d_reported": 4
+  },
+  "n28k21": {
+   "kind": "classical",
+   "n": 28,
+   "k": 21,
+   "d_reported": 4
+  },
+  "n28k22": {
+   "kind": "classical",
+   "n": 28,
+   "k": 22,
+   "d_reported": 4
+  },
+  "n28k23": {
+   "kind": "classical",
+   "n": 28,
+   "k": 23,
+   "d_reported": 3
+  },
+  "n28k24": {
+   "kind": "classical",
+   "n": 28,
+   "k": 24,
+   "d_reported": 2
+  },
+  "n28k25": {
+   "kind": "classical",
+   "n": 28,
+   "k": 25,
+   "d_reported": 2
+  },
+  "n28k26": {
+   "kind": "classical",
+   "n": 28,
+   "k": 26,
+   "d_reported": 2
+  },
+  "n28k27": {
+   "kind": "classical",
+   "n": 28,
+   "k": 27,
+   "d_reported": 2
+  },
+  "n29k1": {
+   "kind": "classical",
+   "n": 29,
+   "k": 1,
+   "d_reported": 29
+  },
+  "n29k2": {
+   "kind": "classical",
+   "n": 29,
+   "k": 2,
+   "d_reported": 19
+  },
+  "n29k3": {
+   "kind": "classical",
+   "n": 29,
+   "k": 3,
+   "d_reported": 16
+  },
+  "n29k4": {
+   "kind": "classical",
+   "n": 29,
+   "k": 4,
+   "d_reported": 15
+  },
+  "n29k5": {
+   "kind": "classical",
+   "n": 29,
+   "k": 5,
+   "d_reported": 14
+  },
+  "n29k6": {
+   "kind": "classical",
+   "n": 29,
+   "k": 6,
+   "d_reported": 13
+  },
+  "n29k7": {
+   "kind": "classical",
+   "n": 29,
+   "k": 7,
+   "d_reported": 12
+  },
+  "n29k8": {
+   "kind": "classical",
+   "n": 29,
+   "k": 8,
+   "d_reported": 12
+  },
+  "n29k9": {
+   "kind": "classical",
+   "n": 29,
+   "k": 9,
+   "d_reported": 11
+  },
+  "n29k10": {
+   "kind": "classical",
+   "n": 29,
+   "k": 10,
+   "d_reported": 10
+  },
+  "n29k11": {
+   "kind": "classical",
+   "n": 29,
+   "k": 11,
+   "d_reported": 9
+  },
+  "n29k12": {
+   "kind": "classical",
+   "n": 29,
+   "k": 12,
+   "d_reported": 8
+  },
+  "n29k13": {
+   "kind": "classical",
+   "n": 29,
+   "k": 13,
+   "d_reported": 8
+  },
+  "n29k14": {
+   "kind": "classical",
+   "n": 29,
+   "k": 14,
+   "d_reported": 8
+  },
+  "n29k15": {
+   "kind": "classical",
+   "n": 29,
+   "k": 15,
+   "d_reported": 7
+  },
+  "n29k16": {
+   "kind": "classical",
+   "n": 29,
+   "k": 16,
+   "d_reported": 6
+  },
+  "n29k17": {
+   "kind": "classical",
+   "n": 29,
+   "k": 17,
+   "d_reported": 6
+  },
+  "n29k18": {
+   "kind": "classical",
+   "n": 29,
+   "k": 18,
+   "d_reported": 6
+  },
+  "n29k19": {
+   "kind": "classical",
+   "n": 29,
+   "k": 19,
+   "d_reported": 5
+  },
+  "n29k20": {
+   "kind": "classical",
+   "n": 29,
+   "k": 20,
+   "d_reported": 4
+  },
+  "n29k21": {
+   "kind": "classical",
+   "n": 29,
+   "k": 21,
+   "d_reported": 4
+  },
+  "n29k22": {
+   "kind": "classical",
+   "n": 29,
+   "k": 22,
+   "d_reported": 4
+  },
+  "n29k23": {
+   "kind": "classical",
+   "n": 29,
+   "k": 23,
+   "d_reported": 4
+  },
+  "n29k24": {
+   "kind": "classical",
+   "n": 29,
+   "k": 24,
+   "d_reported": 3
+  },
+  "n29k25": {
+   "kind": "classical",
+   "n": 29,
+   "k": 25,
+   "d_reported": 2
+  },
+  "n29k26": {
+   "kind": "classical",
+   "n": 29,
+   "k": 26,
+   "d_reported": 2
+  },
+  "n29k27": {
+   "kind": "classical",
+   "n": 29,
+   "k": 27,
+   "d_reported": 2
+  },
+  "n29k28": {
+   "kind": "classical",
+   "n": 29,
+   "k": 28,
+   "d_reported": 2
+  },
+  "n30k1": {
+   "kind": "classical",
+   "n": 30,
+   "k": 1,
+   "d_reported": 30
+  },
+  "n30k2": {
+   "kind": "classical",
+   "n": 30,
+   "k": 2,
+   "d_reported": 20
+  },
+  "n30k3": {
+   "kind": "classical",
+   "n": 30,
+   "k": 3,
+   "d_reported": 16
+  },
+  "n30k4": {
+   "kind": "classical",
+   "n": 30,
+   "k": 4,
+   "d_reported": 16
+  },
+  "n30k5": {
+   "kind": "classical",
+   "n": 30,
+   "k": 5,
+   "d_reported": 15
+  },
+  "n30k6": {
+   "kind": "classical",
+   "n": 30,
+   "k": 6,
+   "d_reported": 14
+  },
+  "n30k7": {
+   "kind": "classical",
+   "n": 30,
+   "k": 7,
+   "d_reported": 12
+  },
+  "n30k8": {
+   "kind": "classical",
+   "n": 30,
+   "k": 8,
+   "d_reported": 12
+  },
+  "n30k9": {
+   "kind": "classical",
+   "n": 30,
+   "k": 9,
+   "d_reported": 12
+  },
+  "n30k10": {
+   "kind": "classical",
+   "n": 30,
+   "k": 10,
+   "d_reported": 11
+  },
+  "n30k11": {
+   "kind": "classical",
+   "n": 30,
+   "k": 11,
+   "d_reported": 10
+  },
+  "n30k12": {
+   "kind": "classical",
+   "n": 30,
+   "k": 12,
+   "d_reported": 9
+  },
+  "n30k13": {
+   "kind": "classical",
+   "n": 30,
+   "k": 13,
+   "d_reported": 8
+  },
+  "n30k14": {
+   "kind": "classical",
+   "n": 30,
+   "k": 14,
+   "d_reported": 8
+  },
+  "n30k15": {
+   "kind": "classical",
+   "n": 30,
+   "k": 15,
+   "d_reported": 8
+  },
+  "n30k16": {
+   "kind": "classical",
+   "n": 30,
+   "k": 16,
+   "d_reported": 7
+  },
+  "n30k17": {
+   "kind": "classical",
+   "n": 30,
+   "k": 17,
+   "d_reported": 6
+  },
+  "n30k18": {
+   "kind": "classical",
+   "n": 30,
+   "k": 18,
+   "d_reported": 6
+  },
+  "n30k19": {
+   "kind": "classical",
+   "n": 30,
+   "k": 19,
+   "d_reported": 6
+  },
+  "n30k20": {
+   "kind": "classical",
+   "n": 30,
+   "k": 20,
+   "d_reported": 5
+  },
+  "n30k21": {
+   "kind": "classical",
+   "n": 30,
+   "k": 21,
+   "d_reported": 4
+  },
+  "n30k22": {
+   "kind": "classical",
+   "n": 30,
+   "k": 22,
+   "d_reported": 4
+  },
+  "n30k23": {
+   "kind": "classical",
+   "n": 30,
+   "k": 23,
+   "d_reported": 4
+  },
+  "n30k24": {
+   "kind": "classical",
+   "n": 30,
+   "k": 24,
+   "d_reported": 4
+  },
+  "n30k25": {
+   "kind": "classical",
+   "n": 30,
+   "k": 25,
+   "d_reported": 3
+  },
+  "n30k26": {
+   "kind": "classical",
+   "n": 30,
+   "k": 26,
+   "d_reported": 2
+  },
+  "n30k27": {
+   "kind": "classical",
+   "n": 30,
+   "k": 27,
+   "d_reported": 2
+  },
+  "n30k28": {
+   "kind": "classical",
+   "n": 30,
+   "k": 28,
+   "d_reported": 2
+  },
+  "n30k29": {
+   "kind": "classical",
+   "n": 30,
+   "k": 29,
+   "d_reported": 2
+  },
+  "n31k1": {
+   "kind": "classical",
+   "n": 31,
+   "k": 1,
+   "d_reported": 31
+  },
+  "n31k2": {
+   "kind": "classical",
+   "n": 31,
+   "k": 2,
+   "d_reported": 20
+  },
+  "n31k3": {
+   "kind": "classical",
+   "n": 31,
+   "k": 3,
+   "d_reported": 17
+  },
+  "n31k4": {
+   "kind": "classical",
+   "n": 31,
+   "k": 4,
+   "d_reported": 16
+  },
+  "n31k5": {
+   "kind": "classical",
+   "n": 31,
+   "k": 5,
+   "d_reported": 16
+  },
+  "n31k6": {
+   "kind": "classical",
+   "n": 31,
+   "k": 6,
+   "d_reported": 15
+  },
+  "n31k7": {
+   "kind": "classical",
+   "n": 31,
+   "k": 7,
+   "d_reported": 13
+  },
+  "n31k8": {
+   "kind": "classical",
+   "n": 31,
+   "k": 8,
+   "d_reported": 12
+  },
+  "n31k9": {
+   "kind": "classical",
+   "n": 31,
+   "k": 9,
+   "d_reported": 12
+  },
+  "n31k10": {
+   "kind": "classical",
+   "n": 31,
+   "k": 10,
+   "d_reported": 12
+  },
+  "n31k11": {
+   "kind": "classical",
+   "n": 31,
+   "k": 11,
+   "d_reported": 11
+  },
+  "n31k12": {
+   "kind": "classical",
+   "n": 31,
+   "k": 12,
+   "d_reported": 10
+  },
+  "n31k13": {
+   "kind": "classical",
+   "n": 31,
+   "k": 13,
+   "d_reported": 9
+  },
+  "n31k14": {
+   "kind": "classical",
+   "n": 31,
+   "k": 14,
+   "d_reported": 8
+  },
+  "n31k15": {
+   "kind": "classical",
+   "n": 31,
+   "k": 15,
+   "d_reported": 8
+  },
+  "n31k16": {
+   "kind": "classical",
+   "n": 31,
+   "k": 16,
+   "d_reported": 8
+  },
+  "n31k17": {
+   "kind": "classical",
+   "n": 31,
+   "k": 17,
+   "d_reported": 7
+  },
+  "n31k18": {
+   "kind": "classical",
+   "n": 31,
+   "k": 18,
+   "d_reported": 6
+  },
+  "n31k19": {
+   "kind": "classical",
+   "n": 31,
+   "k": 19,
+   "d_reported": 6
+  },
+  "n31k20": {
+   "kind": "classical",
+   "n": 31,
+   "k": 20,
+   "d_reported": 6
+  },
+  "n31k21": {
+   "kind": "classical",
+   "n": 31,
+   "k": 21,
+   "d_reported": 5
+  },
+  "n31k22": {
+   "kind": "classical",
+   "n": 31,
+   "k": 22,
+   "d_reported": 4
+  },
+  "n31k23": {
+   "kind": "classical",
+   "n": 31,
+   "k": 23,
+   "d_reported": 4
+  },
+  "n31k24": {
+   "kind": "classical",
+   "n": 31,
+   "k": 24,
+   "d_reported": 4
+  },
+  "n31k25": {
+   "kind": "classical",
+   "n": 31,
+   "k": 25,
+   "d_reported": 4
+  },
+  "n31k26": {
+   "kind": "classical",
+   "n": 31,
+   "k": 26,
+   "d_reported": 3
+  },
+  "n31k27": {
+   "kind": "classical",
+   "n": 31,
+   "k": 27,
+   "d_reported": 2
+  },
+  "n31k28": {
+   "kind": "classical",
+   "n": 31,
+   "k": 28,
+   "d_reported": 2
+  },
+  "n31k29": {
+   "kind": "classical",
+   "n": 31,
+   "k": 29,
+   "d_reported": 2
+  },
+  "n31k30": {
+   "kind": "classical",
+   "n": 31,
+   "k": 30,
+   "d_reported": 2
+  },
+  "n32k1": {
+   "kind": "classical",
+   "n": 32,
+   "k": 1,
+   "d_reported": 32
+  },
+  "n32k2": {
+   "kind": "classical",
+   "n": 32,
+   "k": 2,
+   "d_reported": 21
+  },
+  "n32k3": {
+   "kind": "classical",
+   "n": 32,
+   "k": 3,
+   "d_reported": 18
+  },
+  "n32k4": {
+   "kind": "classical",
+   "n": 32,
+   "k": 4,
+   "d_reported": 16
+  },
+  "n32k5": {
+   "kind": "classical",
+   "n": 32,
+   "k": 5,
+   "d_reported": 16
+  },
+  "n32k6": {
+   "kind": "classical",
+   "n": 32,
+   "k": 6,
+   "d_reported": 16
+  },
+  "n32k7": {
+   "kind": "classical",
+   "n": 32,
+   "k": 7,
+   "d_reported": 14
+  },
+  "n32k8": {
+   "kind": "classical",
+   "n": 32,
+   "k": 8,
+   "d_reported": 13
+  },
+  "n32k9": {
+   "kind": "classical",
+   "n": 32,
+   "k": 9,
+   "d_reported": 12
+  },
+  "n32k10": {
+   "kind": "classical",
+   "n": 32,
+   "k": 10,
+   "d_reported": 12
+  },
+  "n32k11": {
+   "kind": "classical",
+   "n": 32,
+   "k": 11,
+   "d_reported": 12
+  },
+  "n32k12": {
+   "kind": "classical",
+   "n": 32,
+   "k": 12,
+   "d_reported": 10
+  },
+  "n32k13": {
+   "kind": "classical",
+   "n": 32,
+   "k": 13,
+   "d_reported": 10
+  },
+  "n32k14": {
+   "kind": "classical",
+   "n": 32,
+   "k": 14,
+   "d_reported": 8
+  },
+  "n32k15": {
+   "kind": "classical",
+   "n": 32,
+   "k": 15,
+   "d_reported": 8
+  },
+  "n32k16": {
+   "kind": "classical",
+   "n": 32,
+   "k": 16,
+   "d_reported": 8
+  },
+  "n32k17": {
+   "kind": "classical",
+   "n": 32,
+   "k": 17,
+   "d_reported": 8
+  },
+  "n32k18": {
+   "kind": "classical",
+   "n": 32,
+   "k": 18,
+   "d_reported": 6
+  },
+  "n32k19": {
+   "kind": "classical",
+   "n": 32,
+   "k": 19,
+   "d_reported": 6
+  },
+  "n32k20": {
+   "kind": "classical",
+   "n": 32,
+   "k": 20,
+   "d_reported": 6
+  },
+  "n32k21": {
+   "kind": "classical",
+   "n": 32,
+   "k": 21,
+   "d_reported": 6
+  },
+  "n32k22": {
+   "kind": "classical",
+   "n": 32,
+   "k": 22,
+   "d_reported": 5
+  },
+  "n32k23": {
+   "kind": "classical",
+   "n": 32,
+   "k": 23,
+   "d_reported": 4
+  },
+  "n32k24": {
+   "kind": "classical",
+   "n": 32,
+   "k": 24,
+   "d_reported": 4
+  },
+  "n32k25": {
+   "kind": "classical",
+   "n": 32,
+   "k": 25,
+   "d_reported": 4
+  },
+  "n32k26": {
+   "kind": "classical",
+   "n": 32,
+   "k": 26,
+   "d_reported": 4
+  },
+  "n32k27": {
+   "kind": "classical",
+   "n": 32,
+   "k": 27,
+   "d_reported": 2
+  },
+  "n32k28": {
+   "kind": "classical",
+   "n": 32,
+   "k": 28,
+   "d_reported": 2
+  },
+  "n32k29": {
+   "kind": "classical",
+   "n": 32,
+   "k": 29,
+   "d_reported": 2
+  },
+  "n32k30": {
+   "kind": "classical",
+   "n": 32,
+   "k": 30,
+   "d_reported": 2
+  },
+  "n32k31": {
+   "kind": "classical",
+   "n": 32,
+   "k": 31,
+   "d_reported": 2
+  },
+  "n33k1": {
+   "kind": "classical",
+   "n": 33,
+   "k": 1,
+   "d_reported": 33
+  },
+  "n33k2": {
+   "kind": "classical",
+   "n": 33,
+   "k": 2,
+   "d_reported": 22
+  },
+  "n33k3": {
+   "kind": "classical",
+   "n": 33,
+   "k": 3,
+   "d_reported": 18
+  },
+  "n33k4": {
+   "kind": "classical",
+   "n": 33,
+   "k": 4,
+   "d_reported": 16
+  },
+  "n33k5": {
+   "kind": "classical",
+   "n": 33,
+   "k": 5,
+   "d_reported": 16
+  },
+  "n33k6": {
+   "kind": "classical",
+   "n": 33,
+   "k": 6,
+   "d_reported": 16
+  },
+  "n33k7": {
+   "kind": "classical",
+   "n": 33,
+   "k": 7,
+   "d_reported": 14
+  },
+  "n33k8": {
+   "kind": "classical",
+   "n": 33,
+   "k": 8,
+   "d_reported": 14
+  },
+  "n33k9": {
+   "kind": "classical",
+   "n": 33,
+   "k": 9,
+   "d_reported": 12
+  },
+  "n33k10": {
+   "kind": "classical",
+   "n": 33,
+   "k": 10,
+   "d_reported": 12
+  },
+  "n33k11": {
+   "kind": "classical",
+   "n": 33,
+   "k": 11,
+   "d_reported": 12
+  },
+  "n33k12": {
+   "kind": "classical",
+   "n": 33,
+   "k": 12,
+   "d_reported": 11
+  },
+  "n33k13": {
+   "kind": "classical",
+   "n": 33,
+   "k": 13,
+   "d_reported": 10
+  },
+  "n33k14": {
+   "kind": "classical",
+   "n": 33,
+   "k": 14,
+   "d_reported": 9
+  },
+  "n33k15": {
+   "kind": "classical",
+   "n": 33,
+   "k": 15,
+   "d_reported": 8
+  },
+  "n33k16": {
+   "kind": "classical",
+   "n": 33,
+   "k": 16,
+   "d_reported": 8
+  },
+  "n33k17": {
+   "kind": "classical",
+   "n": 33,
+   "k": 17,
+   "d_reported": 8
+  },
+  "n33k18": {
+   "kind": "classical",
+   "n": 33,
+   "k": 18,
+   "d_reported": 7
+  },
+  "n33k19": {
+   "kind": "classical",
+   "n": 33,
+   "k": 19,
+   "d_reported": 6
+  },
+  "n33k20": {
+   "kind": "classical",
+   "n": 33,
+   "k": 20,
+   "d_reported": 6
+  },
+  "n33k21": {
+   "kind": "classical",
+   "n": 33,
+   "k": 21,
+   "d_reported": 6
+  },
+  "n33k22": {
+   "kind": "classical",
+   "n": 33,
+   "k": 22,
+   "d_reported": 6
+  },
+  "n33k23": {
+   "kind": "classical",
+   "n": 33,
+   "k": 23,
+   "d_reported": 5
+  },
+  "n33k24": {
+   "kind": "classical",
+   "n": 33,
+   "k": 24,
+   "d_reported": 4
+  },
+  "n33k25": {
+   "kind": "classical",
+   "n": 33,
+   "k": 25,
+   "d_reported": 4
+  },
+  "n33k26": {
+   "kind": "classical",
+   "n": 33,
+   "k": 26,
+   "d_reported": 4
+  },
+  "n33k27": {
+   "kind": "classical",
+   "n": 33,
+   "k": 27,
+   "d_reported": 3
+  },
+  "n33k28": {
+   "kind": "classical",
+   "n": 33,
+   "k": 28,
+   "d_reported": 2
+  },
+  "n33k29": {
+   "kind": "classical",
+   "n": 33,
+   "k": 29,
+   "d_reported": 2
+  },
+  "n33k30": {
+   "kind": "classical",
+   "n": 33,
+   "k": 30,
+   "d_reported": 2
+  },
+  "n33k31": {
+   "kind": "classical",
+   "n": 33,
+   "k": 31,
+   "d_reported": 2
+  },
+  "n33k32": {
+   "kind": "classical",
+   "n": 33,
+   "k": 32,
+   "d_reported": 2
+  },
+  "n34k1": {
+   "kind": "classical",
+   "n": 34,
+   "k": 1,
+   "d_reported": 34
+  },
+  "n34k2": {
+   "kind": "classical",
+   "n": 34,
+   "k": 2,
+   "d_reported": 22
+  },
+  "n34k3": {
+   "kind": "classical",
+   "n": 34,
+   "k": 3,
+   "d_reported": 19
+  },
+  "n34k4": {
+   "kind": "classical",
+   "n": 34,
+   "k": 4,
+   "d_reported": 17
+  },
+  "n34k5": {
+   "kind": "classical",
+   "n": 34,
+   "k": 5,
+   "d_reported": 16
+  },
+  "n34k6": {
+   "kind": "classical",
+   "n": 34,
+   "k": 6,
+   "d_reported": 16
+  },
+  "n34k7": {
+   "kind": "classical",
+   "n": 34,
+   "k": 7,
+   "d_reported": 15
+  },
+  "n34k8": {
+   "kind": "classical",
+   "n": 34,
+   "k": 8,
+   "d_reported": 14
+  },
+  "n34k9": {
+   "kind": "classical",
+   "n": 34,
+   "k": 9,
+   "d_reported": 13
+  },
+  "n34k10": {
+   "kind": "classical",
+   "n": 34,
+   "k": 10,
+   "d_reported": 12
+  },
+  "n34k11": {
+   "kind": "classical",
+   "n": 34,
+   "k": 11,
+   "d_reported": 12
+  },
+  "n34k12": {
+   "kind": "classical",
+   "n": 34,
+   "k": 12,
+   "d_reported": 12
+  },
+  "n34k13": {
+   "kind": "classical",
+   "n": 34,
+   "k": 13,
+   "d_reported": 10
+  },
+  "n34k14": {
+   "kind": "classical",
+   "n": 34,
+   "k": 14,
+   "d_reported": 10
+  },
+  "n34k15": {
+   "kind": "classical",
+   "n": 34,
+   "k": 15,
+   "d_reported": 9
+  },
+  "n34k16": {
+   "kind": "classical",
+   "n": 34,
+   "k": 16,
+   "d_reported": 8
+  },
+  "n34k17": {
+   "kind": "classical",
+   "n": 34,
+   "k": 17,
+   "d_reported": 8
+  },
+  "n34k18": {
+   "kind": "classical",
+   "n": 34,
+   "k": 18,
+   "d_reported": 8
+  },
+  "n34k19": {
+   "kind": "classical",
+   "n": 34,
+   "k": 19,
+   "d_reported": 7
+  },
+  "n34k20": {
+   "kind": "classical",
+   "n": 34,
+   "k": 20,
+   "d_reported": 6
+  },
+  "n34k21": {
+   "kind": "classical",
+   "n": 34,
+   "k": 21,
+   "d_reported": 6
+  },
+  "n34k22": {
+   "kind": "classical",
+   "n": 34,
+   "k": 22,
+   "d_reported": 6
+  },
+  "n34k23": {
+   "kind": "classical",
+   "n": 34,
+   "k": 23,
+   "d_reported": 6
+  },
+  "n34k24": {
+   "kind": "classical",
+   "n": 34,
+   "k": 24,
+   "d_reported": 4
+  },
+  "n34k25": {
+   "kind": "classical",
+   "n": 34,
+   "k": 25,
+   "d_reported": 4
+  },
+  "n34k26": {
+   "kind": "classical",
+   "n": 34,
+   "k": 26,
+   "d_reported": 4
+  },
+  "n34k27": {
+   "kind": "classical",
+   "n": 34,
+   "k": 27,
+   "d_reported": 4
+  },
+  "n34k28": {
+   "kind": "classical",
+   "n": 34,
+   "k": 28,
+   "d_reported": 3
+  },
+  "n34k29": {
+   "kind": "classical",
+   "n": 34,
+   "k": 29,
+   "d_reported": 2
+  },
+  "n34k30": {
+   "kind": "classical",
+   "n": 34,
+   "k": 30,
+   "d_reported": 2
+  },
+  "n34k31": {
+   "kind": "classical",
+   "n": 34,
+   "k": 31,
+   "d_reported": 2
+  },
+  "n34k32": {
+   "kind": "classical",
+   "n": 34,
+   "k": 32,
+   "d_reported": 2
+  },
+  "n34k33": {
+   "kind": "classical",
+   "n": 34,
+   "k": 33,
+   "d_reported": 2
+  },
+  "n35k1": {
+   "kind": "classical",
+   "n": 35,
+   "k": 1,
+   "d_reported": 35
+  },
+  "n35k2": {
+   "kind": "classical",
+   "n": 35,
+   "k": 2,
+   "d_reported": 23
+  },
+  "n35k3": {
+   "kind": "classical",
+   "n": 35,
+   "k": 3,
+   "d_reported": 20
+  },
+  "n35k4": {
+   "kind": "classical",
+   "n": 35,
+   "k": 4,
+   "d_reported": 18
+  },
+  "n35k5": {
+   "kind": "classical",
+   "n": 35,
+   "k": 5,
+   "d_reported": 16
+  },
+  "n35k6": {
+   "kind": "classical",
+   "n": 35,
+   "k": 6,
+   "d_reported": 16
+  },
+  "n35k7": {
+   "kind": "classical",
+   "n": 35,
+   "k": 7,
+   "d_reported": 16
+  },
+  "n35k8": {
+   "kind": "classical",
+   "n": 35,
+   "k": 8,
+   "d_reported": 15
+  },
+  "n35k9": {
+   "kind": "classical",
+   "n": 35,
+   "k": 9,
+   "d_reported": 14
+  },
+  "n35k10": {
+   "kind": "classical",
+   "n": 35,
+   "k": 10,
+   "d_reported": 12
+  },
+  "n35k11": {
+   "kind": "classical",
+   "n": 35,
+   "k": 11,
+   "d_reported": 12
+  },
+  "n35k12": {
+   "kind": "classical",
+   "n": 35,
+   "k": 12,
+   "d_reported": 12
+  },
+  "n35k13": {
+   "kind": "classical",
+   "n": 35,
+   "k": 13,
+   "d_reported": 11
+  },
+  "n35k14": {
+   "kind": "classical",
+   "n": 35,
+   "k": 14,
+   "d_reported": 10
+  },
+  "n35k15": {
+   "kind": "classical",
+   "n": 35,
+   "k": 15,
+   "d_reported": 10
+  },
+  "n35k16": {
+   "kind": "classical",
+   "n": 35,
+   "k": 16,
+   "d_reported": 9
+  },
+  "n35k17": {
+   "kind": "classical",
+   "n": 35,
+   "k": 17,
+   "d_reported": 8
+  },
+  "n35k18": {
+   "kind": "classical",
+   "n": 35,
+   "k": 18,
+   "d_reported": 8
+  },
+  "n35k19": {
+   "kind": "classical",
+   "n": 35,
+   "k": 19,
+   "d_reported": 8
+  },
+  "n35k20": {
+   "kind": "classical",
+   "n": 35,
+   "k": 20,
+   "d_reported": 7
+  },
+  "n35k21": {
+   "kind": "classical",
+   "n": 35,
+   "k": 21,
+   "d_reported": 6
+  },
+  "n35k22": {
+   "kind": "classical",
+   "n": 35,
+   "k": 22,
+   "d_reported": 6
+  },
+  "n35k23": {
+   "kind": "classical",
+   "n": 35,
+   "k": 23,
+   "d_reported": 6
+  },
+  "n35k24": {
+   "kind": "classical",
+   "n": 35,
+   "k": 24,
+   "d_reported": 5
+  },
+  "n35k25": {
+   "kind": "classical",
+   "n": 35,
+   "k": 25,
+   "d_reported": 4
+  },
+  "n35k26": {
+   "kind": "classical",
+   "n": 35,
+   "k": 26,
+   "d_reported": 4
+  },
+  "n35k27": {
+   "kind": "classical",
+   "n": 35,
+   "k": 27,
+   "d_reported": 4
+  },
+  "n35k28": {
+   "kind": "classical",
+   "n": 35,
+   "k": 28,
+   "d_reported": 4
+  },
+  "n35k29": {
+   "kind": "classical",
+   "n": 35,
+   "k": 29,
+   "d_reported": 3
+  },
+  "n35k30": {
+   "kind": "classical",
+   "n": 35,
+   "k": 30,
+   "d_reported": 2
+  },
+  "n35k31": {
+   "kind": "classical",
+   "n": 35,
+   "k": 31,
+   "d_reported": 2
+  },
+  "n35k32": {
+   "kind": "classical",
+   "n": 35,
+   "k": 32,
+   "d_reported": 2
+  },
+  "n35k33": {
+   "kind": "classical",
+   "n": 35,
+   "k": 33,
+   "d_reported": 2
+  },
+  "n35k34": {
+   "kind": "classical",
+   "n": 35,
+   "k": 34,
+   "d_reported": 2
+  },
+  "n36k1": {
+   "kind": "classical",
+   "n": 36,
+   "k": 1,
+   "d_reported": 36
+  },
+  "n36k2": {
+   "kind": "classical",
+   "n": 36,
+   "k": 2,
+   "d_reported": 24
+  },
+  "n36k3": {
+   "kind": "classical",
+   "n": 36,
+   "k": 3,
+   "d_reported": 20
+  },
+  "n36k4": {
+   "kind": "classical",
+   "n": 36,
+   "k": 4,
+   "d_reported": 18
+  },
+  "n36k5": {
+   "kind": "classical",
+   "n": 36,
+   "k": 5,
+   "d_reported": 17
+  },
+  "n36k6": {
+   "kind": "classical",
+   "n": 36,
+   "k": 6,
+   "d_reported": 16
+  },
+  "n36k7": {
+   "kind": "classical",
+   "n": 36,
+   "k": 7,
+   "d_reported": 16
+  },
+  "n36k8": {
+   "kind": "classical",
+   "n": 36,
+   "k": 8,
+   "d_reported": 16
+  },
+  "n36k9": {
+   "kind": "classical",
+   "n": 36,
+   "k": 9,
+   "d_reported": 14
+  },
+  "n36k10": {
+   "kind": "classical",
+   "n": 36,
+   "k": 10,
+   "d_reported": 13
+  },
+  "n36k11": {
+   "kind": "classical",
+   "n": 36,
+   "k": 11,
+   "d_reported": 12
+  },
+  "n36k12": {
+   "kind": "classical",
+   "n": 36,
+   "k": 12,
+   "d_reported": 12
+  },
+  "n36k13": {
+   "kind": "classical",
+   "n": 36,
+   "k": 13,
+   "d_reported": 12
+  },
+  "n36k14": {
+   "kind": "classical",
+   "n": 36,
+   "k": 14,
+   "d_reported": 11
+  },
+  "n36k15": {
+   "kind": "classical",
+   "n": 36,
+   "k": 15,
+   "d_reported": 10
+  },
+  "n36k16": {
+   "kind": "classical",
+   "n": 36,
+   "k": 16,
+   "d_reported": 10
+  },
+  "n36k17": {
+   "kind": "classical",
+   "n": 36,
+   "k": 17,
+   "d_reported": 8
+  },
+  "n36k18": {
+   "kind": "classical",
+   "n": 36,
+   "k": 18,
+   "d_reported": 8
+  },
+  "n36k19": {
+   "kind": "classical",
+   "n": 36,
+   "k": 19,
+   "d_reported": 8
+  },
+  "n36k20": {
+   "kind": "classical",
+   "n": 36,
+   "k": 20,
+   "d_reported": 8
+  },
+  "n36k21": {
+   "kind": "classical",
+   "n": 36,
+   "k": 21,
+   "d_reported": 7
+  },
+  "n36k22": {
+   "kind": "classical",
+   "n": 36,
+   "k": 22,
+   "d_reported": 6
+  },
+  "n36k23": {
+   "kind": "classical",
+   "n": 36,
+   "k": 23,
+   "d_reported": 6
+  },
+  "n36k24": {
+   "kind": "classical",
+   "n": 36,
+   "k": 24,
+   "d_reported": 6
+  },
+  "n36k25": {
+   "kind": "classical",
+   "n": 36,
+   "k": 25,
+   "d_reported": 5
+  },
+  "n36k26": {
+   "kind": "classical",
+   "n": 36,
+   "k": 26,
+   "d_reported": 4
+  },
+  "n36k27": {
+   "kind": "classical",
+   "n": 36,
+   "k": 27,
+   "d_reported": 4
+  },
+  "n36k28": {
+   "kind": "classical",
+   "n": 36,
+   "k": 28,
+   "d_reported": 4
+  },
+  "n36k29": {
+   "kind": "classical",
+   "n": 36,
+   "k": 29,
+   "d_reported": 4
+  },
+  "n36k30": {
+   "kind": "classical",
+   "n": 36,
+   "k": 30,
+   "d_reported": 3
+  },
+  "n36k31": {
+   "kind": "classical",
+   "n": 36,
+   "k": 31,
+   "d_reported": 2
+  },
+  "n36k32": {
+   "kind": "classical",
+   "n": 36,
+   "k": 32,
+   "d_reported": 2
+  },
+  "n36k33": {
+   "kind": "classical",
+   "n": 36,
+   "k": 33,
+   "d_reported": 2
+  },
+  "n36k34": {
+   "kind": "classical",
+   "n": 36,
+   "k": 34,
+   "d_reported": 2
+  },
+  "n36k35": {
+   "kind": "classical",
+   "n": 36,
+   "k": 35,
+   "d_reported": 2
+  },
+  "n37k1": {
+   "kind": "classical",
+   "n": 37,
+   "k": 1,
+   "d_reported": 37
+  },
+  "n37k2": {
+   "kind": "classical",
+   "n": 37,
+   "k": 2,
+   "d_reported": 24
+  },
+  "n37k3": {
+   "kind": "classical",
+   "n": 37,
+   "k": 3,
+   "d_reported": 20
+  },
+  "n37k4": {
+   "kind": "classical",
+   "n": 37,
+   "k": 4,
+   "d_reported": 19
+  },
+  "n37k5": {
+   "kind": "classical",
+   "n": 37,
+   "k": 5,
+   "d_reported": 18
+  },
+  "n37k6": {
+   "kind": "classical",
+   "n": 37,
+   "k": 6,
+   "d_reported": 17
+  },
+  "n37k7": {
+   "kind": "classical",
+   "n": 37,
+   "k": 7,
+   "d_reported": 16
+  },
+  "n37k8": {
+   "kind": "classical",
+   "n": 37,
+   "k": 8,
+   "d_reported": 16
+  },
+  "n37k9": {
+   "kind": "classical",
+   "n": 37,
+   "k": 9,
+   "d_reported": 15
+  },
+  "n37k10": {
+   "kind": "classical",
+   "n": 37,
+   "k": 10,
+   "d_reported": 14
+  },
+  "n37k11": {
+   "kind": "classical",
+   "n": 37,
+   "k": 11,
+   "d_reported": 13
+  },
+  "n37k12": {
+   "kind": "classical",
+   "n": 37,
+   "k": 12,
+   "d_reported": 12
+  },
+  "n37k13": {
+   "kind": "classical",
+   "n": 37,
+   "k": 13,
+   "d_reported": 12
+  },
+  "n37k14": {
+   "kind": "classical",
+   "n": 37,
+   "k": 14,
+   "d_reported": 12
+  },
+  "n37k15": {
+   "kind": "classical",
+   "n": 37,
+   "k": 15,
+   "d_reported": 10
+  },
+  "n37k16": {
+   "kind": "classical",
+   "n": 37,
+   "k": 16,
+   "d_reported": 10
+  },
+  "n37k17": {
+   "kind": "classical",
+   "n": 37,
+   "k": 17,
+   "d_reported": 9
+  },
+  "n37k18": {
+   "kind": "classical",
+   "n": 37,
+   "k": 18,
+   "d_reported": 8
+  },
+  "n37k19": {
+   "kind": "classical",
+   "n": 37,
+   "k": 19,
+   "d_reported": 8
+  },
+  "n37k20": {
+   "kind": "classical",
+   "n": 37,
+   "k": 20,
+   "d_reported": 8
+  },
+  "n37k21": {
+   "kind": "classical",
+   "n": 37,
+   "k": 21,
+   "d_reported": 8
+  },
+  "n37k22": {
+   "kind": "classical",
+   "n": 37,
+   "k": 22,
+   "d_reported": 7
+  },
+  "n37k23": {
+   "kind": "classical",
+   "n": 37,
+   "k": 23,
+   "d_reported": 6
+  },
+  "n37k24": {
+   "kind": "classical",
+   "n": 37,
+   "k": 24,
+   "d_reported": 6
+  },
+  "n37k25": {
+   "kind": "classical",
+   "n": 37,
+   "k": 25,
+   "d_reported": 6
+  },
+  "n37k26": {
+   "kind": "classical",
+   "n": 37,
+   "k": 26,
+   "d_reported": 5
+  },
+  "n37k27": {
+   "kind": "classical",
+   "n": 37,
+   "k": 27,
+   "d_reported": 4
+  },
+  "n37k28": {
+   "kind": "classical",
+   "n": 37,
+   "k": 28,
+   "d_reported": 4
+  },
+  "n37k29": {
+   "kind": "classical",
+   "n": 37,
+   "k": 29,
+   "d_reported": 4
+  },
+  "n37k30": {
+   "kind": "classical",
+   "n": 37,
+   "k": 30,
+   "d_reported": 4
+  },
+  "n37k31": {
+   "kind": "classical",
+   "n": 37,
+   "k": 31,
+   "d_reported": 3
+  },
+  "n37k32": {
+   "kind": "classical",
+   "n": 37,
+   "k": 32,
+   "d_reported": 2
+  },
+  "n37k33": {
+   "kind": "classical",
+   "n": 37,
+   "k": 33,
+   "d_reported": 2
+  },
+  "n37k34": {
+   "kind": "classical",
+   "n": 37,
+   "k": 34,
+   "d_reported": 2
+  },
+  "n37k35": {
+   "kind": "classical",
+   "n": 37,
+   "k": 35,
+   "d_reported": 2
+  },
+  "n37k36": {
+   "kind": "classical",
+   "n": 37,
+   "k": 36,
+   "d_reported": 2
+  },
+  "n38k1": {
+   "kind": "classical",
+   "n": 38,
+   "k": 1,
+   "d_reported": 38
+  },
+  "n38k2": {
+   "kind": "classical",
+   "n": 38,
+   "k": 2,
+   "d_reported": 25
+  },
+  "n38k3": {
+   "kind": "classical",
+   "n": 38,
+   "k": 3,
+   "d_reported": 21
+  },
+  "n38k4": {
+   "kind": "classical",
+   "n": 38,
+   "k": 4,
+   "d_reported": 20
+  },
+  "n38k5": {
+   "kind": "classical",
+   "n": 38,
+   "k": 5,
+   "d_reported": 18
+  },
+  "n38k6": {
+   "kind": "classical",
+   "n": 38,
+   "k": 6,
+   "d_reported": 18
+  },
+  "n38k7": {
+   "kind": "classical",
+   "n": 38,
+   "k": 7,
+   "d_reported": 16
+  },
+  "n38k8": {
+   "kind": "classical",
+   "n": 38,
+   "k": 8,
+   "d_reported": 16
+  },
+  "n38k9": {
+   "kind": "classical",
+   "n": 38,
+   "k": 9,
+   "d_reported": 16
+  },
+  "n38k10": {
+   "kind": "classical",
+   "n": 38,
+   "k": 10,
+   "d_reported": 14
+  },
+  "n38k11": {
+   "kind": "classical",
+   "n": 38,
+   "k": 11,
+   "d_reported": 14
+  },
+  "n38k12": {
+   "kind": "classical",
+   "n": 38,
+   "k": 12,
+   "d_reported": 13
+  },
+  "n38k13": {
+   "kind": "classical",
+   "n": 38,
+   "k": 13,
+   "d_reported": 12
+  },
+  "n38k14": {
+   "kind": "classical",
+   "n": 38,
+   "k": 14,
+   "d_reported": 12
+  },
+  "n38k15": {
+   "kind": "classical",
+   "n": 38,
+   "k": 15,
+   "d_reported": 11
+  },
+  "n38k16": {
+   "kind": "classical",
+   "n": 38,
+   "k": 16,
+   "d_reported": 10
+  },
+  "n38k17": {
+   "kind": "classical",
+   "n": 38,
+   "k": 17,
+   "d_reported": 10
+  },
+  "n38k18": {
+   "kind": "classical",
+   "n": 38,
+   "k": 18,
+   "d_reported": 9
+  },
+  "n38k19": {
+   "kind": "classical",
+   "n": 38,
+   "k": 19,
+   "d_reported": 8
+  },
+  "n38k20": {
+   "kind": "classical",
+   "n": 38,
+   "k": 20,
+   "d_reported": 8
+  },
+  "n38k21": {
+   "kind": "classical",
+   "n": 38,
+   "k": 21,
+   "d_reported": 8
+  },
+  "n38k22": {
+   "kind": "classical",
+   "n": 38,
+   "k": 22,
+   "d_reported": 8
+  },
+  "n38k23": {
+   "kind": "classical",
+   "n": 38,
+   "k": 23,
+   "d_reported": 6
+  },
+  "n38k24": {
+   "kind": "classical",
+   "n": 38,
+   "k": 24,
+   "d_reported": 6
+  },
+  "n38k25": {
+   "kind": "classical",
+   "n": 38,
+   "k": 25,
+   "d_reported": 6
+  },
+  "n38k26": {
+   "kind": "classical",
+   "n": 38,
+   "k": 26,
+   "d_reported": 6
+  },
+  "n38k27": {
+   "kind": "classical",
+   "n": 38,
+   "k": 27,
+   "d_reported": 5
+  },
+  "n38k28": {
+   "kind": "classical",
+   "n": 38,
+   "k": 28,
+   "d_reported": 4
+  },
+  "n38k29": {
+   "kind": "classical",
+   "n": 38,
+   "k": 29,
+   "d_reported": 4
+  },
+  "n38k30": {
+   "kind": "classical",
+   "n": 38,
+   "k": 30,
+   "d_reported": 4
+  },
+  "n38k31": {
+   "kind": "classical",
+   "n": 38,
+   "k": 31,
+   "d_reported": 4
+  },
+  "n38k32": {
+   "kind": "classical",
+   "n": 38,
+   "k": 32,
+   "d_reported": 3
+  },
+  "n38k33": {
+   "kind": "classical",
+   "n": 38,
+   "k": 33,
+   "d_reported": 2
+  },
+  "n38k34": {
+   "kind": "classical",
+   "n": 38,
+   "k": 34,
+   "d_reported": 2
+  },
+  "n38k35": {
+   "kind": "classical",
+   "n": 38,
+   "k": 35,
+   "d_reported": 2
+  },
+  "n38k36": {
+   "kind": "classical",
+   "n": 38,
+   "k": 36,
+   "d_reported": 2
+  },
+  "n38k37": {
+   "kind": "classical",
+   "n": 38,
+   "k": 37,
+   "d_reported": 2
+  },
+  "n39k1": {
+   "kind": "classical",
+   "n": 39,
+   "k": 1,
+   "d_reported": 39
+  },
+  "n39k2": {
+   "kind": "classical",
+   "n": 39,
+   "k": 2,
+   "d_reported": 26
+  },
+  "n39k3": {
+   "kind": "classical",
+   "n": 39,
+   "k": 3,
+   "d_reported": 22
+  },
+  "n39k4": {
+   "kind": "classical",
+   "n": 39,
+   "k": 4,
+   "d_reported": 20
+  },
+  "n39k5": {
+   "kind": "classical",
+   "n": 39,
+   "k": 5,
+   "d_reported": 19
+  },
+  "n39k6": {
+   "kind": "classical",
+   "n": 39,
+   "k": 6,
+   "d_reported": 18
+  },
+  "n39k7": {
+   "kind": "classical",
+   "n": 39,
+   "k": 7,
+   "d_reported": 17
+  },
+  "n39k8": {
+   "kind": "classical",
+   "n": 39,
+   "k": 8,
+   "d_reported": 16
+  },
+  "n39k9": {
+   "kind": "classical",
+   "n": 39,
+   "k": 9,
+   "d_reported": 16
+  },
+  "n39k10": {
+   "kind": "classical",
+   "n": 39,
+   "k": 10,
+   "d_reported": 15
+  },
+  "n39k11": {
+   "kind": "classical",
+   "n": 39,
+   "k": 11,
+   "d_reported": 14
+  },
+  "n39k12": {
+   "kind": "classical",
+   "n": 39,
+   "k": 12,
+   "d_reported": 14
+  },
+  "n39k13": {
+   "kind": "classical",
+   "n": 39,
+   "k": 13,
+   "d_reported": 12
+  },
+  "n39k14": {
+   "kind": "classical",
+   "n": 39,
+   "k": 14,
+   "d_reported": 12
+  },
+  "n39k15": {
+   "kind": "classical",
+   "n": 39,
+   "k": 15,
+   "d_reported": 12
+  },
+  "n39k16": {
+   "kind": "classical",
+   "n": 39,
+   "k": 16,
+   "d_reported": 11
+  },
+  "n39k17": {
+   "kind": "classical",
+   "n": 39,
+   "k": 17,
+   "d_reported": 10
+  },
+  "n39k18": {
+   "kind": "classical",
+   "n": 39,
+   "k": 18,
+   "d_reported": 10
+  },
+  "n39k19": {
+   "kind": "classical",
+   "n": 39,
+   "k": 19,
+   "d_reported": 9
+  },
+  "n39k20": {
+   "kind": "classical",
+   "n": 39,
+   "k": 20,
+   "d_reported": 8
+  },
+  "n39k21": {
+   "kind": "classical",
+   "n": 39,
+   "k": 21,
+   "d_reported": 8
+  },
+  "n39k22": {
+   "kind": "classical",
+   "n": 39,
+   "k": 22,
+   "d_reported": 8
+  },
+  "n39k23": {
+   "kind": "classical",
+   "n": 39,
+   "k": 23,
+   "d_reported": 7
+  },
+  "n39k24": {
+   "kind": "classical",
+   "n": 39,
+   "k": 24,
+   "d_reported": 6
+  },
+  "n39k25": {
+   "kind": "classical",
+   "n": 39,
+   "k": 25,
+   "d_reported": 6
+  },
+  "n39k26": {
+   "kind": "classical",
+   "n": 39,
+   "k": 26,
+   "d_reported": 6
+  },
+  "n39k27": {
+   "kind": "classical",
+   "n": 39,
+   "k": 27,
+   "d_reported": 6
+  },
+  "n39k28": {
+   "kind": "classical",
+   "n": 39,
+   "k": 28,
+   "d_reported": 5
+  },
+  "n39k29": {
+   "kind": "classical",
+   "n": 39,
+   "k": 29,
+   "d_reported": 4
+  },
+  "n39k30": {
+   "kind": "classical",
+   "n": 39,
+   "k": 30,
+   "d_reported": 4
+  },
+  "n39k31": {
+   "kind": "classical",
+   "n": 39,
+   "k": 31,
+   "d_reported": 4
+  },
+  "n39k32": {
+   "kind": "classical",
+   "n": 39,
+   "k": 32,
+   "d_reported": 4
+  },
+  "n39k33": {
+   "kind": "classical",
+   "n": 39,
+   "k": 33,
+   "d_reported": 3
+  },
+  "n39k34": {
+   "kind": "classical",
+   "n": 39,
+   "k": 34,
+   "d_reported": 2
+  },
+  "n39k35": {
+   "kind": "classical",
+   "n": 39,
+   "k": 35,
+   "d_reported": 2
+  },
+  "n39k36": {
+   "kind": "classical",
+   "n": 39,
+   "k": 36,
+   "d_reported": 2
+  },
+  "n39k37": {
+   "kind": "classical",
+   "n": 39,
+   "k": 37,
+   "d_reported": 2
+  },
+  "n39k38": {
+   "kind": "classical",
+   "n": 39,
+   "k": 38,
+   "d_reported": 2
+  },
+  "n40k1": {
+   "kind": "classical",
+   "n": 40,
+   "k": 1,
+   "d_reported": 40
+  },
+  "n40k2": {
+   "kind": "classical",
+   "n": 40,
+   "k": 2,
+   "d_reported": 26
+  },
+  "n40k3": {
+   "kind": "classical",
+   "n": 40,
+   "k": 3,
+   "d_reported": 22
+  },
+  "n40k4": {
+   "kind": "classical",
+   "n": 40,
+   "k": 4,
+   "d_reported": 20
+  },
+  "n40k5": {
+   "kind": "classical",
+   "n": 40,
+   "k": 5,
+   "d_reported": 20
+  },
+  "n40k6": {
+   "kind": "classical",
+   "n": 40,
+   "k": 6,
+   "d_reported": 18
+  },
+  "n40k7": {
+   "kind": "classical",
+   "n": 40,
+   "k": 7,
+   "d_reported": 18
+  },
+  "n40k8": {
+   "kind": "classical",
+   "n": 40,
+   "k": 8,
+   "d_reported": 16
+  },
+  "n40k9": {
+   "kind": "classical",
+   "n": 40,
+   "k": 9,
+   "d_reported": 16
+  },
+  "n40k10": {
+   "kind": "classical",
+   "n": 40,
+   "k": 10,
+   "d_reported": 16
+  },
+  "n40k11": {
+   "kind": "classical",
+   "n": 40,
+   "k": 11,
+   "d_reported": 15
+  },
+  "n40k12": {
+   "kind": "classical",
+   "n": 40,
+   "k": 12,
+   "d_reported": 14
+  },
+  "n40k13": {
+   "kind": "classical",
+   "n": 40,
+   "k": 13,
+   "d_reported": 13
+  },
+  "n40k14": {
+   "kind": "classical",
+   "n": 40,
+   "k": 14,
+   "d_reported": 12
+  },
+  "n40k15": {
+   "kind": "classical",
+   "n": 40,
+   "k": 15,
+   "d_reported": 12
+  },
+  "n40k16": {
+   "kind": "classical",
+   "n": 40,
+   "k": 16,
+   "d_reported": 12
+  },
+  "n40k17": {
+   "kind": "classical",
+   "n": 40,
+   "k": 17,
+   "d_reported": 11
+  },
+  "n40k18": {
+   "kind": "classical",
+   "n": 40,
+   "k": 18,
+   "d_reported": 10
+  },
+  "n40k19": {
+   "kind": "classical",
+   "n": 40,
+   "k": 19,
+   "d_reported": 10
+  },
+  "n40k20": {
+   "kind": "classical",
+   "n": 40,
+   "k": 20,
+   "d_reported": 9
+  },
+  "n40k21": {
+   "kind": "classical",
+   "n": 40,
+   "k": 21,
+   "d_reported": 8
+  },
+  "n40k22": {
+   "kind": "classical",
+   "n": 40,
+   "k": 22,
+   "d_reported": 8
+  },
+  "n40k23": {
+   "kind": "classical",
+   "n": 40,
+   "k": 23,
+   "d_reported": 8
+  },
+  "n40k24": {
+   "kind": "classical",
+   "n": 40,
+   "k": 24,
+   "d_reported": 7
+  },
+  "n40k25": {
+   "kind": "classical",
+   "n": 40,
+   "k": 25,
+   "d_reported": 6
+  },
+  "n40k26": {
+   "kind": "classical",
+   "n": 40,
+   "k": 26,
+   "d_reported": 6
+  },
+  "n40k27": {
+   "kind": "classical",
+   "n": 40,
+   "k": 27,
+   "d_reported": 6
+  },
+  "n40k28": {
+   "kind": "classical",
+   "n": 40,
+   "k": 28,
+   "d_reported": 6
+  },
+  "n40k29": {
+   "kind": "classical",
+   "n": 40,
+   "k": 29,
+   "d_reported": 5
+  },
+  "n40k30": {
+   "kind": "classical",
+   "n": 40,
+   "k": 30,
+   "d_reported": 4
+  },
+  "n40k31": {
+   "kind": "classical",
+   "n": 40,
+   "k": 31,
+   "d_reported": 4
+  },
+  "n40k32": {
+   "kind": "classical",
+   "n": 40,
+   "k": 32,
+   "d_reported": 4
+  },
+  "n40k33": {
+   "kind": "classical",
+   "n": 40,
+   "k": 33,
+   "d_reported": 4
+  },
+  "n40k34": {
+   "kind": "classical",
+   "n": 40,
+   "k": 34,
+   "d_reported": 3
+  },
+  "n40k35": {
+   "kind": "classical",
+   "n": 40,
+   "k": 35,
+   "d_reported": 2
+  },
+  "n40k36": {
+   "kind": "classical",
+   "n": 40,
+   "k": 36,
+   "d_reported": 2
+  },
+  "n40k37": {
+   "kind": "classical",
+   "n": 40,
+   "k": 37,
+   "d_reported": 2
+  },
+  "n40k38": {
+   "kind": "classical",
+   "n": 40,
+   "k": 38,
+   "d_reported": 2
+  },
+  "n40k39": {
+   "kind": "classical",
+   "n": 40,
+   "k": 39,
+   "d_reported": 2
+  },
+  "n41k1": {
+   "kind": "classical",
+   "n": 41,
+   "k": 1,
+   "d_reported": 41
+  },
+  "n41k2": {
+   "kind": "classical",
+   "n": 41,
+   "k": 2,
+   "d_reported": 27
+  },
+  "n41k3": {
+   "kind": "classical",
+   "n": 41,
+   "k": 3,
+   "d_reported": 23
+  },
+  "n41k4": {
+   "kind": "classical",
+   "n": 41,
+   "k": 4,
+   "d_reported": 21
+  },
+  "n41k5": {
+   "kind": "classical",
+   "n": 41,
+   "k": 5,
+   "d_reported": 20
+  },
+  "n41k6": {
+   "kind": "classical",
+   "n": 41,
+   "k": 6,
+   "d_reported": 19
+  },
+  "n41k7": {
+   "kind": "classical",
+   "n": 41,
+   "k": 7,
+   "d_reported": 18
+  },
+  "n41k8": {
+   "kind": "classical",
+   "n": 41,
+   "k": 8,
+   "d_reported": 17
+  },
+  "n41k9": {
+   "kind": "classical",
+   "n": 41,
+   "k": 9,
+   "d_reported": 16
+  },
+  "n41k10": {
+   "kind": "classical",
+   "n": 41,
+   "k": 10,
+   "d_reported": 16
+  },
+  "n41k11": {
+   "kind": "classical",
+   "n": 41,
+   "k": 11,
+   "d_reported": 16
+  },
+  "n41k12": {
+   "kind": "classical",
+   "n": 41,
+   "k": 12,
+   "d_reported": 14
+  },
+  "n41k13": {
+   "kind": "classical",
+   "n": 41,
+   "k": 13,
+   "d_reported": 14
+  },
+  "n41k14": {
+   "kind": "classical",
+   "n": 41,
+   "k": 14,
+   "d_reported": 12
+  },
+  "n41k15": {
+   "kind": "classical",
+   "n": 41,
+   "k": 15,
+   "d_reported": 12
+  },
+  "n41k16": {
+   "kind": "classical",
+   "n": 41,
+   "k": 16,
+   "d_reported": 12
+  },
+  "n41k17": {
+   "kind": "classical",
+   "n": 41,
+   "k": 17,
+   "d_reported": 12
+  },
+  "n41k18": {
+   "kind": "classical",
+   "n": 41,
+   "k": 18,
+   "d_reported": 11
+  },
+  "n41k19": {
+   "kind": "classical",
+   "n": 41,
+   "k": 19,
+   "d_reported": 10
+  },
+  "n41k20": {
+   "kind": "classical",
+   "n": 41,
+   "k": 20,
+   "d_reported": 10
+  },
+  "n41k21": {
+   "kind": "classical",
+   "n": 41,
+   "k": 21,
+   "d_reported": 9
+  },
+  "n41k22": {
+   "kind": "classical",
+   "n": 41,
+   "k": 22,
+   "d_reported": 8
+  },
+  "n41k23": {
+   "kind": "classical",
+   "n": 41,
+   "k": 23,
+   "d_reported": 8
+  },
+  "n41k24": {
+   "kind": "classical",
+   "n": 41,
+   "k": 24,
+   "d_reported": 8
+  },
+  "n41k25": {
+   "kind": "classical",
+   "n": 41,
+   "k": 25,
+   "d_reported": 7
+  },
+  "n41k26": {
+   "kind": "classical",
+   "n": 41,
+   "k": 26,
+   "d_reported": 6
+  },
+  "n41k27": {
+   "kind": "classical",
+   "n": 41,
+   "k": 27,
+   "d_reported": 6
+  },
+  "n41k28": {
+   "kind": "classical",
+   "n": 41,
+   "k": 28,
+   "d_reported": 6
+  },
+  "n41k29": {
+   "kind": "classical",
+   "n": 41,
+   "k": 29,
+   "d_reported": 6
+  },
+  "n41k30": {
+   "kind": "classical",
+   "n": 41,
+   "k": 30,
+   "d_reported": 5
+  },
+  "n41k31": {
+   "kind": "classical",
+   "n": 41,
+   "k": 31,
+   "d_reported": 4
+  },
+  "n41k32": {
+   "kind": "classical",
+   "n": 41,
+   "k": 32,
+   "d_reported": 4
+  },
+  "n41k33": {
+   "kind": "classical",
+   "n": 41,
+   "k": 33,
+   "d_reported": 4
+  },
+  "n41k34": {
+   "kind": "classical",
+   "n": 41,
+   "k": 34,
+   "d_reported": 4
+  },
+  "n41k35": {
+   "kind": "classical",
+   "n": 41,
+   "k": 35,
+   "d_reported": 3
+  },
+  "n41k36": {
+   "kind": "classical",
+   "n": 41,
+   "k": 36,
+   "d_reported": 2
+  },
+  "n41k37": {
+   "kind": "classical",
+   "n": 41,
+   "k": 37,
+   "d_reported": 2
+  },
+  "n41k38": {
+   "kind": "classical",
+   "n": 41,
+   "k": 38,
+   "d_reported": 2
+  },
+  "n41k39": {
+   "kind": "classical",
+   "n": 41,
+   "k": 39,
+   "d_reported": 2
+  },
+  "n41k40": {
+   "kind": "classical",
+   "n": 41,
+   "k": 40,
+   "d_reported": 2
+  },
+  "n42k1": {
+   "kind": "classical",
+   "n": 42,
+   "k": 1,
+   "d_reported": 42
+  },
+  "n42k2": {
+   "kind": "classical",
+   "n": 42,
+   "k": 2,
+   "d_reported": 28
+  },
+  "n42k3": {
+   "kind": "classical",
+   "n": 42,
+   "k": 3,
+   "d_reported": 24
+  },
+  "n42k4": {
+   "kind": "classical",
+   "n": 42,
+   "k": 4,
+   "d_reported": 22
+  },
+  "n42k5": {
+   "kind": "classical",
+   "n": 42,
+   "k": 5,
+   "d_reported": 20
+  },
+  "n42k6": {
+   "kind": "classical",
+   "n": 42,
+   "k": 6,
+   "d_reported": 20
+  },
+  "n42k7": {
+   "kind": "classical",
+   "n": 42,
+   "k": 7,
+   "d_reported": 19
+  },
+  "n42k8": {
+   "kind": "classical",
+   "n": 42,
+   "k": 8,
+   "d_reported": 18
+  },
+  "n42k9": {
+   "kind": "classical",
+   "n": 42,
+   "k": 9,
+   "d_reported": 17
+  },
+  "n42k10": {
+   "kind": "classical",
+   "n": 42,
+   "k": 10,
+   "d_reported": 16
+  },
+  "n42k11": {
+   "kind": "classical",
+   "n": 42,
+   "k": 11,
+   "d_reported": 16
+  },
+  "n42k12": {
+   "kind": "classical",
+   "n": 42,
+   "k": 12,
+   "d_reported": 15
+  },
+  "n42k13": {
+   "kind": "classical",
+   "n": 42,
+   "k": 13,
+   "d_reported": 14
+  },
+  "n42k14": {
+   "kind": "classical",
+   "n": 42,
+   "k": 14,
+   "d_reported": 13
+  },
+  "n42k15": {
+   "kind": "classical",
+   "n": 42,
+   "k": 15,
+   "d_reported": 12
+  },
+  "n42k16": {
+   "kind": "classical",
+   "n": 42,
+   "k": 16,
+   "d_reported": 12
+  },
+  "n42k17": {
+   "kind": "classical",
+   "n": 42,
+   "k": 17,
+   "d_reported": 12
+  },
+  "n42k18": {
+   "kind": "classical",
+   "n": 42,
+   "k": 18,
+   "d_reported": 12
+  },
+  "n42k19": {
+   "kind": "classical",
+   "n": 42,
+   "k": 19,
+   "d_reported": 11
+  },
+  "n42k20": {
+   "kind": "classical",
+   "n": 42,
+   "k": 20,
+   "d_reported": 10
+  },
+  "n42k22": {
+   "kind": "classical",
+   "n": 42,
+   "k": 22,
+   "d_reported": 8
+  },
+  "n42k23": {
+   "kind": "classical",
+   "n": 42,
+   "k": 23,
+   "d_reported": 8
+  },
+  "n42k24": {
+   "kind": "classical",
+   "n": 42,
+   "k": 24,
+   "d_reported": 8
+  },
+  "n42k25": {
+   "kind": "classical",
+   "n": 42,
+   "k": 25,
+   "d_reported": 8
+  },
+  "n42k26": {
+   "kind": "classical",
+   "n": 42,
+   "k": 26,
+   "d_reported": 7
+  },
+  "n42k27": {
+   "kind": "classical",
+   "n": 42,
+   "k": 27,
+   "d_reported": 6
+  },
+  "n42k28": {
+   "kind": "classical",
+   "n": 42,
+   "k": 28,
+   "d_reported": 6
+  },
+  "n42k29": {
+   "kind": "classical",
+   "n": 42,
+   "k": 29,
+   "d_reported": 6
+  },
+  "n42k30": {
+   "kind": "classical",
+   "n": 42,
+   "k": 30,
+   "d_reported": 6
+  },
+  "n42k31": {
+   "kind": "classical",
+   "n": 42,
+   "k": 31,
+   "d_reported": 5
+  },
+  "n42k32": {
+   "kind": "classical",
+   "n": 42,
+   "k": 32,
+   "d_reported": 4
+  },
+  "n42k33": {
+   "kind": "classical",
+   "n": 42,
+   "k": 33,
+   "d_reported": 4
+  },
+  "n42k34": {
+   "kind": "classical",
+   "n": 42,
+   "k": 34,
+   "d_reported": 4
+  },
+  "n42k35": {
+   "kind": "classical",
+   "n": 42,
+   "k": 35,
+   "d_reported": 4
+  },
+  "n42k36": {
+   "kind": "classical",
+   "n": 42,
+   "k": 36,
+   "d_reported": 3
+  },
+  "n42k37": {
+   "kind": "classical",
+   "n": 42,
+   "k": 37,
+   "d_reported": 2
+  },
+  "n42k38": {
+   "kind": "classical",
+   "n": 42,
+   "k": 38,
+   "d_reported": 2
+  },
+  "n42k39": {
+   "kind": "classical",
+   "n": 42,
+   "k": 39,
+   "d_reported": 2
+  },
+  "n42k40": {
+   "kind": "classical",
+   "n": 42,
+   "k": 40,
+   "d_reported": 2
+  },
+  "n42k41": {
+   "kind": "classical",
+   "n": 42,
+   "k": 41,
+   "d_reported": 2
+  },
+  "n43k1": {
+   "kind": "classical",
+   "n": 43,
+   "k": 1,
+   "d_reported": 43
+  },
+  "n43k2": {
+   "kind": "classical",
+   "n": 43,
+   "k": 2,
+   "d_reported": 28
+  },
+  "n43k3": {
+   "kind": "classical",
+   "n": 43,
+   "k": 3,
+   "d_reported": 24
+  },
+  "n43k4": {
+   "kind": "classical",
+   "n": 43,
+   "k": 4,
+   "d_reported": 22
+  },
+  "n43k5": {
+   "kind": "classical",
+   "n": 43,
+   "k": 5,
+   "d_reported": 21
+  },
+  "n43k6": {
+   "kind": "classical",
+   "n": 43,
+   "k": 6,
+   "d_reported": 20
+  },
+  "n43k7": {
+   "kind": "classical",
+   "n": 43,
+   "k": 7,
+   "d_reported": 20
+  },
+  "n43k8": {
+   "kind": "classical",
+   "n": 43,
+   "k": 8,
+   "d_reported": 18
+  },
+  "n43k9": {
+   "kind": "classical",
+   "n": 43,
+   "k": 9,
+   "d_reported": 18
+  },
+  "n43k10": {
+   "kind": "classical",
+   "n": 43,
+   "k": 10,
+   "d_reported": 16
+  },
+  "n43k11": {
+   "kind": "classical",
+   "n": 43,
+   "k": 11,
+   "d_reported": 16
+  },
+  "n43k12": {
+   "kind": "classical",
+   "n": 43,
+   "k": 12,
+   "d_reported": 16
+  },
+  "n43k13": {
+   "kind": "classical",
+   "n": 43,
+   "k": 13,
+   "d_reported": 15
+  },
+  "n43k14": {
+   "kind": "classical",
+   "n": 43,
+   "k": 14,
+   "d_reported": 14
+  },
+  "n43k15": {
+   "kind": "classical",
+   "n": 43,
+   "k": 15,
+   "d_reported": 13
+  },
+  "n43k16": {
+   "kind": "classical",
+   "n": 43,
+   "k": 16,
+   "d_reported": 12
+  },
+  "n43k17": {
+   "kind": "classical",
+   "n": 43,
+   "k": 17,
+   "d_reported": 12
+  },
+  "n43k18": {
+   "kind": "classical",
+   "n": 43,
+   "k": 18,
+   "d_reported": 12
+  },
+  "n43k19": {
+   "kind": "classical",
+   "n": 43,
+   "k": 19,
+   "d_reported": 12
+  },
+  "n43k20": {
+   "kind": "classical",
+   "n": 43,
+   "k": 20,
+   "d_reported": 11
+  },
+  "n43k21": {
+   "kind": "classical",
+   "n": 43,
+   "k": 21,
+   "d_reported": 10
+  },
+  "n43k22": {
+   "kind": "classical",
+   "n": 43,
+   "k": 22,
+   "d_reported": 9
+  },
+  "n43k23": {
+   "kind": "classical",
+   "n": 43,
+   "k": 23,
+   "d_reported": 8
+  },
+  "n43k24": {
+   "kind": "classical",
+   "n": 43,
+   "k": 24,
+   "d_reported": 8
+  },
+  "n43k25": {
+   "kind": "classical",
+   "n": 43,
+   "k": 25,
+   "d_reported": 8
+  },
+  "n43k26": {
+   "kind": "classical",
+   "n": 43,
+   "k": 26,
+   "d_reported": 8
+  },
+  "n43k27": {
+   "kind": "classical",
+   "n": 43,
+   "k": 27,
+   "d_reported": 7
+  },
+  "n43k28": {
+   "kind": "classical",
+   "n": 43,
+   "k": 28,
+   "d_reported": 6
+  },
+  "n43k29": {
+   "kind": "classical",
+   "n": 43,
+   "k": 29,
+   "d_reported": 6
+  },
+  "n43k30": {
+   "kind": "classical",
+   "n": 43,
+   "k": 30,
+   "d_reported": 6
+  },
+  "n43k31": {
+   "kind": "classical",
+   "n": 43,
+   "k": 31,
+   "d_reported": 6
+  },
+  "n43k32": {
+   "kind": "classical",
+   "n": 43,
+   "k": 32,
+   "d_reported": 5
+  },
+  "n43k33": {
+   "kind": "classical",
+   "n": 43,
+   "k": 33,
+   "d_reported": 4
+  },
+  "n43k34": {
+   "kind": "classical",
+   "n": 43,
+   "k": 34,
+   "d_reported": 4
+  },
+  "n43k35": {
+   "kind": "classical",
+   "n": 43,
+   "k": 35,
+   "d_reported": 4
+  },
+  "n43k36": {
+   "kind": "classical",
+   "n": 43,
+   "k": 36,
+   "d_reported": 4
+  },
+  "n43k37": {
+   "kind": "classical",
+   "n": 43,
+   "k": 37,
+   "d_reported": 3
+  },
+  "n43k38": {
+   "kind": "classical",
+   "n": 43,
+   "k": 38,
+   "d_reported": 2
+  },
+  "n43k39": {
+   "kind": "classical",
+   "n": 43,
+   "k": 39,
+   "d_reported": 2
+  },
+  "n43k40": {
+   "kind": "classical",
+   "n": 43,
+   "k": 40,
+   "d_reported": 2
+  },
+  "n43k41": {
+   "kind": "classical",
+   "n": 43,
+   "k": 41,
+   "d_reported": 2
+  },
+  "n43k42": {
+   "kind": "classical",
+   "n": 43,
+   "k": 42,
+   "d_reported": 2
+  },
+  "n44k1": {
+   "kind": "classical",
+   "n": 44,
+   "k": 1,
+   "d_reported": 44
+  },
+  "n44k2": {
+   "kind": "classical",
+   "n": 44,
+   "k": 2,
+   "d_reported": 29
+  },
+  "n44k3": {
+   "kind": "classical",
+   "n": 44,
+   "k": 3,
+   "d_reported": 24
+  },
+  "n44k4": {
+   "kind": "classical",
+   "n": 44,
+   "k": 4,
+   "d_reported": 23
+  },
+  "n44k5": {
+   "kind": "classical",
+   "n": 44,
+   "k": 5,
+   "d_reported": 22
+  },
+  "n44k6": {
+   "kind": "classical",
+   "n": 44,
+   "k": 6,
+   "d_reported": 21
+  },
+  "n44k7": {
+   "kind": "classical",
+   "n": 44,
+   "k": 7,
+   "d_reported": 20
+  },
+  "n44k8": {
+   "kind": "classical",
+   "n": 44,
+   "k": 8,
+   "d_reported": 19
+  },
+  "n44k9": {
+   "kind": "classical",
+   "n": 44,
+   "k": 9,
+   "d_reported": 18
+  },
+  "n44k10": {
+   "kind": "classical",
+   "n": 44,
+   "k": 10,
+   "d_reported": 17
+  },
+  "n44k11": {
+   "kind": "classical",
+   "n": 44,
+   "k": 11,
+   "d_reported": 16
+  },
+  "n44k12": {
+   "kind": "classical",
+   "n": 44,
+   "k": 12,
+   "d_reported": 16
+  },
+  "n44k13": {
+   "kind": "classical",
+   "n": 44,
+   "k": 13,
+   "d_reported": 16
+  },
+  "n44k14": {
+   "kind": "classical",
+   "n": 44,
+   "k": 14,
+   "d_reported": 15
+  },
+  "n44k15": {
+   "kind": "classical",
+   "n": 44,
+   "k": 15,
+   "d_reported": 14
+  },
+  "n44k16": {
+   "kind": "classical",
+   "n": 44,
+   "k": 16,
+   "d_reported": 13
+  },
+  "n44k17": {
+   "kind": "classical",
+   "n": 44,
+   "k": 17,
+   "d_reported": 12
+  },
+  "n44k18": {
+   "kind": "classical",
+   "n": 44,
+   "k": 18,
+   "d_reported": 12
+  },
+  "n44k19": {
+   "kind": "classical",
+   "n": 44,
+   "k": 19,
+   "d_reported": 12
+  },
+  "n44k20": {
+   "kind": "classical",
+   "n": 44,
+   "k": 20,
+   "d_reported": 12
+  },
+  "n44k21": {
+   "kind": "classical",
+   "n": 44,
+   "k": 21,
+   "d_reported": 11
+  },
+  "n44k22": {
+   "kind": "classical",
+   "n": 44,
+   "k": 22,
+   "d_reported": 10
+  },
+  "n44k23": {
+   "kind": "classical",
+   "n": 44,
+   "k": 23,
+   "d_reported": 9
+  },
+  "n44k24": {
+   "kind": "classical",
+   "n": 44,
+   "k": 24,
+   "d_reported": 8
+  },
+  "n44k25": {
+   "kind": "classical",
+   "n": 44,
+   "k": 25,
+   "d_reported": 8
+  },
+  "n44k26": {
+   "kind": "classical",
+   "n": 44,
+   "k": 26,
+   "d_reported": 8
+  },
+  "n44k27": {
+   "kind": "classical",
+   "n": 44,
+   "k": 27,
+   "d_reported": 8
+  },
+  "n44k28": {
+   "kind": "classical",
+   "n": 44,
+   "k": 28,
+   "d_reported": 7
+  },
+  "n44k29": {
+   "kind": "classical",
+   "n": 44,
+   "k": 29,
+   "d_reported": 6
+  },
+  "n44k30": {
+   "kind": "classical",
+   "n": 44,
+   "k": 30,
+   "d_reported": 6
+  },
+  "n44k31": {
+   "kind": "classical",
+   "n": 44,
+   "k": 31,
+   "d_reported": 6
+  },
+  "n44k32": {
+   "kind": "classical",
+   "n": 44,
+   "k": 32,
+   "d_reported": 6
+  },
+  "n44k33": {
+   "kind": "classical",
+   "n": 44,
+   "k": 33,
+   "d_reported": 5
+  },
+  "n44k34": {
+   "kind": "classical",
+   "n": 44,
+   "k": 34,
+   "d_reported": 4
+  },
+  "n44k35": {
+   "kind": "classical",
+   "n": 44,
+   "k": 35,
+   "d_reported": 4
+  },
+  "n44k36": {
+   "kind": "classical",
+   "n": 44,
+   "k": 36,
+   "d_reported": 4
+  },
+  "n44k37": {
+   "kind": "classical",
+   "n": 44,
+   "k": 37,
+   "d_reported": 4
+  },
+  "n44k38": {
+   "kind": "classical",
+   "n": 44,
+   "k": 38,
+   "d_reported": 3
+  },
+  "n44k39": {
+   "kind": "classical",
+   "n": 44,
+   "k": 39,
+   "d_reported": 2
+  },
+  "n44k40": {
+   "kind": "classical",
+   "n": 44,
+   "k": 40,
+   "d_reported": 2
+  },
+  "n44k41": {
+   "kind": "classical",
+   "n": 44,
+   "k": 41,
+   "d_reported": 2
+  },
+  "n44k42": {
+   "kind": "classical",
+   "n": 44,
+   "k": 42,
+   "d_reported": 2
+  },
+  "n44k43": {
+   "kind": "classical",
+   "n": 44,
+   "k": 43,
+   "d_reported": 2
+  },
+  "n45k1": {
+   "kind": "classical",
+   "n": 45,
+   "k": 1,
+   "d_reported": 45
+  },
+  "n45k2": {
+   "kind": "classical",
+   "n": 45,
+   "k": 2,
+   "d_reported": 30
+  },
+  "n45k3": {
+   "kind": "classical",
+   "n": 45,
+   "k": 3,
+   "d_reported": 25
+  },
+  "n45k4": {
+   "kind": "classical",
+   "n": 45,
+   "k": 4,
+   "d_reported": 24
+  },
+  "n45k5": {
+   "kind": "classical",
+   "n": 45,
+   "k": 5,
+   "d_reported": 22
+  },
+  "n45k6": {
+   "kind": "classical",
+   "n": 45,
+   "k": 6,
+   "d_reported": 22
+  },
+  "n45k7": {
+   "kind": "classical",
+   "n": 45,
+   "k": 7,
+   "d_reported": 20
+  },
+  "n45k8": {
+   "kind": "classical",
+   "n": 45,
+   "k": 8,
+   "d_reported": 20
+  },
+  "n45k9": {
+   "kind": "classical",
+   "n": 45,
+   "k": 9,
+   "d_reported": 19
+  },
+  "n45k10": {
+   "kind": "classical",
+   "n": 45,
+   "k": 10,
+   "d_reported": 18
+  },
+  "n45k11": {
+   "kind": "classical",
+   "n": 45,
+   "k": 11,
+   "d_reported": 16
+  },
+  "n45k12": {
+   "kind": "classical",
+   "n": 45,
+   "k": 12,
+   "d_reported": 16
+  },
+  "n45k13": {
+   "kind": "classical",
+   "n": 45,
+   "k": 13,
+   "d_reported": 16
+  },
+  "n45k14": {
+   "kind": "classical",
+   "n": 45,
+   "k": 14,
+   "d_reported": 16
+  },
+  "n45k15": {
+   "kind": "classical",
+   "n": 45,
+   "k": 15,
+   "d_reported": 14
+  },
+  "n45k16": {
+   "kind": "classical",
+   "n": 45,
+   "k": 16,
+   "d_reported": 14
+  },
+  "n45k17": {
+   "kind": "classical",
+   "n": 45,
+   "k": 17,
+   "d_reported": 12
+  },
+  "n45k18": {
+   "kind": "classical",
+   "n": 45,
+   "k": 18,
+   "d_reported": 12
+  },
+  "n45k19": {
+   "kind": "classical",
+   "n": 45,
+   "k": 19,
+   "d_reported": 12
+  },
+  "n45k20": {
+   "kind": "classical",
+   "n": 45,
+   "k": 20,
+   "d_reported": 12
+  },
+  "n45k21": {
+   "kind": "classical",
+   "n": 45,
+   "k": 21,
+   "d_reported": 12
+  },
+  "n45k22": {
+   "kind": "classical",
+   "n": 45,
+   "k": 22,
+   "d_reported": 11
+  },
+  "n45k23": {
+   "kind": "classical",
+   "n": 45,
+   "k": 23,
+   "d_reported": 10
+  },
+  "n45k24": {
+   "kind": "classical",
+   "n": 45,
+   "k": 24,
+   "d_reported": 9
+  },
+  "n45k25": {
+   "kind": "classical",
+   "n": 45,
+   "k": 25,
+   "d_reported": 8
+  },
+  "n45k26": {
+   "kind": "classical",
+   "n": 45,
+   "k": 26,
+   "d_reported": 8
+  },
+  "n45k27": {
+   "kind": "classical",
+   "n": 45,
+   "k": 27,
+   "d_reported": 8
+  },
+  "n45k28": {
+   "kind": "classical",
+   "n": 45,
+   "k": 28,
+   "d_reported": 8
+  },
+  "n45k29": {
+   "kind": "classical",
+   "n": 45,
+   "k": 29,
+   "d_reported": 7
+  },
+  "n45k30": {
+   "kind": "classical",
+   "n": 45,
+   "k": 30,
+   "d_reported": 6
+  },
+  "n45k31": {
+   "kind": "classical",
+   "n": 45,
+   "k": 31,
+   "d_reported": 6
+  },
+  "n45k32": {
+   "kind": "classical",
+   "n": 45,
+   "k": 32,
+   "d_reported": 6
+  },
+  "n45k33": {
+   "kind": "classical",
+   "n": 45,
+   "k": 33,
+   "d_reported": 6
+  },
+  "n45k34": {
+   "kind": "classical",
+   "n": 45,
+   "k": 34,
+   "d_reported": 5
+  },
+  "n45k35": {
+   "kind": "classical",
+   "n": 45,
+   "k": 35,
+   "d_reported": 4
+  },
+  "n45k36": {
+   "kind": "classical",
+   "n": 45,
+   "k": 36,
+   "d_reported": 4
+  },
+  "n45k37": {
+   "kind": "classical",
+   "n": 45,
+   "k": 37,
+   "d_reported": 4
+  },
+  "n45k38": {
+   "kind": "classical",
+   "n": 45,
+   "k": 38,
+   "d_reported": 4
+  },
+  "n45k39": {
+   "kind": "classical",
+   "n": 45,
+   "k": 39,
+   "d_reported": 3
+  },
+  "n45k40": {
+   "kind": "classical",
+   "n": 45,
+   "k": 40,
+   "d_reported": 2
+  },
+  "n45k41": {
+   "kind": "classical",
+   "n": 45,
+   "k": 41,
+   "d_reported": 2
+  },
+  "n45k42": {
+   "kind": "classical",
+   "n": 45,
+   "k": 42,
+   "d_reported": 2
+  },
+  "n45k43": {
+   "kind": "classical",
+   "n": 45,
+   "k": 43,
+   "d_reported": 2
+  },
+  "n45k44": {
+   "kind": "classical",
+   "n": 45,
+   "k": 44,
+   "d_reported": 2
+  },
+  "n46k1": {
+   "kind": "classical",
+   "n": 46,
+   "k": 1,
+   "d_reported": 46
+  },
+  "n46k2": {
+   "kind": "classical",
+   "n": 46,
+   "k": 2,
+   "d_reported": 30
+  },
+  "n46k3": {
+   "kind": "classical",
+   "n": 46,
+   "k": 3,
+   "d_reported": 26
+  },
+  "n46k4": {
+   "kind": "classical",
+   "n": 46,
+   "k": 4,
+   "d_reported": 24
+  },
+  "n46k5": {
+   "kind": "classical",
+   "n": 46,
+   "k": 5,
+   "d_reported": 23
+  },
+  "n46k6": {
+   "kind": "classical",
+   "n": 46,
+   "k": 6,
+   "d_reported": 22
+  },
+  "n46k7": {
+   "kind": "classical",
+   "n": 46,
+   "k": 7,
+   "d_reported": 21
+  },
+  "n46k8": {
+   "kind": "classical",
+   "n": 46,
+   "k": 8,
+   "d_reported": 20
+  },
+  "n46k9": {
+   "kind": "classical",
+   "n": 46,
+   "k": 9,
+   "d_reported": 20
+  },
+  "n46k10": {
+   "kind": "classical",
+   "n": 46,
+   "k": 10,
+   "d_reported": 18
+  },
+  "n46k11": {
+   "kind": "classical",
+   "n": 46,
+   "k": 11,
+   "d_reported": 17
+  },
+  "n46k12": {
+   "kind": "classical",
+   "n": 46,
+   "k": 12,
+   "d_reported": 16
+  },
+  "n46k13": {
+   "kind": "classical",
+   "n": 46,
+   "k": 13,
+   "d_reported": 16
+  },
+  "n46k14": {
+   "kind": "classical",
+   "n": 46,
+   "k": 14,
+   "d_reported": 16
+  },
+  "n46k15": {
+   "kind": "classical",
+   "n": 46,
+   "k": 15,
+   "d_reported": 15
+  },
+  "n46k16": {
+   "kind": "classical",
+   "n": 46,
+   "k": 16,
+   "d_reported": 14
+  },
+  "n46k17": {
+   "kind": "classical",
+   "n": 46,
+   "k": 17,
+   "d_reported": 13
+  },
+  "n46k18": {
+   "kind": "classical",
+   "n": 46,
+   "k": 18,
+   "d_reported": 12
+  },
+  "n46k19": {
+   "kind": "classical",
+   "n": 46,
+   "k": 19,
+   "d_reported": 12
+  },
+  "n46k20": {
+   "kind": "classical",
+   "n": 46,
+   "k": 20,
+   "d_reported": 12
+  },
+  "n46k21": {
+   "kind": "classical",
+   "n": 46,
+   "k": 21,
+   "d_reported": 12
+  },
+  "n46k22": {
+   "kind": "classical",
+   "n": 46,
+   "k": 22,
+   "d_reported": 12
+  },
+  "n46k23": {
+   "kind": "classical",
+   "n": 46,
+   "k": 23,
+   "d_reported": 11
+  },
+  "n46k24": {
+   "kind": "classical",
+   "n": 46,
+   "k": 24,
+   "d_reported": 10
+  },
+  "n46k25": {
+   "kind": "classical",
+   "n": 46,
+   "k": 25,
+   "d_reported": 8
+  },
+  "n46k26": {
+   "kind": "classical",
+   "n": 46,
+   "k": 26,
+   "d_reported": 8
+  },
+  "n46k27": {
+   "kind": "classical",
+   "n": 46,
+   "k": 27,
+   "d_reported": 8
+  },
+  "n46k28": {
+   "kind": "classical",
+   "n": 46,
+   "k": 28,
+   "d_reported": 8
+  },
+  "n46k29": {
+   "kind": "classical",
+   "n": 46,
+   "k": 29,
+   "d_reported": 8
+  },
+  "n46k30": {
+   "kind": "classical",
+   "n": 46,
+   "k": 30,
+   "d_reported": 7
+  },
+  "n46k31": {
+   "kind": "classical",
+   "n": 46,
+   "k": 31,
+   "d_reported": 6
+  },
+  "n46k32": {
+   "kind": "classical",
+   "n": 46,
+   "k": 32,
+   "d_reported": 6
+  },
+  "n46k33": {
+   "kind": "classical",
+   "n": 46,
+   "k": 33,
+   "d_reported": 6
+  },
+  "n46k34": {
+   "kind": "classical",
+   "n": 46,
+   "k": 34,
+   "d_reported": 6
+  },
+  "n46k35": {
+   "kind": "classical",
+   "n": 46,
+   "k": 35,
+   "d_reported": 5
+  },
+  "n46k36": {
+   "kind": "classical",
+   "n": 46,
+   "k": 36,
+   "d_reported": 4
+  },
+  "n46k37": {
+   "kind": "classical",
+   "n": 46,
+   "k": 37,
+   "d_reported": 4
+  },
+  "n46k38": {
+   "kind": "classical",
+   "n": 46,
+   "k": 38,
+   "d_reported": 4
+  },
+  "n46k39": {
+   "kind": "classical",
+   "n": 46,
+   "k": 39,
+   "d_reported": 4
+  },
+  "n46k40": {
+   "kind": "classical",
+   "n": 46,
+   "k": 40,
+   "d_reported": 3
+  },
+  "n46k41": {
+   "kind": "classical",
+   "n": 46,
+   "k": 41,
+   "d_reported": 2
+  },
+  "n46k42": {
+   "kind": "classical",
+   "n": 46,
+   "k": 42,
+   "d_reported": 2
+  },
+  "n46k43": {
+   "kind": "classical",
+   "n": 46,
+   "k": 43,
+   "d_reported": 2
+  },
+  "n46k44": {
+   "kind": "classical",
+   "n": 46,
+   "k": 44,
+   "d_reported": 2
+  },
+  "n46k45": {
+   "kind": "classical",
+   "n": 46,
+   "k": 45,
+   "d_reported": 2
+  },
+  "n47k1": {
+   "kind": "classical",
+   "n": 47,
+   "k": 1,
+   "d_reported": 47
+  },
+  "n47k2": {
+   "kind": "classical",
+   "n": 47,
+   "k": 2,
+   "d_reported": 31
+  },
+  "n47k3": {
+   "kind": "classical",
+   "n": 47,
+   "k": 3,
+   "d_reported": 26
+  },
+  "n47k4": {
+   "kind": "classical",
+   "n": 47,
+   "k": 4,
+   "d_reported": 24
+  },
+  "n47k5": {
+   "kind": "classical",
+   "n": 47,
+   "k": 5,
+   "d_reported": 24
+  },
+  "n47k6": {
+   "kind": "classical",
+   "n": 47,
+   "k": 6,
+   "d_reported": 23
+  },
+  "n47k7": {
+   "kind": "classical",
+   "n": 47,
+   "k": 7,
+   "d_reported": 22
+  },
+  "n47k8": {
+   "kind": "classical",
+   "n": 47,
+   "k": 8,
+   "d_reported": 21
+  },
+  "n47k9": {
+   "kind": "classical",
+   "n": 47,
+   "k": 9,
+   "d_reported": 20
+  },
+  "n47k10": {
+   "kind": "classical",
+   "n": 47,
+   "k": 10,
+   "d_reported": 19
+  },
+  "n47k11": {
+   "kind": "classical",
+   "n": 47,
+   "k": 11,
+   "d_reported": 18
+  },
+  "n47k12": {
+   "kind": "classical",
+   "n": 47,
+   "k": 12,
+   "d_reported": 16
+  },
+  "n47k13": {
+   "kind": "classical",
+   "n": 47,
+   "k": 13,
+   "d_reported": 16
+  },
+  "n47k14": {
+   "kind": "classical",
+   "n": 47,
+   "k": 14,
+   "d_reported": 16
+  },
+  "n47k15": {
+   "kind": "classical",
+   "n": 47,
+   "k": 15,
+   "d_reported": 16
+  },
+  "n47k16": {
+   "kind": "classical",
+   "n": 47,
+   "k": 16,
+   "d_reported": 15
+  },
+  "n47k17": {
+   "kind": "classical",
+   "n": 47,
+   "k": 17,
+   "d_reported": 14
+  },
+  "n47k18": {
+   "kind": "classical",
+   "n": 47,
+   "k": 18,
+   "d_reported": 12
+  },
+  "n47k19": {
+   "kind": "classical",
+   "n": 47,
+   "k": 19,
+   "d_reported": 12
+  },
+  "n47k20": {
+   "kind": "classical",
+   "n": 47,
+   "k": 20,
+   "d_reported": 12
+  },
+  "n47k21": {
+   "kind": "classical",
+   "n": 47,
+   "k": 21,
+   "d_reported": 12
+  },
+  "n47k22": {
+   "kind": "classical",
+   "n": 47,
+   "k": 22,
+   "d_reported": 12
+  },
+  "n47k23": {
+   "kind": "classical",
+   "n": 47,
+   "k": 23,
+   "d_reported": 12
+  },
+  "n47k24": {
+   "kind": "classical",
+   "n": 47,
+   "k": 24,
+   "d_reported": 11
+  },
+  "n47k25": {
+   "kind": "classical",
+   "n": 47,
+   "k": 25,
+   "d_reported": 9
+  },
+  "n47k26": {
+   "kind": "classical",
+   "n": 47,
+   "k": 26,
+   "d_reported": 8
+  },
+  "n47k27": {
+   "kind": "classical",
+   "n": 47,
+   "k": 27,
+   "d_reported": 8
+  },
+  "n47k28": {
+   "kind": "classical",
+   "n": 47,
+   "k": 28,
+   "d_reported": 8
+  },
+  "n47k29": {
+   "kind": "classical",
+   "n": 47,
+   "k": 29,
+   "d_reported": 8
+  },
+  "n47k30": {
+   "kind": "classical",
+   "n": 47,
+   "k": 30,
+   "d_reported": 8
+  },
+  "n47k31": {
+   "kind": "classical",
+   "n": 47,
+   "k": 31,
+   "d_reported": 7
+  },
+  "n47k32": {
+   "kind": "classical",
+   "n": 47,
+   "k": 32,
+   "d_reported": 6
+  },
+  "n47k33": {
+   "kind": "classical",
+   "n": 47,
+   "k": 33,
+   "d_reported": 6
+  },
+  "n47k34": {
+   "kind": "classical",
+   "n": 47,
+   "k": 34,
+   "d_reported": 6
+  },
+  "n47k35": {
+   "kind": "classical",
+   "n": 47,
+   "k": 35,
+   "d_reported": 6
+  },
+  "n47k36": {
+   "kind": "classical",
+   "n": 47,
+   "k": 36,
+   "d_reported": 5
+  },
+  "n47k37": {
+   "kind": "classical",
+   "n": 47,
+   "k": 37,
+   "d_reported": 4
+  },
+  "n47k38": {
+   "kind": "classical",
+   "n": 47,
+   "k": 38,
+   "d_reported": 4
+  },
+  "n47k39": {
+   "kind": "classical",
+   "n": 47,
+   "k": 39,
+   "d_reported": 4
+  },
+  "n47k40": {
+   "kind": "classical",
+   "n": 47,
+   "k": 40,
+   "d_reported": 4
+  },
+  "n47k41": {
+   "kind": "classical",
+   "n": 47,
+   "k": 41,
+   "d_reported": 3
+  },
+  "n47k42": {
+   "kind": "classical",
+   "n": 47,
+   "k": 42,
+   "d_reported": 2
+  },
+  "n47k43": {
+   "kind": "classical",
+   "n": 47,
+   "k": 43,
+   "d_reported": 2
+  },
+  "n47k44": {
+   "kind": "classical",
+   "n": 47,
+   "k": 44,
+   "d_reported": 2
+  },
+  "n47k45": {
+   "kind": "classical",
+   "n": 47,
+   "k": 45,
+   "d_reported": 2
+  },
+  "n47k46": {
+   "kind": "classical",
+   "n": 47,
+   "k": 46,
+   "d_reported": 2
+  },
+  "n48k1": {
+   "kind": "classical",
+   "n": 48,
+   "k": 1,
+   "d_reported": 48
+  },
+  "n48k2": {
+   "kind": "classical",
+   "n": 48,
+   "k": 2,
+   "d_reported": 32
+  },
+  "n48k3": {
+   "kind": "classical",
+   "n": 48,
+   "k": 3,
+   "d_reported": 27
+  },
+  "n48k4": {
+   "kind": "classical",
+   "n": 48,
+   "k": 4,
+   "d_reported": 24
+  },
+  "n48k5": {
+   "kind": "classical",
+   "n": 48,
+   "k": 5,
+   "d_reported": 24
+  },
+  "n48k6": {
+   "kind": "classical",
+   "n": 48,
+   "k": 6,
+   "d_reported": 24
+  },
+  "n48k7": {
+   "kind": "classical",
+   "n": 48,
+   "k": 7,
+   "d_reported": 22
+  },
+  "n48k8": {
+   "kind": "classical",
+   "n": 48,
+   "k": 8,
+   "d_reported": 22
+  },
+  "n48k9": {
+   "kind": "classical",
+   "n": 48,
+   "k": 9,
+   "d_reported": 20
+  },
+  "n48k10": {
+   "kind": "classical",
+   "n": 48,
+   "k": 10,
+   "d_reported": 20
+  },
+  "n48k11": {
+   "kind": "classical",
+   "n": 48,
+   "k": 11,
+   "d_reported": 18
+  },
+  "n48k12": {
+   "kind": "classical",
+   "n": 48,
+   "k": 12,
+   "d_reported": 17
+  },
+  "n48k13": {
+   "kind": "classical",
+   "n": 48,
+   "k": 13,
+   "d_reported": 16
+  },
+  "n48k14": {
+   "kind": "classical",
+   "n": 48,
+   "k": 14,
+   "d_reported": 16
+  },
+  "n48k15": {
+   "kind": "classical",
+   "n": 48,
+   "k": 15,
+   "d_reported": 16
+  },
+  "n48k16": {
+   "kind": "classical",
+   "n": 48,
+   "k": 16,
+   "d_reported": 16
+  },
+  "n48k17": {
+   "kind": "classical",
+   "n": 48,
+   "k": 17,
+   "d_reported": 14
+  },
+  "n48k18": {
+   "kind": "classical",
+   "n": 48,
+   "k": 18,
+   "d_reported": 13
+  },
+  "n48k19": {
+   "kind": "classical",
+   "n": 48,
+   "k": 19,
+   "d_reported": 12
+  },
+  "n48k20": {
+   "kind": "classical",
+   "n": 48,
+   "k": 20,
+   "d_reported": 12
+  },
+  "n48k21": {
+   "kind": "classical",
+   "n": 48,
+   "k": 21,
+   "d_reported": 12
+  },
+  "n48k22": {
+   "kind": "classical",
+   "n": 48,
+   "k": 22,
+   "d_reported": 12
+  },
+  "n48k23": {
+   "kind": "classical",
+   "n": 48,
+   "k": 23,
+   "d_reported": 12
+  },
+  "n48k24": {
+   "kind": "classical",
+   "n": 48,
+   "k": 24,
+   "d_reported": 12
+  },
+  "n48k25": {
+   "kind": "classical",
+   "n": 48,
+   "k": 25,
+   "d_reported": 10
+  },
+  "n48k26": {
+   "kind": "classical",
+   "n": 48,
+   "k": 26,
+   "d_reported": 9
+  },
+  "n48k27": {
+   "kind": "classical",
+   "n": 48,
+   "k": 27,
+   "d_reported": 8
+  },
+  "n48k28": {
+   "kind": "classical",
+   "n": 48,
+   "k": 28,
+   "d_reported": 8
+  },
+  "n48k29": {
+   "kind": "classical",
+   "n": 48,
+   "k": 29,
+   "d_reported": 8
+  },
+  "n48k30": {
+   "kind": "classical",
+   "n": 48,
+   "k": 30,
+   "d_reported": 8
+  },
+  "n48k31": {
+   "kind": "classical",
+   "n": 48,
+   "k": 31,
+   "d_reported": 8
+  },
+  "n48k32": {
+   "kind": "classical",
+   "n": 48,
+   "k": 32,
+   "d_reported": 6
+  },
+  "n48k33": {
+   "kind": "classical",
+   "n": 48,
+   "k": 33,
+   "d_reported": 6
+  },
+  "n48k34": {
+   "kind": "classical",
+   "n": 48,
+   "k": 34,
+   "d_reported": 6
+  },
+  "n48k35": {
+   "kind": "classical",
+   "n": 48,
+   "k": 35,
+   "d_reported": 6
+  },
+  "n48k36": {
+   "kind": "classical",
+   "n": 48,
+   "k": 36,
+   "d_reported": 6
+  },
+  "n48k37": {
+   "kind": "classical",
+   "n": 48,
+   "k": 37,
+   "d_reported": 4
+  },
+  "n48k38": {
+   "kind": "classical",
+   "n": 48,
+   "k": 38,
+   "d_reported": 4
+  },
+  "n48k39": {
+   "kind": "classical",
+   "n": 48,
+   "k": 39,
+   "d_reported": 4
+  },
+  "n48k40": {
+   "kind": "classical",
+   "n": 48,
+   "k": 40,
+   "d_reported": 4
+  },
+  "n48k41": {
+   "kind": "classical",
+   "n": 48,
+   "k": 41,
+   "d_reported": 4
+  },
+  "n48k42": {
+   "kind": "classical",
+   "n": 48,
+   "k": 42,
+   "d_reported": 3
+  },
+  "n48k43": {
+   "kind": "classical",
+   "n": 48,
+   "k": 43,
+   "d_reported": 2
+  },
+  "n48k44": {
+   "kind": "classical",
+   "n": 48,
+   "k": 44,
+   "d_reported": 2
+  },
+  "n48k45": {
+   "kind": "classical",
+   "n": 48,
+   "k": 45,
+   "d_reported": 2
+  },
+  "n48k46": {
+   "kind": "classical",
+   "n": 48,
+   "k": 46,
+   "d_reported": 2
+  },
+  "n48k47": {
+   "kind": "classical",
+   "n": 48,
+   "k": 47,
+   "d_reported": 2
+  },
+  "n49k1": {
+   "kind": "classical",
+   "n": 49,
+   "k": 1,
+   "d_reported": 49
+  },
+  "n49k2": {
+   "kind": "classical",
+   "n": 49,
+   "k": 2,
+   "d_reported": 32
+  },
+  "n49k3": {
+   "kind": "classical",
+   "n": 49,
+   "k": 3,
+   "d_reported": 28
+  },
+  "n49k4": {
+   "kind": "classical",
+   "n": 49,
+   "k": 4,
+   "d_reported": 25
+  },
+  "n49k5": {
+   "kind": "classical",
+   "n": 49,
+   "k": 5,
+   "d_reported": 24
+  },
+  "n49k6": {
+   "kind": "classical",
+   "n": 49,
+   "k": 6,
+   "d_reported": 24
+  },
+  "n49k7": {
+   "kind": "classical",
+   "n": 49,
+   "k": 7,
+   "d_reported": 23
+  },
+  "n49k8": {
+   "kind": "classical",
+   "n": 49,
+   "k": 8,
+   "d_reported": 22
+  },
+  "n49k9": {
+   "kind": "classical",
+   "n": 49,
+   "k": 9,
+   "d_reported": 20
+  },
+  "n49k10": {
+   "kind": "classical",
+   "n": 49,
+   "k": 10,
+   "d_reported": 20
+  },
+  "n49k11": {
+   "kind": "classical",
+   "n": 49,
+   "k": 11,
+   "d_reported": 19
+  },
+  "n49k12": {
+   "kind": "classical",
+   "n": 49,
+   "k": 12,
+   "d_reported": 18
+  },
+  "n49k13": {
+   "kind": "classical",
+   "n": 49,
+   "k": 13,
+   "d_reported": 17
+  },
+  "n49k14": {
+   "kind": "classical",
+   "n": 49,
+   "k": 14,
+   "d_reported": 16
+  },
+  "n49k15": {
+   "kind": "classical",
+   "n": 49,
+   "k": 15,
+   "d_reported": 16
+  },
+  "n49k16": {
+   "kind": "classical",
+   "n": 49,
+   "k": 16,
+   "d_reported": 16
+  },
+  "n49k17": {
+   "kind": "classical",
+   "n": 49,
+   "k": 17,
+   "d_reported": 14
+  },
+  "n49k18": {
+   "kind": "classical",
+   "n": 49,
+   "k": 18,
+   "d_reported": 14
+  },
+  "n49k19": {
+   "kind": "classical",
+   "n": 49,
+   "k": 19,
+   "d_reported": 12
+  },
+  "n49k20": {
+   "kind": "classical",
+   "n": 49,
+   "k": 20,
+   "d_reported": 12
+  },
+  "n49k21": {
+   "kind": "classical",
+   "n": 49,
+   "k": 21,
+   "d_reported": 12
+  },
+  "n49k22": {
+   "kind": "classical",
+   "n": 49,
+   "k": 22,
+   "d_reported": 12
+  },
+  "n49k23": {
+   "kind": "classical",
+   "n": 49,
+   "k": 23,
+   "d_reported": 12
+  },
+  "n49k24": {
+   "kind": "classical",
+   "n": 49,
+   "k": 24,
+   "d_reported": 12
+  },
+  "n49k25": {
+   "kind": "classical",
+   "n": 49,
+   "k": 25,
+   "d_reported": 10
+  },
+  "n49k26": {
+   "kind": "classical",
+   "n": 49,
+   "k": 26,
+   "d_reported": 10
+  },
+  "n49k27": {
+   "kind": "classical",
+   "n": 49,
+   "k": 27,
+   "d_reported": 9
+  },
+  "n49k28": {
+   "kind": "classical",
+   "n": 49,
+   "k": 28,
+   "d_reported": 8
+  },
+  "n49k29": {
+   "kind": "classical",
+   "n": 49,
+   "k": 29,
+   "d_reported": 8
+  },
+  "n49k30": {
+   "kind": "classical",
+   "n": 49,
+   "k": 30,
+   "d_reported": 8
+  },
+  "n49k31": {
+   "kind": "classical",
+   "n": 49,
+   "k": 31,
+   "d_reported": 8
+  },
+  "n49k32": {
+   "kind": "classical",
+   "n": 49,
+   "k": 32,
+   "d_reported": 7
+  },
+  "n49k33": {
+   "kind": "classical",
+   "n": 49,
+   "k": 33,
+   "d_reported": 6
+  },
+  "n49k34": {
+   "kind": "classical",
+   "n": 49,
+   "k": 34,
+   "d_reported": 6
+  },
+  "n49k35": {
+   "kind": "classical",
+   "n": 49,
+   "k": 35,
+   "d_reported": 6
+  },
+  "n49k36": {
+   "kind": "classical",
+   "n": 49,
+   "k": 36,
+   "d_reported": 6
+  },
+  "n49k37": {
+   "kind": "classical",
+   "n": 49,
+   "k": 37,
+   "d_reported": 5
+  },
+  "n49k38": {
+   "kind": "classical",
+   "n": 49,
+   "k": 38,
+   "d_reported": 4
+  },
+  "n49k39": {
+   "kind": "classical",
+   "n": 49,
+   "k": 39,
+   "d_reported": 4
+  },
+  "n49k40": {
+   "kind": "classical",
+   "n": 49,
+   "k": 40,
+   "d_reported": 4
+  },
+  "n49k41": {
+   "kind": "classical",
+   "n": 49,
+   "k": 41,
+   "d_reported": 4
+  },
+  "n49k42": {
+   "kind": "classical",
+   "n": 49,
+   "k": 42,
+   "d_reported": 4
+  },
+  "n49k43": {
+   "kind": "classical",
+   "n": 49,
+   "k": 43,
+   "d_reported": 3
+  },
+  "n49k44": {
+   "kind": "classical",
+   "n": 49,
+   "k": 44,
+   "d_reported": 2
+  },
+  "n49k45": {
+   "kind": "classical",
+   "n": 49,
+   "k": 45,
+   "d_reported": 2
+  },
+  "n49k46": {
+   "kind": "classical",
+   "n": 49,
+   "k": 46,
+   "d_reported": 2
+  },
+  "n49k47": {
+   "kind": "classical",
+   "n": 49,
+   "k": 47,
+   "d_reported": 2
+  },
+  "n49k48": {
+   "kind": "classical",
+   "n": 49,
+   "k": 48,
+   "d_reported": 2
+  },
+  "n50k1": {
+   "kind": "classical",
+   "n": 50,
+   "k": 1,
+   "d_reported": 50
+  },
+  "n50k2": {
+   "kind": "classical",
+   "n": 50,
+   "k": 2,
+   "d_reported": 33
+  },
+  "n50k3": {
+   "kind": "classical",
+   "n": 50,
+   "k": 3,
+   "d_reported": 28
+  },
+  "n50k4": {
+   "kind": "classical",
+   "n": 50,
+   "k": 4,
+   "d_reported": 26
+  },
+  "n50k5": {
+   "kind": "classical",
+   "n": 50,
+   "k": 5,
+   "d_reported": 24
+  },
+  "n50k6": {
+   "kind": "classical",
+   "n": 50,
+   "k": 6,
+   "d_reported": 24
+  },
+  "n50k7": {
+   "kind": "classical",
+   "n": 50,
+   "k": 7,
+   "d_reported": 24
+  },
+  "n50k8": {
+   "kind": "classical",
+   "n": 50,
+   "k": 8,
+   "d_reported": 23
+  },
+  "n50k9": {
+   "kind": "classical",
+   "n": 50,
+   "k": 9,
+   "d_reported": 21
+  },
+  "n50k10": {
+   "kind": "classical",
+   "n": 50,
+   "k": 10,
+   "d_reported": 20
+  },
+  "n50k11": {
+   "kind": "classical",
+   "n": 50,
+   "k": 11,
+   "d_reported": 20
+  },
+  "n50k12": {
+   "kind": "classical",
+   "n": 50,
+   "k": 12,
+   "d_reported": 18
+  },
+  "n50k13": {
+   "kind": "classical",
+   "n": 50,
+   "k": 13,
+   "d_reported": 18
+  },
+  "n50k14": {
+   "kind": "classical",
+   "n": 50,
+   "k": 14,
+   "d_reported": 17
+  },
+  "n50k15": {
+   "kind": "classical",
+   "n": 50,
+   "k": 15,
+   "d_reported": 16
+  },
+  "n50k16": {
+   "kind": "classical",
+   "n": 50,
+   "k": 16,
+   "d_reported": 16
+  },
+  "n50k17": {
+   "kind": "classical",
+   "n": 50,
+   "k": 17,
+   "d_reported": 15
+  },
+  "n50k18": {
+   "kind": "classical",
+   "n": 50,
+   "k": 18,
+   "d_reported": 14
+  },
+  "n50k19": {
+   "kind": "classical",
+   "n": 50,
+   "k": 19,
+   "d_reported": 13
+  },
+  "n50k20": {
+   "kind": "classical",
+   "n": 50,
+   "k": 20,
+   "d_reported": 12
+  },
+  "n50k21": {
+   "kind": "classical",
+   "n": 50,
+   "k": 21,
+   "d_reported": 12
+  },
+  "n50k22": {
+   "kind": "classical",
+   "n": 50,
+   "k": 22,
+   "d_reported": 12
+  },
+  "n50k23": {
+   "kind": "classical",
+   "n": 50,
+   "k": 23,
+   "d_reported": 12
+  },
+  "n50k24": {
+   "kind": "classical",
+   "n": 50,
+   "k": 24,
+   "d_reported": 12
+  },
+  "n50k25": {
+   "kind": "classical",
+   "n": 50,
+   "k": 25,
+   "d_reported": 10
+  },
+  "n50k26": {
+   "kind": "classical",
+   "n": 50,
+   "k": 26,
+   "d_reported": 10
+  },
+  "n50k27": {
+   "kind": "classical",
+   "n": 50,
+   "k": 27,
+   "d_reported": 10
+  },
+  "n50k28": {
+   "kind": "classical",
+   "n": 50,
+   "k": 28,
+   "d_reported": 8
+  },
+  "n50k29": {
+   "kind": "classical",
+   "n": 50,
+   "k": 29,
+   "d_reported": 8
+  },
+  "n50k30": {
+   "kind": "classical",
+   "n": 50,
+   "k": 30,
+   "d_reported": 8
+  },
+  "n50k31": {
+   "kind": "classical",
+   "n": 50,
+   "k": 31,
+   "d_reported": 8
+  },
+  "n50k32": {
+   "kind": "classical",
+   "n": 50,
+   "k": 32,
+   "d_reported": 8
+  },
+  "n50k33": {
+   "kind": "classical",
+   "n": 50,
+   "k": 33,
+   "d_reported": 7
+  },
+  "n50k34": {
+   "kind": "classical",
+   "n": 50,
+   "k": 34,
+   "d_reported": 6
+  },
+  "n50k35": {
+   "kind": "classical",
+   "n": 50,
+   "k": 35,
+   "d_reported": 6
+  },
+  "n50k36": {
+   "kind": "classical",
+   "n": 50,
+   "k": 36,
+   "d_reported": 6
+  },
+  "n50k37": {
+   "kind": "classical",
+   "n": 50,
+   "k": 37,
+   "d_reported": 6
+  },
+  "n50k38": {
+   "kind": "classical",
+   "n": 50,
+   "k": 38,
+   "d_reported": 5
+  },
+  "n50k39": {
+   "kind": "classical",
+   "n": 50,
+   "k": 39,
+   "d_reported": 4
+  },
+  "n50k40": {
+   "kind": "classical",
+   "n": 50,
+   "k": 40,
+   "d_reported": 4
+  },
+  "n50k41": {
+   "kind": "classical",
+   "n": 50,
+   "k": 41,
+   "d_reported": 4
+  },
+  "n50k42": {
+   "kind": "classical",
+   "n": 50,
+   "k": 42,
+   "d_reported": 4
+  },
+  "n50k43": {
+   "kind": "classical",
+   "n": 50,
+   "k": 43,
+   "d_reported": 4
+  },
+  "n50k44": {
+   "kind": "classical",
+   "n": 50,
+   "k": 44,
+   "d_reported": 3
+  },
+  "n50k45": {
+   "kind": "classical",
+   "n": 50,
+   "k": 45,
+   "d_reported": 2
+  },
+  "n50k46": {
+   "kind": "classical",
+   "n": 50,
+   "k": 46,
+   "d_reported": 2
+  },
+  "n50k47": {
+   "kind": "classical",
+   "n": 50,
+   "k": 47,
+   "d_reported": 2
+  },
+  "n50k48": {
+   "kind": "classical",
+   "n": 50,
+   "k": 48,
+   "d_reported": 2
+  },
+  "n50k49": {
+   "kind": "classical",
+   "n": 50,
+   "k": 49,
+   "d_reported": 2
+  },
+  "n51k1": {
+   "kind": "classical",
+   "n": 51,
+   "k": 1,
+   "d_reported": 51
+  },
+  "n51k2": {
+   "kind": "classical",
+   "n": 51,
+   "k": 2,
+   "d_reported": 34
+  },
+  "n51k3": {
+   "kind": "classical",
+   "n": 51,
+   "k": 3,
+   "d_reported": 28
+  },
+  "n51k4": {
+   "kind": "classical",
+   "n": 51,
+   "k": 4,
+   "d_reported": 26
+  },
+  "n51k5": {
+   "kind": "classical",
+   "n": 51,
+   "k": 5,
+   "d_reported": 25
+  },
+  "n51k6": {
+   "kind": "classical",
+   "n": 51,
+   "k": 6,
+   "d_reported": 24
+  },
+  "n51k7": {
+   "kind": "classical",
+   "n": 51,
+   "k": 7,
+   "d_reported": 24
+  },
+  "n51k8": {
+   "kind": "classical",
+   "n": 51,
+   "k": 8,
+   "d_reported": 24
+  },
+  "n51k9": {
+   "kind": "classical",
+   "n": 51,
+   "k": 9,
+   "d_reported": 22
+  },
+  "n51k10": {
+   "kind": "classical",
+   "n": 51,
+   "k": 10,
+   "d_reported": 20
+  },
+  "n51k11": {
+   "kind": "classical",
+   "n": 51,
+   "k": 11,
+   "d_reported": 20
+  },
+  "n51k12": {
+   "kind": "classical",
+   "n": 51,
+   "k": 12,
+   "d_reported": 19
+  },
+  "n51k13": {
+   "kind": "classical",
+   "n": 51,
+   "k": 13,
+   "d_reported": 18
+  },
+  "n51k14": {
+   "kind": "classical",
+   "n": 51,
+   "k": 14,
+   "d_reported": 18
+  },
+  "n51k15": {
+   "kind": "classical",
+   "n": 51,
+   "k": 15,
+   "d_reported": 16
+  },
+  "n51k16": {
+   "kind": "classical",
+   "n": 51,
+   "k": 16,
+   "d_reported": 16
+  },
+  "n51k17": {
+   "kind": "classical",
+   "n": 51,
+   "k": 17,
+   "d_reported": 16
+  },
+  "n51k18": {
+   "kind": "classical",
+   "n": 51,
+   "k": 18,
+   "d_reported": 15
+  },
+  "n51k19": {
+   "kind": "classical",
+   "n": 51,
+   "k": 19,
+   "d_reported": 14
+  },
+  "n51k20": {
+   "kind": "classical",
+   "n": 51,
+   "k": 20,
+   "d_reported": 13
+  },
+  "n51k21": {
+   "kind": "classical",
+   "n": 51,
+   "k": 21,
+   "d_reported": 12
+  },
+  "n51k22": {
+   "kind": "classical",
+   "n": 51,
+   "k": 22,
+   "d_reported": 12
+  },
+  "n51k23": {
+   "kind": "classical",
+   "n": 51,
+   "k": 23,
+   "d_reported": 12
+  },
+  "n51k24": {
+   "kind": "classical",
+   "n": 51,
+   "k": 24,
+   "d_reported": 12
+  },
+  "n51k25": {
+   "kind": "classical",
+   "n": 51,
+   "k": 25,
+   "d_reported": 11
+  },
+  "n51k26": {
+   "kind": "classical",
+   "n": 51,
+   "k": 26,
+   "d_reported": 10
+  },
+  "n51k27": {
+   "kind": "classical",
+   "n": 51,
+   "k": 27,
+   "d_reported": 10
+  },
+  "n51k28": {
+   "kind": "classical",
+   "n": 51,
+   "k": 28,
+   "d_reported": 9
+  },
+  "n51k29": {
+   "kind": "classical",
+   "n": 51,
+   "k": 29,
+   "d_reported": 8
+  },
+  "n51k30": {
+   "kind": "classical",
+   "n": 51,
+   "k": 30,
+   "d_reported": 8
+  },
+  "n51k31": {
+   "kind": "classical",
+   "n": 51,
+   "k": 31,
+   "d_reported": 8
+  },
+  "n51k32": {
+   "kind": "classical",
+   "n": 51,
+   "k": 32,
+   "d_reported": 8
+  },
+  "n51k33": {
+   "kind": "classical",
+   "n": 51,
+   "k": 33,
+   "d_reported": 8
+  },
+  "n51k34": {
+   "kind": "classical",
+   "n": 51,
+   "k": 34,
+   "d_reported": 7
+  },
+  "n51k35": {
+   "kind": "classical",
+   "n": 51,
+   "k": 35,
+   "d_reported": 6
+  },
+  "n51k36": {
+   "kind": "classical",
+   "n": 51,
+   "k": 36,
+   "d_reported": 6
+  },
+  "n51k37": {
+   "kind": "classical",
+   "n": 51,
+   "k": 37,
+   "d_reported": 6
+  },
+  "n51k38": {
+   "kind": "classical",
+   "n": 51,
+   "k": 38,
+   "d_reported": 6
+  },
+  "n51k39": {
+   "kind": "classical",
+   "n": 51,
+   "k": 39,
+   "d_reported": 5
+  },
+  "n51k40": {
+   "kind": "classical",
+   "n": 51,
+   "k": 40,
+   "d_reported": 4
+  },
+  "n51k41": {
+   "kind": "classical",
+   "n": 51,
+   "k": 41,
+   "d_reported": 4
+  },
+  "n51k42": {
+   "kind": "classical",
+   "n": 51,
+   "k": 42,
+   "d_reported": 4
+  },
+  "n51k43": {
+   "kind": "classical",
+   "n": 51,
+   "k": 43,
+   "d_reported": 4
+  },
+  "n51k44": {
+   "kind": "classical",
+   "n": 51,
+   "k": 44,
+   "d_reported": 4
+  },
+  "n51k45": {
+   "kind": "classical",
+   "n": 51,
+   "k": 45,
+   "d_reported": 3
+  },
+  "n51k46": {
+   "kind": "classical",
+   "n": 51,
+   "k": 46,
+   "d_reported": 2
+  },
+  "n51k47": {
+   "kind": "classical",
+   "n": 51,
+   "k": 47,
+   "d_reported": 2
+  },
+  "n51k48": {
+   "kind": "classical",
+   "n": 51,
+   "k": 48,
+   "d_reported": 2
+  },
+  "n51k49": {
+   "kind": "classical",
+   "n": 51,
+   "k": 49,
+   "d_reported": 2
+  },
+  "n51k50": {
+   "kind": "classical",
+   "n": 51,
+   "k": 50,
+   "d_reported": 2
+  },
+  "n52k1": {
+   "kind": "classical",
+   "n": 52,
+   "k": 1,
+   "d_reported": 52
+  },
+  "n52k2": {
+   "kind": "classical",
+   "n": 52,
+   "k": 2,
+   "d_reported": 34
+  },
+  "n52k3": {
+   "kind": "classical",
+   "n": 52,
+   "k": 3,
+   "d_reported": 29
+  },
+  "n52k4": {
+   "kind": "classical",
+   "n": 52,
+   "k": 4,
+   "d_reported": 27
+  },
+  "n52k5": {
+   "kind": "classical",
+   "n": 52,
+   "k": 5,
+   "d_reported": 26
+  },
+  "n52k6": {
+   "kind": "classical",
+   "n": 52,
+   "k": 6,
+   "d_reported": 25
+  },
+  "n52k7": {
+   "kind": "classical",
+   "n": 52,
+   "k": 7,
+   "d_reported": 24
+  },
+  "n52k8": {
+   "kind": "classical",
+   "n": 52,
+   "k": 8,
+   "d_reported": 24
+  },
+  "n52k9": {
+   "kind": "classical",
+   "n": 52,
+   "k": 9,
+   "d_reported": 22
+  },
+  "n52k10": {
+   "kind": "classical",
+   "n": 52,
+   "k": 10,
+   "d_reported": 21
+  },
+  "n52k11": {
+   "kind": "classical",
+   "n": 52,
+   "k": 11,
+   "d_reported": 20
+  },
+  "n52k12": {
+   "kind": "classical",
+   "n": 52,
+   "k": 12,
+   "d_reported": 20
+  },
+  "n52k13": {
+   "kind": "classical",
+   "n": 52,
+   "k": 13,
+   "d_reported": 19
+  },
+  "n52k14": {
+   "kind": "classical",
+   "n": 52,
+   "k": 14,
+   "d_reported": 18
+  },
+  "n52k15": {
+   "kind": "classical",
+   "n": 52,
+   "k": 15,
+   "d_reported": 17
+  },
+  "n52k16": {
+   "kind": "classical",
+   "n": 52,
+   "k": 16,
+   "d_reported": 16
+  },
+  "n52k17": {
+   "kind": "classical",
+   "n": 52,
+   "k": 17,
+   "d_reported": 16
+  },
+  "n52k18": {
+   "kind": "classical",
+   "n": 52,
+   "k": 18,
+   "d_reported": 16
+  },
+  "n52k19": {
+   "kind": "classical",
+   "n": 52,
+   "k": 19,
+   "d_reported": 14
+  },
+  "n52k20": {
+   "kind": "classical",
+   "n": 52,
+   "k": 20,
+   "d_reported": 14
+  },
+  "n52k21": {
+   "kind": "classical",
+   "n": 52,
+   "k": 21,
+   "d_reported": 12
+  },
+  "n52k22": {
+   "kind": "classical",
+   "n": 52,
+   "k": 22,
+   "d_reported": 12
+  },
+  "n52k23": {
+   "kind": "classical",
+   "n": 52,
+   "k": 23,
+   "d_reported": 12
+  },
+  "n52k24": {
+   "kind": "classical",
+   "n": 52,
+   "k": 24,
+   "d_reported": 12
+  },
+  "n52k25": {
+   "kind": "classical",
+   "n": 52,
+   "k": 25,
+   "d_reported": 12
+  },
+  "n52k26": {
+   "kind": "classical",
+   "n": 52,
+   "k": 26,
+   "d_reported": 10
+  },
+  "n52k27": {
+   "kind": "classical",
+   "n": 52,
+   "k": 27,
+   "d_reported": 10
+  },
+  "n52k28": {
+   "kind": "classical",
+   "n": 52,
+   "k": 28,
+   "d_reported": 10
+  },
+  "n52k29": {
+   "kind": "classical",
+   "n": 52,
+   "k": 29,
+   "d_reported": 9
+  },
+  "n52k30": {
+   "kind": "classical",
+   "n": 52,
+   "k": 30,
+   "d_reported": 8
+  },
+  "n52k31": {
+   "kind": "classical",
+   "n": 52,
+   "k": 31,
+   "d_reported": 8
+  },
+  "n52k32": {
+   "kind": "classical",
+   "n": 52,
+   "k": 32,
+   "d_reported": 8
+  },
+  "n52k33": {
+   "kind": "classical",
+   "n": 52,
+   "k": 33,
+   "d_reported": 8
+  },
+  "n52k34": {
+   "kind": "classical",
+   "n": 52,
+   "k": 34,
+   "d_reported": 8
+  },
+  "n52k35": {
+   "kind": "classical",
+   "n": 52,
+   "k": 35,
+   "d_reported": 7
+  },
+  "n52k36": {
+   "kind": "classical",
+   "n": 52,
+   "k": 36,
+   "d_reported": 6
+  },
+  "n52k37": {
+   "kind": "classical",
+   "n": 52,
+   "k": 37,
+   "d_reported": 6
+  },
+  "n52k38": {
+   "kind": "classical",
+   "n": 52,
+   "k": 38,
+   "d_reported": 6
+  },
+  "n52k39": {
+   "kind": "classical",
+   "n": 52,
+   "k": 39,
+   "d_reported": 6
+  },
+  "n52k40": {
+   "kind": "classical",
+   "n": 52,
+   "k": 40,
+   "d_reported": 5
+  },
+  "n52k41": {
+   "kind": "classical",
+   "n": 52,
+   "k": 41,
+   "d_reported": 4
+  },
+  "n52k42": {
+   "kind": "classical",
+   "n": 52,
+   "k": 42,
+   "d_reported": 4
+  },
+  "n52k43": {
+   "kind": "classical",
+   "n": 52,
+   "k": 43,
+   "d_reported": 4
+  },
+  "n52k44": {
+   "kind": "classical",
+   "n": 52,
+   "k": 44,
+   "d_reported": 4
+  },
+  "n52k45": {
+   "kind": "classical",
+   "n": 52,
+   "k": 45,
+   "d_reported": 4
+  },
+  "n52k46": {
+   "kind": "classical",
+   "n": 52,
+   "k": 46,
+   "d_reported": 3
+  },
+  "n52k47": {
+   "kind": "classical",
+   "n": 52,
+   "k": 47,
+   "d_reported": 2
+  },
+  "n52k48": {
+   "kind": "classical",
+   "n": 52,
+   "k": 48,
+   "d_reported": 2
+  },
+  "n52k49": {
+   "kind": "classical",
+   "n": 52,
+   "k": 49,
+   "d_reported": 2
+  },
+  "n52k50": {
+   "kind": "classical",
+   "n": 52,
+   "k": 50,
+   "d_reported": 2
+  },
+  "n52k51": {
+   "kind": "classical",
+   "n": 52,
+   "k": 51,
+   "d_reported": 2
+  },
+  "n53k1": {
+   "kind": "classical",
+   "n": 53,
+   "k": 1,
+   "d_reported": 53
+  },
+  "n53k2": {
+   "kind": "classical",
+   "n": 53,
+   "k": 2,
+   "d_reported": 35
+  },
+  "n53k3": {
+   "kind": "classical",
+   "n": 53,
+   "k": 3,
+   "d_reported": 30
+  },
+  "n53k4": {
+   "kind": "classical",
+   "n": 53,
+   "k": 4,
+   "d_reported": 28
+  },
+  "n53k5": {
+   "kind": "classical",
+   "n": 53,
+   "k": 5,
+   "d_reported": 26
+  },
+  "n53k6": {
+   "kind": "classical",
+   "n": 53,
+   "k": 6,
+   "d_reported": 26
+  },
+  "n53k7": {
+   "kind": "classical",
+   "n": 53,
+   "k": 7,
+   "d_reported": 24
+  },
+  "n53k8": {
+   "kind": "classical",
+   "n": 53,
+   "k": 8,
+   "d_reported": 24
+  },
+  "n53k9": {
+   "kind": "classical",
+   "n": 53,
+   "k": 9,
+   "d_reported": 23
+  },
+  "n53k10": {
+   "kind": "classical",
+   "n": 53,
+   "k": 10,
+   "d_reported": 22
+  },
+  "n53k11": {
+   "kind": "classical",
+   "n": 53,
+   "k": 11,
+   "d_reported": 20
+  },
+  "n53k12": {
+   "kind": "classical",
+   "n": 53,
+   "k": 12,
+   "d_reported": 20
+  },
+  "n53k13": {
+   "kind": "classical",
+   "n": 53,
+   "k": 13,
+   "d_reported": 20
+  },
+  "n53k14": {
+   "kind": "classical",
+   "n": 53,
+   "k": 14,
+   "d_reported": 19
+  },
+  "n53k15": {
+   "kind": "classical",
+   "n": 53,
+   "k": 15,
+   "d_reported": 18
+  },
+  "n53k16": {
+   "kind": "classical",
+   "n": 53,
+   "k": 16,
+   "d_reported": 17
+  },
+  "n53k17": {
+   "kind": "classical",
+   "n": 53,
+   "k": 17,
+   "d_reported": 16
+  },
+  "n53k18": {
+   "kind": "classical",
+   "n": 53,
+   "k": 18,
+   "d_reported": 16
+  },
+  "n53k19": {
+   "kind": "classical",
+   "n": 53,
+   "k": 19,
+   "d_reported": 15
+  },
+  "n53k20": {
+   "kind": "classical",
+   "n": 53,
+   "k": 20,
+   "d_reported": 14
+  },
+  "n53k21": {
+   "kind": "classical",
+   "n": 53,
+   "k": 21,
+   "d_reported": 13
+  },
+  "n53k22": {
+   "kind": "classical",
+   "n": 53,
+   "k": 22,
+   "d_reported": 12
+  },
+  "n53k23": {
+   "kind": "classical",
+   "n": 53,
+   "k": 23,
+   "d_reported": 12
+  },
+  "n53k24": {
+   "kind": "classical",
+   "n": 53,
+   "k": 24,
+   "d_reported": 12
+  },
+  "n53k25": {
+   "kind": "classical",
+   "n": 53,
+   "k": 25,
+   "d_reported": 12
+  },
+  "n53k26": {
+   "kind": "classical",
+   "n": 53,
+   "k": 26,
+   "d_reported": 11
+  },
+  "n53k27": {
+   "kind": "classical",
+   "n": 53,
+   "k": 27,
+   "d_reported": 10
+  },
+  "n53k28": {
+   "kind": "classical",
+   "n": 53,
+   "k": 28,
+   "d_reported": 10
+  },
+  "n53k29": {
+   "kind": "classical",
+   "n": 53,
+   "k": 29,
+   "d_reported": 10
+  },
+  "n53k30": {
+   "kind": "classical",
+   "n": 53,
+   "k": 30,
+   "d_reported": 9
+  },
+  "n53k31": {
+   "kind": "classical",
+   "n": 53,
+   "k": 31,
+   "d_reported": 8
+  },
+  "n53k32": {
+   "kind": "classical",
+   "n": 53,
+   "k": 32,
+   "d_reported": 8
+  },
+  "n53k33": {
+   "kind": "classical",
+   "n": 53,
+   "k": 33,
+   "d_reported": 8
+  },
+  "n53k34": {
+   "kind": "classical",
+   "n": 53,
+   "k": 34,
+   "d_reported": 8
+  },
+  "n53k35": {
+   "kind": "classical",
+   "n": 53,
+   "k": 35,
+   "d_reported": 8
+  },
+  "n53k36": {
+   "kind": "classical",
+   "n": 53,
+   "k": 36,
+   "d_reported": 7
+  },
+  "n53k37": {
+   "kind": "classical",
+   "n": 53,
+   "k": 37,
+   "d_reported": 6
+  },
+  "n53k38": {
+   "kind": "classical",
+   "n": 53,
+   "k": 38,
+   "d_reported": 6
+  },
+  "n53k39": {
+   "kind": "classical",
+   "n": 53,
+   "k": 39,
+   "d_reported": 6
+  },
+  "n53k40": {
+   "kind": "classical",
+   "n": 53,
+   "k": 40,
+   "d_reported": 6
+  },
+  "n53k41": {
+   "kind": "classical",
+   "n": 53,
+   "k": 41,
+   "d_reported": 5
+  },
+  "n53k42": {
+   "kind": "classical",
+   "n": 53,
+   "k": 42,
+   "d_reported": 4
+  },
+  "n53k43": {
+   "kind": "classical",
+   "n": 53,
+   "k": 43,
+   "d_reported": 4
+  },
+  "n53k44": {
+   "kind": "classical",
+   "n": 53,
+   "k": 44,
+   "d_reported": 4
+  },
+  "n53k45": {
+   "kind": "classical",
+   "n": 53,
+   "k": 45,
+   "d_reported": 4
+  },
+  "n53k46": {
+   "kind": "classical",
+   "n": 53,
+   "k": 46,
+   "d_reported": 4
+  },
+  "n53k47": {
+   "kind": "classical",
+   "n": 53,
+   "k": 47,
+   "d_reported": 3
+  },
+  "n53k48": {
+   "kind": "classical",
+   "n": 53,
+   "k": 48,
+   "d_reported": 2
+  },
+  "n53k49": {
+   "kind": "classical",
+   "n": 53,
+   "k": 49,
+   "d_reported": 2
+  },
+  "n53k50": {
+   "kind": "classical",
+   "n": 53,
+   "k": 50,
+   "d_reported": 2
+  },
+  "n53k51": {
+   "kind": "classical",
+   "n": 53,
+   "k": 51,
+   "d_reported": 2
+  },
+  "n53k52": {
+   "kind": "classical",
+   "n": 53,
+   "k": 52,
+   "d_reported": 2
+  },
+  "n54k1": {
+   "kind": "classical",
+   "n": 54,
+   "k": 1,
+   "d_reported": 54
+  },
+  "n54k2": {
+   "kind": "classical",
+   "n": 54,
+   "k": 2,
+   "d_reported": 36
+  },
+  "n54k3": {
+   "kind": "classical",
+   "n": 54,
+   "k": 3,
+   "d_reported": 30
+  },
+  "n54k4": {
+   "kind": "classical",
+   "n": 54,
+   "k": 4,
+   "d_reported": 28
+  },
+  "n54k5": {
+   "kind": "classical",
+   "n": 54,
+   "k": 5,
+   "d_reported": 27
+  },
+  "n54k6": {
+   "kind": "classical",
+   "n": 54,
+   "k": 6,
+   "d_reported": 26
+  },
+  "n54k7": {
+   "kind": "classical",
+   "n": 54,
+   "k": 7,
+   "d_reported": 24
+  },
+  "n54k8": {
+   "kind": "classical",
+   "n": 54,
+   "k": 8,
+   "d_reported": 24
+  },
+  "n54k9": {
+   "kind": "classical",
+   "n": 54,
+   "k": 9,
+   "d_reported": 24
+  },
+  "n54k10": {
+   "kind": "classical",
+   "n": 54,
+   "k": 10,
+   "d_reported": 22
+  },
+  "n54k11": {
+   "kind": "classical",
+   "n": 54,
+   "k": 11,
+   "d_reported": 21
+  },
+  "n54k12": {
+   "kind": "classical",
+   "n": 54,
+   "k": 12,
+   "d_reported": 20
+  },
+  "n54k13": {
+   "kind": "classical",
+   "n": 54,
+   "k": 13,
+   "d_reported": 20
+  },
+  "n54k14": {
+   "kind": "classical",
+   "n": 54,
+   "k": 14,
+   "d_reported": 20
+  },
+  "n54k15": {
+   "kind": "classical",
+   "n": 54,
+   "k": 15,
+   "d_reported": 19
+  },
+  "n54k16": {
+   "kind": "classical",
+   "n": 54,
+   "k": 16,
+   "d_reported": 18
+  },
+  "n54k17": {
+   "kind": "classical",
+   "n": 54,
+   "k": 17,
+   "d_reported": 16
+  },
+  "n54k18": {
+   "kind": "classical",
+   "n": 54,
+   "k": 18,
+   "d_reported": 16
+  },
+  "n54k19": {
+   "kind": "classical",
+   "n": 54,
+   "k": 19,
+   "d_reported": 16
+  },
+  "n54k20": {
+   "kind": "classical",
+   "n": 54,
+   "k": 20,
+   "d_reported": 15
+  },
+  "n54k21": {
+   "kind": "classical",
+   "n": 54,
+   "k": 21,
+   "d_reported": 14
+  },
+  "n54k22": {
+   "kind": "classical",
+   "n": 54,
+   "k": 22,
+   "d_reported": 13
+  },
+  "n54k23": {
+   "kind": "classical",
+   "n": 54,
+   "k": 23,
+   "d_reported": 12
+  },
+  "n54k24": {
+   "kind": "classical",
+   "n": 54,
+   "k": 24,
+   "d_reported": 12
+  },
+  "n54k25": {
+   "kind": "classical",
+   "n": 54,
+   "k": 25,
+   "d_reported": 12
+  },
+  "n54k26": {
+   "kind": "classical",
+   "n": 54,
+   "k": 26,
+   "d_reported": 12
+  },
+  "n54k27": {
+   "kind": "classical",
+   "n": 54,
+   "k": 27,
+   "d_reported": 11
+  },
+  "n54k28": {
+   "kind": "classical",
+   "n": 54,
+   "k": 28,
+   "d_reported": 10
+  },
+  "n54k29": {
+   "kind": "classical",
+   "n": 54,
+   "k": 29,
+   "d_reported": 10
+  },
+  "n54k30": {
+   "kind": "classical",
+   "n": 54,
+   "k": 30,
+   "d_reported": 10
+  },
+  "n54k31": {
+   "kind": "classical",
+   "n": 54,
+   "k": 31,
+   "d_reported": 9
+  },
+  "n54k32": {
+   "kind": "classical",
+   "n": 54,
+   "k": 32,
+   "d_reported": 8
+  },
+  "n54k33": {
+   "kind": "classical",
+   "n": 54,
+   "k": 33,
+   "d_reported": 8
+  },
+  "n54k34": {
+   "kind": "classical",
+   "n": 54,
+   "k": 34,
+   "d_reported": 8
+  },
+  "n54k35": {
+   "kind": "classical",
+   "n": 54,
+   "k": 35,
+   "d_reported": 8
+  },
+  "n54k36": {
+   "kind": "classical",
+   "n": 54,
+   "k": 36,
+   "d_reported": 8
+  },
+  "n54k37": {
+   "kind": "classical",
+   "n": 54,
+   "k": 37,
+   "d_reported": 7
+  },
+  "n54k38": {
+   "kind": "classical",
+   "n": 54,
+   "k": 38,
+   "d_reported": 6
+  },
+  "n54k39": {
+   "kind": "classical",
+   "n": 54,
+   "k": 39,
+   "d_reported": 6
+  },
+  "n54k40": {
+   "kind": "classical",
+   "n": 54,
+   "k": 40,
+   "d_reported": 6
+  },
+  "n54k41": {
+   "kind": "classical",
+   "n": 54,
+   "k": 41,
+   "d_reported": 6
+  },
+  "n54k42": {
+   "kind": "classical",
+   "n": 54,
+   "k": 42,
+   "d_reported": 5
+  },
+  "n54k43": {
+   "kind": "classical",
+   "n": 54,
+   "k": 43,
+   "d_reported": 4
+  },
+  "n54k44": {
+   "kind": "classical",
+   "n": 54,
+   "k": 44,
+   "d_reported": 4
+  },
+  "n54k45": {
+   "kind": "classical",
+   "n": 54,
+   "k": 45,
+   "d_reported": 4
+  },
+  "n54k46": {
+   "kind": "classical",
+   "n": 54,
+   "k": 46,
+   "d_reported": 4
+  },
+  "n54k47": {
+   "kind": "classical",
+   "n": 54,
+   "k": 47,
+   "d_reported": 4
+  },
+  "n54k48": {
+   "kind": "classical",
+   "n": 54,
+   "k": 48,
+   "d_reported": 3
+  },
+  "n54k49": {
+   "kind": "classical",
+   "n": 54,
+   "k": 49,
+   "d_reported": 2
+  },
+  "n54k50": {
+   "kind": "classical",
+   "n": 54,
+   "k": 50,
+   "d_reported": 2
+  },
+  "n54k51": {
+   "kind": "classical",
+   "n": 54,
+   "k": 51,
+   "d_reported": 2
+  },
+  "n54k52": {
+   "kind": "classical",
+   "n": 54,
+   "k": 52,
+   "d_reported": 2
+  },
+  "n54k53": {
+   "kind": "classical",
+   "n": 54,
+   "k": 53,
+   "d_reported": 2
+  },
+  "n55k1": {
+   "kind": "classical",
+   "n": 55,
+   "k": 1,
+   "d_reported": 55
+  },
+  "n55k2": {
+   "kind": "classical",
+   "n": 55,
+   "k": 2,
+   "d_reported": 36
+  },
+  "n55k3": {
+   "kind": "classical",
+   "n": 55,
+   "k": 3,
+   "d_reported": 31
+  },
+  "n55k4": {
+   "kind": "classical",
+   "n": 55,
+   "k": 4,
+   "d_reported": 28
+  },
+  "n55k5": {
+   "kind": "classical",
+   "n": 55,
+   "k": 5,
+   "d_reported": 28
+  },
+  "n55k6": {
+   "kind": "classical",
+   "n": 55,
+   "k": 6,
+   "d_reported": 27
+  },
+  "n55k7": {
+   "kind": "classical",
+   "n": 55,
+   "k": 7,
+   "d_reported": 25
+  },
+  "n55k8": {
+   "kind": "classical",
+   "n": 55,
+   "k": 8,
+   "d_reported": 24
+  },
+  "n55k9": {
+   "kind": "classical",
+   "n": 55,
+   "k": 9,
+   "d_reported": 24
+  },
+  "n55k10": {
+   "kind": "classical",
+   "n": 55,
+   "k": 10,
+   "d_reported": 23
+  },
+  "n55k11": {
+   "kind": "classical",
+   "n": 55,
+   "k": 11,
+   "d_reported": 22
+  },
+  "n55k12": {
+   "kind": "classical",
+   "n": 55,
+   "k": 12,
+   "d_reported": 21
+  },
+  "n55k13": {
+   "kind": "classical",
+   "n": 55,
+   "k": 13,
+   "d_reported": 20
+  },
+  "n55k14": {
+   "kind": "classical",
+   "n": 55,
+   "k": 14,
+   "d_reported": 20
+  },
+  "n55k15": {
+   "kind": "classical",
+   "n": 55,
+   "k": 15,
+   "d_reported": 20
+  },
+  "n55k16": {
+   "kind": "classical",
+   "n": 55,
+   "k": 16,
+   "d_reported": 19
+  },
+  "n55k17": {
+   "kind": "classical",
+   "n": 55,
+   "k": 17,
+   "d_reported": 16
+  },
+  "n55k18": {
+   "kind": "classical",
+   "n": 55,
+   "k": 18,
+   "d_reported": 16
+  },
+  "n55k19": {
+   "kind": "classical",
+   "n": 55,
+   "k": 19,
+   "d_reported": 16
+  },
+  "n55k20": {
+   "kind": "classical",
+   "n": 55,
+   "k": 20,
+   "d_reported": 16
+  },
+  "n55k21": {
+   "kind": "classical",
+   "n": 55,
+   "k": 21,
+   "d_reported": 15
+  },
+  "n55k22": {
+   "kind": "classical",
+   "n": 55,
+   "k": 22,
+   "d_reported": 14
+  },
+  "n55k23": {
+   "kind": "classical",
+   "n": 55,
+   "k": 23,
+   "d_reported": 13
+  },
+  "n55k24": {
+   "kind": "classical",
+   "n": 55,
+   "k": 24,
+   "d_reported": 12
+  },
+  "n55k25": {
+   "kind": "classical",
+   "n": 55,
+   "k": 25,
+   "d_reported": 12
+  },
+  "n55k26": {
+   "kind": "classical",
+   "n": 55,
+   "k": 26,
+   "d_reported": 12
+  },
+  "n55k27": {
+   "kind": "classical",
+   "n": 55,
+   "k": 27,
+   "d_reported": 12
+  },
+  "n55k28": {
+   "kind": "classical",
+   "n": 55,
+   "k": 28,
+   "d_reported": 11
+  },
+  "n55k29": {
+   "kind": "classical",
+   "n": 55,
+   "k": 29,
+   "d_reported": 10
+  },
+  "n55k30": {
+   "kind": "classical",
+   "n": 55,
+   "k": 30,
+   "d_reported": 10
+  },
+  "n55k31": {
+   "kind": "classical",
+   "n": 55,
+   "k": 31,
+   "d_reported": 10
+  },
+  "n55k32": {
+   "kind": "classical",
+   "n": 55,
+   "k": 32,
+   "d_reported": 8
+  },
+  "n55k33": {
+   "kind": "classical",
+   "n": 55,
+   "k": 33,
+   "d_reported": 8
+  },
+  "n55k34": {
+   "kind": "classical",
+   "n": 55,
+   "k": 34,
+   "d_reported": 8
+  },
+  "n55k35": {
+   "kind": "classical",
+   "n": 55,
+   "k": 35,
+   "d_reported": 8
+  },
+  "n55k36": {
+   "kind": "classical",
+   "n": 55,
+   "k": 36,
+   "d_reported": 8
+  },
+  "n55k37": {
+   "kind": "classical",
+   "n": 55,
+   "k": 37,
+   "d_reported": 8
+  },
+  "n55k38": {
+   "kind": "classical",
+   "n": 55,
+   "k": 38,
+   "d_reported": 7
+  },
+  "n55k39": {
+   "kind": "classical",
+   "n": 55,
+   "k": 39,
+   "d_reported": 6
+  },
+  "n55k40": {
+   "kind": "classical",
+   "n": 55,
+   "k": 40,
+   "d_reported": 6
+  },
+  "n55k41": {
+   "kind": "classical",
+   "n": 55,
+   "k": 41,
+   "d_reported": 6
+  },
+  "n55k42": {
+   "kind": "classical",
+   "n": 55,
+   "k": 42,
+   "d_reported": 6
+  },
+  "n55k43": {
+   "kind": "classical",
+   "n": 55,
+   "k": 43,
+   "d_reported": 5
+  },
+  "n55k44": {
+   "kind": "classical",
+   "n": 55,
+   "k": 44,
+   "d_reported": 4
+  },
+  "n55k45": {
+   "kind": "classical",
+   "n": 55,
+   "k": 45,
+   "d_reported": 4
+  },
+  "n55k46": {
+   "kind": "classical",
+   "n": 55,
+   "k": 46,
+   "d_reported": 4
+  },
+  "n55k47": {
+   "kind": "classical",
+   "n": 55,
+   "k": 47,
+   "d_reported": 4
+  },
+  "n55k48": {
+   "kind": "classical",
+   "n": 55,
+   "k": 48,
+   "d_reported": 4
+  },
+  "n55k49": {
+   "kind": "classical",
+   "n": 55,
+   "k": 49,
+   "d_reported": 3
+  },
+  "n55k50": {
+   "kind": "classical",
+   "n": 55,
+   "k": 50,
+   "d_reported": 2
+  },
+  "n55k51": {
+   "kind": "classical",
+   "n": 55,
+   "k": 51,
+   "d_reported": 2
+  },
+  "n55k52": {
+   "kind": "classical",
+   "n": 55,
+   "k": 52,
+   "d_reported": 2
+  },
+  "n55k53": {
+   "kind": "classical",
+   "n": 55,
+   "k": 53,
+   "d_reported": 2
+  },
+  "n55k54": {
+   "kind": "classical",
+   "n": 55,
+   "k": 54,
+   "d_reported": 2
+  },
+  "n56k1": {
+   "kind": "classical",
+   "n": 56,
+   "k": 1,
+   "d_reported": 56
+  },
+  "n56k2": {
+   "kind": "classical",
+   "n": 56,
+   "k": 2,
+   "d_reported": 37
+  },
+  "n56k3": {
+   "kind": "classical",
+   "n": 56,
+   "k": 3,
+   "d_reported": 32
+  },
+  "n56k4": {
+   "kind": "classical",
+   "n": 56,
+   "k": 4,
+   "d_reported": 29
+  },
+  "n56k5": {
+   "kind": "classical",
+   "n": 56,
+   "k": 5,
+   "d_reported": 28
+  },
+  "n56k6": {
+   "kind": "classical",
+   "n": 56,
+   "k": 6,
+   "d_reported": 28
+  },
+  "n56k7": {
+   "kind": "classical",
+   "n": 56,
+   "k": 7,
+   "d_reported": 26
+  },
+  "n56k8": {
+   "kind": "classical",
+   "n": 56,
+   "k": 8,
+   "d_reported": 24
+  },
+  "n56k9": {
+   "kind": "classical",
+   "n": 56,
+   "k": 9,
+   "d_reported": 24
+  },
+  "n56k10": {
+   "kind": "classical",
+   "n": 56,
+   "k": 10,
+   "d_reported": 24
+  },
+  "n56k11": {
+   "kind": "classical",
+   "n": 56,
+   "k": 11,
+   "d_reported": 22
+  },
+  "n56k12": {
+   "kind": "classical",
+   "n": 56,
+   "k": 12,
+   "d_reported": 22
+  },
+  "n56k13": {
+   "kind": "classical",
+   "n": 56,
+   "k": 13,
+   "d_reported": 20
+  },
+  "n56k14": {
+   "kind": "classical",
+   "n": 56,
+   "k": 14,
+   "d_reported": 20
+  },
+  "n56k15": {
+   "kind": "classical",
+   "n": 56,
+   "k": 15,
+   "d_reported": 20
+  },
+  "n56k16": {
+   "kind": "classical",
+   "n": 56,
+   "k": 16,
+   "d_reported": 20
+  },
+  "n56k17": {
+   "kind": "classical",
+   "n": 56,
+   "k": 17,
+   "d_reported": 17
+  },
+  "n56k18": {
+   "kind": "classical",
+   "n": 56,
+   "k": 18,
+   "d_reported": 16
+  },
+  "n56k19": {
+   "kind": "classical",
+   "n": 56,
+   "k": 19,
+   "d_reported": 16
+  },
+  "n56k20": {
+   "kind": "classical",
+   "n": 56,
+   "k": 20,
+   "d_reported": 16
+  },
+  "n56k21": {
+   "kind": "classical",
+   "n": 56,
+   "k": 21,
+   "d_reported": 16
+  },
+  "n56k22": {
+   "kind": "classical",
+   "n": 56,
+   "k": 22,
+   "d_reported": 14
+  },
+  "n56k23": {
+   "kind": "classical",
+   "n": 56,
+   "k": 23,
+   "d_reported": 14
+  },
+  "n56k24": {
+   "kind": "classical",
+   "n": 56,
+   "k": 24,
+   "d_reported": 12
+  },
+  "n56k25": {
+   "kind": "classical",
+   "n": 56,
+   "k": 25,
+   "d_reported": 12
+  },
+  "n56k26": {
+   "kind": "classical",
+   "n": 56,
+   "k": 26,
+   "d_reported": 12
+  },
+  "n56k27": {
+   "kind": "classical",
+   "n": 56,
+   "k": 27,
+   "d_reported": 12
+  },
+  "n56k28": {
+   "kind": "classical",
+   "n": 56,
+   "k": 28,
+   "d_reported": 12
+  },
+  "n56k29": {
+   "kind": "classical",
+   "n": 56,
+   "k": 29,
+   "d_reported": 11
+  },
+  "n56k30": {
+   "kind": "classical",
+   "n": 56,
+   "k": 30,
+   "d_reported": 10
+  },
+  "n56k31": {
+   "kind": "classical",
+   "n": 56,
+   "k": 31,
+   "d_reported": 10
+  },
+  "n56k32": {
+   "kind": "classical",
+   "n": 56,
+   "k": 32,
+   "d_reported": 9
+  },
+  "n56k33": {
+   "kind": "classical",
+   "n": 56,
+   "k": 33,
+   "d_reported": 8
+  },
+  "n56k34": {
+   "kind": "classical",
+   "n": 56,
+   "k": 34,
+   "d_reported": 8
+  },
+  "n56k35": {
+   "kind": "classical",
+   "n": 56,
+   "k": 35,
+   "d_reported": 8
+  },
+  "n56k36": {
+   "kind": "classical",
+   "n": 56,
+   "k": 36,
+   "d_reported": 8
+  },
+  "n56k37": {
+   "kind": "classical",
+   "n": 56,
+   "k": 37,
+   "d_reported": 8
+  },
+  "n56k38": {
+   "kind": "classical",
+   "n": 56,
+   "k": 38,
+   "d_reported": 8
+  },
+  "n56k39": {
+   "kind": "classical",
+   "n": 56,
+   "k": 39,
+   "d_reported": 7
+  },
+  "n56k40": {
+   "kind": "classical",
+   "n": 56,
+   "k": 40,
+   "d_reported": 6
+  },
+  "n56k41": {
+   "kind": "classical",
+   "n": 56,
+   "k": 41,
+   "d_reported": 6
+  },
+  "n56k42": {
+   "kind": "classical",
+   "n": 56,
+   "k": 42,
+   "d_reported": 6
+  },
+  "n56k43": {
+   "kind": "classical",
+   "n": 56,
+   "k": 43,
+   "d_reported": 6
+  },
+  "n56k44": {
+   "kind": "classical",
+   "n": 56,
+   "k": 44,
+   "d_reported": 5
+  },
+  "n56k45": {
+   "kind": "classical",
+   "n": 56,
+   "k": 45,
+   "d_reported": 4
+  },
+  "n56k46": {
+   "kind": "classical",
+   "n": 56,
+   "k": 46,
+   "d_reported": 4
+  },
+  "n56k47": {
+   "kind": "classical",
+   "n": 56,
+   "k": 47,
+   "d_reported": 4
+  },
+  "n56k48": {
+   "kind": "classical",
+   "n": 56,
+   "k": 48,
+   "d_reported": 4
+  },
+  "n56k49": {
+   "kind": "classical",
+   "n": 56,
+   "k": 49,
+   "d_reported": 4
+  },
+  "n56k50": {
+   "kind": "classical",
+   "n": 56,
+   "k": 50,
+   "d_reported": 3
+  },
+  "n56k51": {
+   "kind": "classical",
+   "n": 56,
+   "k": 51,
+   "d_reported": 2
+  },
+  "n56k52": {
+   "kind": "classical",
+   "n": 56,
+   "k": 52,
+   "d_reported": 2
+  },
+  "n56k53": {
+   "kind": "classical",
+   "n": 56,
+   "k": 53,
+   "d_reported": 2
+  },
+  "n56k54": {
+   "kind": "classical",
+   "n": 56,
+   "k": 54,
+   "d_reported": 2
+  },
+  "n56k55": {
+   "kind": "classical",
+   "n": 56,
+   "k": 55,
+   "d_reported": 2
+  },
+  "n57k1": {
+   "kind": "classical",
+   "n": 57,
+   "k": 1,
+   "d_reported": 57
+  },
+  "n57k2": {
+   "kind": "classical",
+   "n": 57,
+   "k": 2,
+   "d_reported": 38
+  },
+  "n57k3": {
+   "kind": "classical",
+   "n": 57,
+   "k": 3,
+   "d_reported": 32
+  },
+  "n57k4": {
+   "kind": "classical",
+   "n": 57,
+   "k": 4,
+   "d_reported": 30
+  },
+  "n57k5": {
+   "kind": "classical",
+   "n": 57,
+   "k": 5,
+   "d_reported": 28
+  },
+  "n57k6": {
+   "kind": "classical",
+   "n": 57,
+   "k": 6,
+   "d_reported": 28
+  },
+  "n57k7": {
+   "kind": "classical",
+   "n": 57,
+   "k": 7,
+   "d_reported": 26
+  },
+  "n57k8": {
+   "kind": "classical",
+   "n": 57,
+   "k": 8,
+   "d_reported": 25
+  },
+  "n57k9": {
+   "kind": "classical",
+   "n": 57,
+   "k": 9,
+   "d_reported": 24
+  },
+  "n57k10": {
+   "kind": "classical",
+   "n": 57,
+   "k": 10,
+   "d_reported": 24
+  },
+  "n57k11": {
+   "kind": "classical",
+   "n": 57,
+   "k": 11,
+   "d_reported": 23
+  },
+  "n57k12": {
+   "kind": "classical",
+   "n": 57,
+   "k": 12,
+   "d_reported": 22
+  },
+  "n57k13": {
+   "kind": "classical",
+   "n": 57,
+   "k": 13,
+   "d_reported": 21
+  },
+  "n57k14": {
+   "kind": "classical",
+   "n": 57,
+   "k": 14,
+   "d_reported": 20
+  },
+  "n57k15": {
+   "kind": "classical",
+   "n": 57,
+   "k": 15,
+   "d_reported": 20
+  },
+  "n57k16": {
+   "kind": "classical",
+   "n": 57,
+   "k": 16,
+   "d_reported": 20
+  },
+  "n57k17": {
+   "kind": "classical",
+   "n": 57,
+   "k": 17,
+   "d_reported": 18
+  },
+  "n57k18": {
+   "kind": "classical",
+   "n": 57,
+   "k": 18,
+   "d_reported": 17
+  },
+  "n57k19": {
+   "kind": "classical",
+   "n": 57,
+   "k": 19,
+   "d_reported": 16
+  },
+  "n57k20": {
+   "kind": "classical",
+   "n": 57,
+   "k": 20,
+   "d_reported": 16
+  },
+  "n57k21": {
+   "kind": "classical",
+   "n": 57,
+   "k": 21,
+   "d_reported": 16
+  },
+  "n57k22": {
+   "kind": "classical",
+   "n": 57,
+   "k": 22,
+   "d_reported": 15
+  },
+  "n57k23": {
+   "kind": "classical",
+   "n": 57,
+   "k": 23,
+   "d_reported": 14
+  },
+  "n57k24": {
+   "kind": "classical",
+   "n": 57,
+   "k": 24,
+   "d_reported": 13
+  },
+  "n57k25": {
+   "kind": "classical",
+   "n": 57,
+   "k": 25,
+   "d_reported": 12
+  },
+  "n57k26": {
+   "kind": "classical",
+   "n": 57,
+   "k": 26,
+   "d_reported": 12
+  },
+  "n57k27": {
+   "kind": "classical",
+   "n": 57,
+   "k": 27,
+   "d_reported": 12
+  },
+  "n57k28": {
+   "kind": "classical",
+   "n": 57,
+   "k": 28,
+   "d_reported": 12
+  },
+  "n57k29": {
+   "kind": "classical",
+   "n": 57,
+   "k": 29,
+   "d_reported": 12
+  },
+  "n57k30": {
+   "kind": "classical",
+   "n": 57,
+   "k": 30,
+   "d_reported": 11
+  },
+  "n57k31": {
+   "kind": "classical",
+   "n": 57,
+   "k": 31,
+   "d_reported": 10
+  },
+  "n57k32": {
+   "kind": "classical",
+   "n": 57,
+   "k": 32,
+   "d_reported": 10
+  },
+  "n57k33": {
+   "kind": "classical",
+   "n": 57,
+   "k": 33,
+   "d_reported": 9
+  },
+  "n57k34": {
+   "kind": "classical",
+   "n": 57,
+   "k": 34,
+   "d_reported": 8
+  },
+  "n57k35": {
+   "kind": "classical",
+   "n": 57,
+   "k": 35,
+   "d_reported": 8
+  },
+  "n57k36": {
+   "kind": "classical",
+   "n": 57,
+   "k": 36,
+   "d_reported": 8
+  },
+  "n57k37": {
+   "kind": "classical",
+   "n": 57,
+   "k": 37,
+   "d_reported": 8
+  },
+  "n57k38": {
+   "kind": "classical",
+   "n": 57,
+   "k": 38,
+   "d_reported": 8
+  },
+  "n57k39": {
+   "kind": "classical",
+   "n": 57,
+   "k": 39,
+   "d_reported": 8
+  },
+  "n57k40": {
+   "kind": "classical",
+   "n": 57,
+   "k": 40,
+   "d_reported": 7
+  },
+  "n57k41": {
+   "kind": "classical",
+   "n": 57,
+   "k": 41,
+   "d_reported": 6
+  },
+  "n57k42": {
+   "kind": "classical",
+   "n": 57,
+   "k": 42,
+   "d_reported": 6
+  },
+  "n57k43": {
+   "kind": "classical",
+   "n": 57,
+   "k": 43,
+   "d_reported": 6
+  },
+  "n57k44": {
+   "kind": "classical",
+   "n": 57,
+   "k": 44,
+   "d_reported": 6
+  },
+  "n57k45": {
+   "kind": "classical",
+   "n": 57,
+   "k": 45,
+   "d_reported": 5
+  },
+  "n57k46": {
+   "kind": "classical",
+   "n": 57,
+   "k": 46,
+   "d_reported": 4
+  },
+  "n57k47": {
+   "kind": "classical",
+   "n": 57,
+   "k": 47,
+   "d_reported": 4
+  },
+  "n57k48": {
+   "kind": "classical",
+   "n": 57,
+   "k": 48,
+   "d_reported": 4
+  },
+  "n57k49": {
+   "kind": "classical",
+   "n": 57,
+   "k": 49,
+   "d_reported": 4
+  },
+  "n57k50": {
+   "kind": "classical",
+   "n": 57,
+   "k": 50,
+   "d_reported": 4
+  },
+  "n57k51": {
+   "kind": "classical",
+   "n": 57,
+   "k": 51,
+   "d_reported": 3
+  },
+  "n57k52": {
+   "kind": "classical",
+   "n": 57,
+   "k": 52,
+   "d_reported": 2
+  },
+  "n57k53": {
+   "kind": "classical",
+   "n": 57,
+   "k": 53,
+   "d_reported": 2
+  },
+  "n57k54": {
+   "kind": "classical",
+   "n": 57,
+   "k": 54,
+   "d_reported": 2
+  },
+  "n57k55": {
+   "kind": "classical",
+   "n": 57,
+   "k": 55,
+   "d_reported": 2
+  },
+  "n57k56": {
+   "kind": "classical",
+   "n": 57,
+   "k": 56,
+   "d_reported": 2
+  },
+  "n58k1": {
+   "kind": "classical",
+   "n": 58,
+   "k": 1,
+   "d_reported": 58
+  },
+  "n58k2": {
+   "kind": "classical",
+   "n": 58,
+   "k": 2,
+   "d_reported": 38
+  },
+  "n58k3": {
+   "kind": "classical",
+   "n": 58,
+   "k": 3,
+   "d_reported": 32
+  },
+  "n58k4": {
+   "kind": "classical",
+   "n": 58,
+   "k": 4,
+   "d_reported": 30
+  },
+  "n58k5": {
+   "kind": "classical",
+   "n": 58,
+   "k": 5,
+   "d_reported": 29
+  },
+  "n58k6": {
+   "kind": "classical",
+   "n": 58,
+   "k": 6,
+   "d_reported": 28
+  },
+  "n58k7": {
+   "kind": "classical",
+   "n": 58,
+   "k": 7,
+   "d_reported": 27
+  },
+  "n58k8": {
+   "kind": "classical",
+   "n": 58,
+   "k": 8,
+   "d_reported": 26
+  },
+  "n58k9": {
+   "kind": "classical",
+   "n": 58,
+   "k": 9,
+   "d_reported": 25
+  },
+  "n58k10": {
+   "kind": "classical",
+   "n": 58,
+   "k": 10,
+   "d_reported": 24
+  },
+  "n58k11": {
+   "kind": "classical",
+   "n": 58,
+   "k": 11,
+   "d_reported": 24
+  },
+  "n58k12": {
+   "kind": "classical",
+   "n": 58,
+   "k": 12,
+   "d_reported": 23
+  },
+  "n58k13": {
+   "kind": "classical",
+   "n": 58,
+   "k": 13,
+   "d_reported": 22
+  },
+  "n58k14": {
+   "kind": "classical",
+   "n": 58,
+   "k": 14,
+   "d_reported": 20
+  },
+  "n58k15": {
+   "kind": "classical",
+   "n": 58,
+   "k": 15,
+   "d_reported": 20
+  },
+  "n58k16": {
+   "kind": "classical",
+   "n": 58,
+   "k": 16,
+   "d_reported": 20
+  },
+  "n58k17": {
+   "kind": "classical",
+   "n": 58,
+   "k": 17,
+   "d_reported": 18
+  },
+  "n58k18": {
+   "kind": "classical",
+   "n": 58,
+   "k": 18,
+   "d_reported": 18
+  },
+  "n58k19": {
+   "kind": "classical",
+   "n": 58,
+   "k": 19,
+   "d_reported": 16
+  },
+  "n58k20": {
+   "kind": "classical",
+   "n": 58,
+   "k": 20,
+   "d_reported": 16
+  },
+  "n58k21": {
+   "kind": "classical",
+   "n": 58,
+   "k": 21,
+   "d_reported": 16
+  },
+  "n58k22": {
+   "kind": "classical",
+   "n": 58,
+   "k": 22,
+   "d_reported": 16
+  },
+  "n58k23": {
+   "kind": "classical",
+   "n": 58,
+   "k": 23,
+   "d_reported": 15
+  },
+  "n58k24": {
+   "kind": "classical",
+   "n": 58,
+   "k": 24,
+   "d_reported": 14
+  },
+  "n58k25": {
+   "kind": "classical",
+   "n": 58,
+   "k": 25,
+   "d_reported": 13
+  },
+  "n58k26": {
+   "kind": "classical",
+   "n": 58,
+   "k": 26,
+   "d_reported": 12
+  },
+  "n58k27": {
+   "kind": "classical",
+   "n": 58,
+   "k": 27,
+   "d_reported": 12
+  },
+  "n58k28": {
+   "kind": "classical",
+   "n": 58,
+   "k": 28,
+   "d_reported": 12
+  },
+  "n58k29": {
+   "kind": "classical",
+   "n": 58,
+   "k": 29,
+   "d_reported": 12
+  },
+  "n58k30": {
+   "kind": "classical",
+   "n": 58,
+   "k": 30,
+   "d_reported": 12
+  },
+  "n58k31": {
+   "kind": "classical",
+   "n": 58,
+   "k": 31,
+   "d_reported": 11
+  },
+  "n58k32": {
+   "kind": "classical",
+   "n": 58,
+   "k": 32,
+   "d_reported": 10
+  },
+  "n58k33": {
+   "kind": "classical",
+   "n": 58,
+   "k": 33,
+   "d_reported": 10
+  },
+  "n58k34": {
+   "kind": "classical",
+   "n": 58,
+   "k": 34,
+   "d_reported": 9
+  },
+  "n58k35": {
+   "kind": "classical",
+   "n": 58,
+   "k": 35,
+   "d_reported": 8
+  },
+  "n58k36": {
+   "kind": "classical",
+   "n": 58,
+   "k": 36,
+   "d_reported": 8
+  },
+  "n58k37": {
+   "kind": "classical",
+   "n": 58,
+   "k": 37,
+   "d_reported": 8
+  },
+  "n58k38": {
+   "kind": "classical",
+   "n": 58,
+   "k": 38,
+   "d_reported": 8
+  },
+  "n58k39": {
+   "kind": "classical",
+   "n": 58,
+   "k": 39,
+   "d_reported": 8
+  },
+  "n58k40": {
+   "kind": "classical",
+   "n": 58,
+   "k": 40,
+   "d_reported": 8
+  },
+  "n58k41": {
+   "kind": "classical",
+   "n": 58,
+   "k": 41,
+   "d_reported": 7
+  },
+  "n58k42": {
+   "kind": "classical",
+   "n": 58,
+   "k": 42,
+   "d_reported": 6
+  },
+  "n58k43": {
+   "kind": "classical",
+   "n": 58,
+   "k": 43,
+   "d_reported": 6
+  },
+  "n58k44": {
+   "kind": "classical",
+   "n": 58,
+   "k": 44,
+   "d_reported": 6
+  },
+  "n58k45": {
+   "kind": "classical",
+   "n": 58,
+   "k": 45,
+   "d_reported": 6
+  },
+  "n58k46": {
+   "kind": "classical",
+   "n": 58,
+   "k": 46,
+   "d_reported": 5
+  },
+  "n58k47": {
+   "kind": "classical",
+   "n": 58,
+   "k": 47,
+   "d_reported": 4
+  },
+  "n58k48": {
+   "kind": "classical",
+   "n": 58,
+   "k": 48,
+   "d_reported": 4
+  },
+  "n58k49": {
+   "kind": "classical",
+   "n": 58,
+   "k": 49,
+   "d_reported": 4
+  },
+  "n58k50": {
+   "kind": "classical",
+   "n": 58,
+   "k": 50,
+   "d_reported": 4
+  },
+  "n58k51": {
+   "kind": "classical",
+   "n": 58,
+   "k": 51,
+   "d_reported": 4
+  },
+  "n58k52": {
+   "kind": "classical",
+   "n": 58,
+   "k": 52,
+   "d_reported": 3
+  },
+  "n58k53": {
+   "kind": "classical",
+   "n": 58,
+   "k": 53,
+   "d_reported": 2
+  },
+  "n58k54": {
+   "kind": "classical",
+   "n": 58,
+   "k": 54,
+   "d_reported": 2
+  },
+  "n58k55": {
+   "kind": "classical",
+   "n": 58,
+   "k": 55,
+   "d_reported": 2
+  },
+  "n58k56": {
+   "kind": "classical",
+   "n": 58,
+   "k": 56,
+   "d_reported": 2
+  },
+  "n58k57": {
+   "kind": "classical",
+   "n": 58,
+   "k": 57,
+   "d_reported": 2
+  },
+  "n59k1": {
+   "kind": "classical",
+   "n": 59,
+   "k": 1,
+   "d_reported": 59
+  },
+  "n59k2": {
+   "kind": "classical",
+   "n": 59,
+   "k": 2,
+   "d_reported": 39
+  },
+  "n59k3": {
+   "kind": "classical",
+   "n": 59,
+   "k": 3,
+   "d_reported": 33
+  },
+  "n59k4": {
+   "kind": "classical",
+   "n": 59,
+   "k": 4,
+   "d_reported": 31
+  },
+  "n59k5": {
+   "kind": "classical",
+   "n": 59,
+   "k": 5,
+   "d_reported": 30
+  },
+  "n59k6": {
+   "kind": "classical",
+   "n": 59,
+   "k": 6,
+   "d_reported": 29
+  },
+  "n59k7": {
+   "kind": "classical",
+   "n": 59,
+   "k": 7,
+   "d_reported": 28
+  },
+  "n59k8": {
+   "kind": "classical",
+   "n": 59,
+   "k": 8,
+   "d_reported": 26
+  },
+  "n59k9": {
+   "kind": "classical",
+   "n": 59,
+   "k": 9,
+   "d_reported": 26
+  },
+  "n59k10": {
+   "kind": "classical",
+   "n": 59,
+   "k": 10,
+   "d_reported": 24
+  },
+  "n59k11": {
+   "kind": "classical",
+   "n": 59,
+   "k": 11,
+   "d_reported": 24
+  },
+  "n59k12": {
+   "kind": "classical",
+   "n": 59,
+   "k": 12,
+   "d_reported": 24
+  },
+  "n59k13": {
+   "kind": "classical",
+   "n": 59,
+   "k": 13,
+   "d_reported": 23
+  },
+  "n59k14": {
+   "kind": "classical",
+   "n": 59,
+   "k": 14,
+   "d_reported": 21
+  },
+  "n59k15": {
+   "kind": "classical",
+   "n": 59,
+   "k": 15,
+   "d_reported": 20
+  },
+  "n59k16": {
+   "kind": "classical",
+   "n": 59,
+   "k": 16,
+   "d_reported": 20
+  },
+  "n59k17": {
+   "kind": "classical",
+   "n": 59,
+   "k": 17,
+   "d_reported": 19
+  },
+  "n59k18": {
+   "kind": "classical",
+   "n": 59,
+   "k": 18,
+   "d_reported": 18
+  },
+  "n59k19": {
+   "kind": "classical",
+   "n": 59,
+   "k": 19,
+   "d_reported": 17
+  },
+  "n59k20": {
+   "kind": "classical",
+   "n": 59,
+   "k": 20,
+   "d_reported": 16
+  },
+  "n59k21": {
+   "kind": "classical",
+   "n": 59,
+   "k": 21,
+   "d_reported": 16
+  },
+  "n59k22": {
+   "kind": "classical",
+   "n": 59,
+   "k": 22,
+   "d_reported": 16
+  },
+  "n59k23": {
+   "kind": "classical",
+   "n": 59,
+   "k": 23,
+   "d_reported": 16
+  },
+  "n59k24": {
+   "kind": "classical",
+   "n": 59,
+   "k": 24,
+   "d_reported": 15
+  },
+  "n59k25": {
+   "kind": "classical",
+   "n": 59,
+   "k": 25,
+   "d_reported": 14
+  },
+  "n59k26": {
+   "kind": "classical",
+   "n": 59,
+   "k": 26,
+   "d_reported": 13
+  },
+  "n59k27": {
+   "kind": "classical",
+   "n": 59,
+   "k": 27,
+   "d_reported": 12
+  },
+  "n59k28": {
+   "kind": "classical",
+   "n": 59,
+   "k": 28,
+   "d_reported": 12
+  },
+  "n59k29": {
+   "kind": "classical",
+   "n": 59,
+   "k": 29,
+   "d_reported": 12
+  },
+  "n59k30": {
+   "kind": "classical",
+   "n": 59,
+   "k": 30,
+   "d_reported": 12
+  },
+  "n59k31": {
+   "kind": "classical",
+   "n": 59,
+   "k": 31,
+   "d_reported": 12
+  },
+  "n59k32": {
+   "kind": "classical",
+   "n": 59,
+   "k": 32,
+   "d_reported": 11
+  },
+  "n59k33": {
+   "kind": "classical",
+   "n": 59,
+   "k": 33,
+   "d_reported": 10
+  },
+  "n59k34": {
+   "kind": "classical",
+   "n": 59,
+   "k": 34,
+   "d_reported": 10
+  },
+  "n59k35": {
+   "kind": "classical",
+   "n": 59,
+   "k": 35,
+   "d_reported": 9
+  },
+  "n59k36": {
+   "kind": "classical",
+   "n": 59,
+   "k": 36,
+   "d_reported": 8
+  },
+  "n59k37": {
+   "kind": "classical",
+   "n": 59,
+   "k": 37,
+   "d_reported": 8
+  },
+  "n59k38": {
+   "kind": "classical",
+   "n": 59,
+   "k": 38,
+   "d_reported": 8
+  },
+  "n59k39": {
+   "kind": "classical",
+   "n": 59,
+   "k": 39,
+   "d_reported": 8
+  },
+  "n59k40": {
+   "kind": "classical",
+   "n": 59,
+   "k": 40,
+   "d_reported": 8
+  },
+  "n59k41": {
+   "kind": "classical",
+   "n": 59,
+   "k": 41,
+   "d_reported": 8
+  },
+  "n59k42": {
+   "kind": "classical",
+   "n": 59,
+   "k": 42,
+   "d_reported": 7
+  },
+  "n59k43": {
+   "kind": "classical",
+   "n": 59,
+   "k": 43,
+   "d_reported": 6
+  },
+  "n59k44": {
+   "kind": "classical",
+   "n": 59,
+   "k": 44,
+   "d_reported": 6
+  },
+  "n59k45": {
+   "kind": "classical",
+   "n": 59,
+   "k": 45,
+   "d_reported": 6
+  },
+  "n59k46": {
+   "kind": "classical",
+   "n": 59,
+   "k": 46,
+   "d_reported": 6
+  },
+  "n59k47": {
+   "kind": "classical",
+   "n": 59,
+   "k": 47,
+   "d_reported": 5
+  },
+  "n59k48": {
+   "kind": "classical",
+   "n": 59,
+   "k": 48,
+   "d_reported": 4
+  },
+  "n59k49": {
+   "kind": "classical",
+   "n": 59,
+   "k": 49,
+   "d_reported": 4
+  },
+  "n59k50": {
+   "kind": "classical",
+   "n": 59,
+   "k": 50,
+   "d_reported": 4
+  },
+  "n59k51": {
+   "kind": "classical",
+   "n": 59,
+   "k": 51,
+   "d_reported": 4
+  },
+  "n59k52": {
+   "kind": "classical",
+   "n": 59,
+   "k": 52,
+   "d_reported": 4
+  },
+  "n59k53": {
+   "kind": "classical",
+   "n": 59,
+   "k": 53,
+   "d_reported": 3
+  },
+  "n59k54": {
+   "kind": "classical",
+   "n": 59,
+   "k": 54,
+   "d_reported": 2
+  },
+  "n59k55": {
+   "kind": "classical",
+   "n": 59,
+   "k": 55,
+   "d_reported": 2
+  },
+  "n59k56": {
+   "kind": "classical",
+   "n": 59,
+   "k": 56,
+   "d_reported": 2
+  },
+  "n59k57": {
+   "kind": "classical",
+   "n": 59,
+   "k": 57,
+   "d_reported": 2
+  },
+  "n59k58": {
+   "kind": "classical",
+   "n": 59,
+   "k": 58,
+   "d_reported": 2
+  },
+  "n60k1": {
+   "kind": "classical",
+   "n": 60,
+   "k": 1,
+   "d_reported": 60
+  },
+  "n60k2": {
+   "kind": "classical",
+   "n": 60,
+   "k": 2,
+   "d_reported": 40
+  },
+  "n60k3": {
+   "kind": "classical",
+   "n": 60,
+   "k": 3,
+   "d_reported": 34
+  },
+  "n60k4": {
+   "kind": "classical",
+   "n": 60,
+   "k": 4,
+   "d_reported": 32
+  },
+  "n60k5": {
+   "kind": "classical",
+   "n": 60,
+   "k": 5,
+   "d_reported": 30
+  },
+  "n60k6": {
+   "kind": "classical",
+   "n": 60,
+   "k": 6,
+   "d_reported": 30
+  },
+  "n60k7": {
+   "kind": "classical",
+   "n": 60,
+   "k": 7,
+   "d_reported": 28
+  },
+  "n60k8": {
+   "kind": "classical",
+   "n": 60,
+   "k": 8,
+   "d_reported": 27
+  },
+  "n60k9": {
+   "kind": "classical",
+   "n": 60,
+   "k": 9,
+   "d_reported": 26
+  },
+  "n60k10": {
+   "kind": "classical",
+   "n": 60,
+   "k": 10,
+   "d_reported": 25
+  },
+  "n60k11": {
+   "kind": "classical",
+   "n": 60,
+   "k": 11,
+   "d_reported": 24
+  },
+  "n60k12": {
+   "kind": "classical",
+   "n": 60,
+   "k": 12,
+   "d_reported": 24
+  },
+  "n60k13": {
+   "kind": "classical",
+   "n": 60,
+   "k": 13,
+   "d_reported": 24
+  },
+  "n60k14": {
+   "kind": "classical",
+   "n": 60,
+   "k": 14,
+   "d_reported": 22
+  },
+  "n60k15": {
+   "kind": "classical",
+   "n": 60,
+   "k": 15,
+   "d_reported": 21
+  },
+  "n60k16": {
+   "kind": "classical",
+   "n": 60,
+   "k": 16,
+   "d_reported": 20
+  },
+  "n60k17": {
+   "kind": "classical",
+   "n": 60,
+   "k": 17,
+   "d_reported": 20
+  },
+  "n60k18": {
+   "kind": "classical",
+   "n": 60,
+   "k": 18,
+   "d_reported": 18
+  },
+  "n60k19": {
+   "kind": "classical",
+   "n": 60,
+   "k": 19,
+   "d_reported": 18
+  },
+  "n60k20": {
+   "kind": "classical",
+   "n": 60,
+   "k": 20,
+   "d_reported": 17
+  },
+  "n60k21": {
+   "kind": "classical",
+   "n": 60,
+   "k": 21,
+   "d_reported": 16
+  },
+  "n60k22": {
+   "kind": "classical",
+   "n": 60,
+   "k": 22,
+   "d_reported": 16
+  },
+  "n60k23": {
+   "kind": "classical",
+   "n": 60,
+   "k": 23,
+   "d_reported": 16
+  },
+  "n60k24": {
+   "kind": "classical",
+   "n": 60,
+   "k": 24,
+   "d_reported": 16
+  },
+  "n60k25": {
+   "kind": "classical",
+   "n": 60,
+   "k": 25,
+   "d_reported": 15
+  },
+  "n60k26": {
+   "kind": "classical",
+   "n": 60,
+   "k": 26,
+   "d_reported": 14
+  },
+  "n60k27": {
+   "kind": "classical",
+   "n": 60,
+   "k": 27,
+   "d_reported": 13
+  },
+  "n60k28": {
+   "kind": "classical",
+   "n": 60,
+   "k": 28,
+   "d_reported": 12
+  },
+  "n60k29": {
+   "kind": "classical",
+   "n": 60,
+   "k": 29,
+   "d_reported": 12
+  },
+  "n60k30": {
+   "kind": "classical",
+   "n": 60,
+   "k": 30,
+   "d_reported": 12
+  },
+  "n60k31": {
+   "kind": "classical",
+   "n": 60,
+   "k": 31,
+   "d_reported": 12
+  },
+  "n60k32": {
+   "kind": "classical",
+   "n": 60,
+   "k": 32,
+   "d_reported": 12
+  },
+  "n60k33": {
+   "kind": "classical",
+   "n": 60,
+   "k": 33,
+   "d_reported": 11
+  },
+  "n60k34": {
+   "kind": "classical",
+   "n": 60,
+   "k": 34,
+   "d_reported": 10
+  },
+  "n60k35": {
+   "kind": "classical",
+   "n": 60,
+   "k": 35,
+   "d_reported": 10
+  },
+  "n60k36": {
+   "kind": "classical",
+   "n": 60,
+   "k": 36,
+   "d_reported": 9
+  },
+  "n60k37": {
+   "kind": "classical",
+   "n": 60,
+   "k": 37,
+   "d_reported": 8
+  },
+  "n60k38": {
+   "kind": "classical",
+   "n": 60,
+   "k": 38,
+   "d_reported": 8
+  },
+  "n60k39": {
+   "kind": "classical",
+   "n": 60,
+   "k": 39,
+   "d_reported": 8
+  },
+  "n60k40": {
+   "kind": "classical",
+   "n": 60,
+   "k": 40,
+   "d_reported": 8
+  },
+  "n60k41": {
+   "kind": "classical",
+   "n": 60,
+   "k": 41,
+   "d_reported": 8
+  },
+  "n60k42": {
+   "kind": "classical",
+   "n": 60,
+   "k": 42,
+   "d_reported": 8
+  },
+  "n60k43": {
+   "kind": "classical",
+   "n": 60,
+   "k": 43,
+   "d_reported": 7
+  },
+  "n60k44": {
+   "kind": "classical",
+   "n": 60,
+   "k": 44,
+   "d_reported": 6
+  },
+  "n60k45": {
+   "kind": "classical",
+   "n": 60,
+   "k": 45,
+   "d_reported": 6
+  },
+  "n60k46": {
+   "kind": "classical",
+   "n": 60,
+   "k": 46,
+   "d_reported": 6
+  },
+  "n60k47": {
+   "kind": "classical",
+   "n": 60,
+   "k": 47,
+   "d_reported": 6
+  },
+  "n60k48": {
+   "kind": "classical",
+   "n": 60,
+   "k": 48,
+   "d_reported": 5
+  },
+  "n60k49": {
+   "kind": "classical",
+   "n": 60,
+   "k": 49,
+   "d_reported": 4
+  },
+  "n60k50": {
+   "kind": "classical",
+   "n": 60,
+   "k": 50,
+   "d_reported": 4
+  },
+  "n60k51": {
+   "kind": "classical",
+   "n": 60,
+   "k": 51,
+   "d_reported": 4
+  },
+  "n60k52": {
+   "kind": "classical",
+   "n": 60,
+   "k": 52,
+   "d_reported": 4
+  },
+  "n60k53": {
+   "kind": "classical",
+   "n": 60,
+   "k": 53,
+   "d_reported": 4
+  },
+  "n60k54": {
+   "kind": "classical",
+   "n": 60,
+   "k": 54,
+   "d_reported": 3
+  },
+  "n60k55": {
+   "kind": "classical",
+   "n": 60,
+   "k": 55,
+   "d_reported": 2
+  },
+  "n60k56": {
+   "kind": "classical",
+   "n": 60,
+   "k": 56,
+   "d_reported": 2
+  },
+  "n60k57": {
+   "kind": "classical",
+   "n": 60,
+   "k": 57,
+   "d_reported": 2
+  },
+  "n60k58": {
+   "kind": "classical",
+   "n": 60,
+   "k": 58,
+   "d_reported": 2
+  },
+  "n60k59": {
+   "kind": "classical",
+   "n": 60,
+   "k": 59,
+   "d_reported": 2
+  },
+  "n61k1": {
+   "kind": "classical",
+   "n": 61,
+   "k": 1,
+   "d_reported": 61
+  },
+  "n61k2": {
+   "kind": "classical",
+   "n": 61,
+   "k": 2,
+   "d_reported": 40
+  },
+  "n61k3": {
+   "kind": "classical",
+   "n": 61,
+   "k": 3,
+   "d_reported": 34
+  },
+  "n61k4": {
+   "kind": "classical",
+   "n": 61,
+   "k": 4,
+   "d_reported": 32
+  },
+  "n61k5": {
+   "kind": "classical",
+   "n": 61,
+   "k": 5,
+   "d_reported": 31
+  },
+  "n61k6": {
+   "kind": "classical",
+   "n": 61,
+   "k": 6,
+   "d_reported": 30
+  },
+  "n61k7": {
+   "kind": "classical",
+   "n": 61,
+   "k": 7,
+   "d_reported": 29
+  },
+  "n61k8": {
+   "kind": "classical",
+   "n": 61,
+   "k": 8,
+   "d_reported": 28
+  },
+  "n61k9": {
+   "kind": "classical",
+   "n": 61,
+   "k": 9,
+   "d_reported": 27
+  },
+  "n61k10": {
+   "kind": "classical",
+   "n": 61,
+   "k": 10,
+   "d_reported": 26
+  },
+  "n61k11": {
+   "kind": "classical",
+   "n": 61,
+   "k": 11,
+   "d_reported": 24
+  },
+  "n61k12": {
+   "kind": "classical",
+   "n": 61,
+   "k": 12,
+   "d_reported": 24
+  },
+  "n61k13": {
+   "kind": "classical",
+   "n": 61,
+   "k": 13,
+   "d_reported": 24
+  },
+  "n61k14": {
+   "kind": "classical",
+   "n": 61,
+   "k": 14,
+   "d_reported": 23
+  },
+  "n61k15": {
+   "kind": "classical",
+   "n": 61,
+   "k": 15,
+   "d_reported": 22
+  },
+  "n61k16": {
+   "kind": "classical",
+   "n": 61,
+   "k": 16,
+   "d_reported": 21
+  },
+  "n61k17": {
+   "kind": "classical",
+   "n": 61,
+   "k": 17,
+   "d_reported": 20
+  },
+  "n61k18": {
+   "kind": "classical",
+   "n": 61,
+   "k": 18,
+   "d_reported": 19
+  },
+  "n61k19": {
+   "kind": "classical",
+   "n": 61,
+   "k": 19,
+   "d_reported": 18
+  },
+  "n61k20": {
+   "kind": "classical",
+   "n": 61,
+   "k": 20,
+   "d_reported": 18
+  },
+  "n61k21": {
+   "kind": "classical",
+   "n": 61,
+   "k": 21,
+   "d_reported": 16
+  },
+  "n61k22": {
+   "kind": "classical",
+   "n": 61,
+   "k": 22,
+   "d_reported": 16
+  },
+  "n61k23": {
+   "kind": "classical",
+   "n": 61,
+   "k": 23,
+   "d_reported": 16
+  },
+  "n61k24": {
+   "kind": "classical",
+   "n": 61,
+   "k": 24,
+   "d_reported": 16
+  },
+  "n61k25": {
+   "kind": "classical",
+   "n": 61,
+   "k": 25,
+   "d_reported": 16
+  },
+  "n61k26": {
+   "kind": "classical",
+   "n": 61,
+   "k": 26,
+   "d_reported": 15
+  },
+  "n61k27": {
+   "kind": "classical",
+   "n": 61,
+   "k": 27,
+   "d_reported": 14
+  },
+  "n61k28": {
+   "kind": "classical",
+   "n": 61,
+   "k": 28,
+   "d_reported": 13
+  },
+  "n61k29": {
+   "kind": "classical",
+   "n": 61,
+   "k": 29,
+   "d_reported": 12
+  },
+  "n61k30": {
+   "kind": "classical",
+   "n": 61,
+   "k": 30,
+   "d_reported": 12
+  },
+  "n61k31": {
+   "kind": "classical",
+   "n": 61,
+   "k": 31,
+   "d_reported": 12
+  },
+  "n61k32": {
+   "kind": "classical",
+   "n": 61,
+   "k": 32,
+   "d_reported": 12
+  },
+  "n61k33": {
+   "kind": "classical",
+   "n": 61,
+   "k": 33,
+   "d_reported": 12
+  },
+  "n61k34": {
+   "kind": "classical",
+   "n": 61,
+   "k": 34,
+   "d_reported": 11
+  },
+  "n61k35": {
+   "kind": "classical",
+   "n": 61,
+   "k": 35,
+   "d_reported": 10
+  },
+  "n61k36": {
+   "kind": "classical",
+   "n": 61,
+   "k": 36,
+   "d_reported": 10
+  },
+  "n61k37": {
+   "kind": "classical",
+   "n": 61,
+   "k": 37,
+   "d_reported": 9
+  },
+  "n61k38": {
+   "kind": "classical",
+   "n": 61,
+   "k": 38,
+   "d_reported": 8
+  },
+  "n61k39": {
+   "kind": "classical",
+   "n": 61,
+   "k": 39,
+   "d_reported": 8
+  },
+  "n61k40": {
+   "kind": "classical",
+   "n": 61,
+   "k": 40,
+   "d_reported": 8
+  },
+  "n61k41": {
+   "kind": "classical",
+   "n": 61,
+   "k": 41,
+   "d_reported": 8
+  },
+  "n61k42": {
+   "kind": "classical",
+   "n": 61,
+   "k": 42,
+   "d_reported": 8
+  },
+  "n61k43": {
+   "kind": "classical",
+   "n": 61,
+   "k": 43,
+   "d_reported": 8
+  },
+  "n61k44": {
+   "kind": "classical",
+   "n": 61,
+   "k": 44,
+   "d_reported": 7
+  },
+  "n61k45": {
+   "kind": "classical",
+   "n": 61,
+   "k": 45,
+   "d_reported": 6
+  },
+  "n61k46": {
+   "kind": "classical",
+   "n": 61,
+   "k": 46,
+   "d_reported": 6
+  },
+  "n61k47": {
+   "kind": "classical",
+   "n": 61,
+   "k": 47,
+   "d_reported": 6
+  },
+  "n61k48": {
+   "kind": "classical",
+   "n": 61,
+   "k": 48,
+   "d_reported": 6
+  },
+  "n61k49": {
+   "kind": "classical",
+   "n": 61,
+   "k": 49,
+   "d_reported": 5
+  },
+  "n61k50": {
+   "kind": "classical",
+   "n": 61,
+   "k": 50,
+   "d_reported": 4
+  },
+  "n61k51": {
+   "kind": "classical",
+   "n": 61,
+   "k": 51,
+   "d_reported": 4
+  },
+  "n61k52": {
+   "kind": "classical",
+   "n": 61,
+   "k": 52,
+   "d_reported": 4
+  },
+  "n61k53": {
+   "kind": "classical",
+   "n": 61,
+   "k": 53,
+   "d_reported": 4
+  },
+  "n61k54": {
+   "kind": "classical",
+   "n": 61,
+   "k": 54,
+   "d_reported": 4
+  },
+  "n61k55": {
+   "kind": "classical",
+   "n": 61,
+   "k": 55,
+   "d_reported": 3
+  },
+  "n61k56": {
+   "kind": "classical",
+   "n": 61,
+   "k": 56,
+   "d_reported": 2
+  },
+  "n61k57": {
+   "kind": "classical",
+   "n": 61,
+   "k": 57,
+   "d_reported": 2
+  },
+  "n61k58": {
+   "kind": "classical",
+   "n": 61,
+   "k": 58,
+   "d_reported": 2
+  },
+  "n61k59": {
+   "kind": "classical",
+   "n": 61,
+   "k": 59,
+   "d_reported": 2
+  },
+  "n61k60": {
+   "kind": "classical",
+   "n": 61,
+   "k": 60,
+   "d_reported": 2
+  },
+  "n62k1": {
+   "kind": "classical",
+   "n": 62,
+   "k": 1,
+   "d_reported": 62
+  },
+  "n62k2": {
+   "kind": "classical",
+   "n": 62,
+   "k": 2,
+   "d_reported": 41
+  },
+  "n62k3": {
+   "kind": "classical",
+   "n": 62,
+   "k": 3,
+   "d_reported": 35
+  },
+  "n62k4": {
+   "kind": "classical",
+   "n": 62,
+   "k": 4,
+   "d_reported": 32
+  },
+  "n62k5": {
+   "kind": "classical",
+   "n": 62,
+   "k": 5,
+   "d_reported": 32
+  },
+  "n62k6": {
+   "kind": "classical",
+   "n": 62,
+   "k": 6,
+   "d_reported": 31
+  },
+  "n62k7": {
+   "kind": "classical",
+   "n": 62,
+   "k": 7,
+   "d_reported": 30
+  },
+  "n62k8": {
+   "kind": "classical",
+   "n": 62,
+   "k": 8,
+   "d_reported": 28
+  },
+  "n62k9": {
+   "kind": "classical",
+   "n": 62,
+   "k": 9,
+   "d_reported": 28
+  },
+  "n62k10": {
+   "kind": "classical",
+   "n": 62,
+   "k": 10,
+   "d_reported": 26
+  },
+  "n62k11": {
+   "kind": "classical",
+   "n": 62,
+   "k": 11,
+   "d_reported": 25
+  },
+  "n62k12": {
+   "kind": "classical",
+   "n": 62,
+   "k": 12,
+   "d_reported": 24
+  },
+  "n62k13": {
+   "kind": "classical",
+   "n": 62,
+   "k": 13,
+   "d_reported": 24
+  },
+  "n62k14": {
+   "kind": "classical",
+   "n": 62,
+   "k": 14,
+   "d_reported": 24
+  },
+  "n62k15": {
+   "kind": "classical",
+   "n": 62,
+   "k": 15,
+   "d_reported": 23
+  },
+  "n62k16": {
+   "kind": "classical",
+   "n": 62,
+   "k": 16,
+   "d_reported": 22
+  },
+  "n62k17": {
+   "kind": "classical",
+   "n": 62,
+   "k": 17,
+   "d_reported": 21
+  },
+  "n62k18": {
+   "kind": "classical",
+   "n": 62,
+   "k": 18,
+   "d_reported": 20
+  },
+  "n62k19": {
+   "kind": "classical",
+   "n": 62,
+   "k": 19,
+   "d_reported": 19
+  },
+  "n62k20": {
+   "kind": "classical",
+   "n": 62,
+   "k": 20,
+   "d_reported": 18
+  },
+  "n62k21": {
+   "kind": "classical",
+   "n": 62,
+   "k": 21,
+   "d_reported": 17
+  },
+  "n62k22": {
+   "kind": "classical",
+   "n": 62,
+   "k": 22,
+   "d_reported": 16
+  },
+  "n62k23": {
+   "kind": "classical",
+   "n": 62,
+   "k": 23,
+   "d_reported": 16
+  },
+  "n62k24": {
+   "kind": "classical",
+   "n": 62,
+   "k": 24,
+   "d_reported": 16
+  },
+  "n62k25": {
+   "kind": "classical",
+   "n": 62,
+   "k": 25,
+   "d_reported": 16
+  },
+  "n62k26": {
+   "kind": "classical",
+   "n": 62,
+   "k": 26,
+   "d_reported": 16
+  },
+  "n62k27": {
+   "kind": "classical",
+   "n": 62,
+   "k": 27,
+   "d_reported": 15
+  },
+  "n62k28": {
+   "kind": "classical",
+   "n": 62,
+   "k": 28,
+   "d_reported": 14
+  },
+  "n62k29": {
+   "kind": "classical",
+   "n": 62,
+   "k": 29,
+   "d_reported": 13
+  },
+  "n62k30": {
+   "kind": "classical",
+   "n": 62,
+   "k": 30,
+   "d_reported": 12
+  },
+  "n62k31": {
+   "kind": "classical",
+   "n": 62,
+   "k": 31,
+   "d_reported": 12
+  },
+  "n62k32": {
+   "kind": "classical",
+   "n": 62,
+   "k": 32,
+   "d_reported": 12
+  },
+  "n62k33": {
+   "kind": "classical",
+   "n": 62,
+   "k": 33,
+   "d_reported": 12
+  },
+  "n62k34": {
+   "kind": "classical",
+   "n": 62,
+   "k": 34,
+   "d_reported": 12
+  },
+  "n62k35": {
+   "kind": "classical",
+   "n": 62,
+   "k": 35,
+   "d_reported": 11
+  },
+  "n62k36": {
+   "kind": "classical",
+   "n": 62,
+   "k": 36,
+   "d_reported": 10
+  },
+  "n62k37": {
+   "kind": "classical",
+   "n": 62,
+   "k": 37,
+   "d_reported": 10
+  },
+  "n62k38": {
+   "kind": "classical",
+   "n": 62,
+   "k": 38,
+   "d_reported": 9
+  },
+  "n62k39": {
+   "kind": "classical",
+   "n": 62,
+   "k": 39,
+   "d_reported": 8
+  },
+  "n62k40": {
+   "kind": "classical",
+   "n": 62,
+   "k": 40,
+   "d_reported": 8
+  },
+  "n62k41": {
+   "kind": "classical",
+   "n": 62,
+   "k": 41,
+   "d_reported": 8
+  },
+  "n62k42": {
+   "kind": "classical",
+   "n": 62,
+   "k": 42,
+   "d_reported": 8
+  },
+  "n62k43": {
+   "kind": "classical",
+   "n": 62,
+   "k": 43,
+   "d_reported": 8
+  },
+  "n62k44": {
+   "kind": "classical",
+   "n": 62,
+   "k": 44,
+   "d_reported": 8
+  },
+  "n62k45": {
+   "kind": "classical",
+   "n": 62,
+   "k": 45,
+   "d_reported": 7
+  },
+  "n62k46": {
+   "kind": "classical",
+   "n": 62,
+   "k": 46,
+   "d_reported": 6
+  },
+  "n62k47": {
+   "kind": "classical",
+   "n": 62,
+   "k": 47,
+   "d_reported": 6
+  },
+  "n62k48": {
+   "kind": "classical",
+   "n": 62,
+   "k": 48,
+   "d_reported": 6
+  },
+  "n62k49": {
+   "kind": "classical",
+   "n": 62,
+   "k": 49,
+   "d_reported": 6
+  },
+  "n62k50": {
+   "kind": "classical",
+   "n": 62,
+   "k": 50,
+   "d_reported": 5
+  },
+  "n62k51": {
+   "kind": "classical",
+   "n": 62,
+   "k": 51,
+   "d_reported": 4
+  },
+  "n62k52": {
+   "kind": "classical",
+   "n": 62,
+   "k": 52,
+   "d_reported": 4
+  },
+  "n62k53": {
+   "kind": "classical",
+   "n": 62,
+   "k": 53,
+   "d_reported": 4
+  },
+  "n62k54": {
+   "kind": "classical",
+   "n": 62,
+   "k": 54,
+   "d_reported": 4
+  },
+  "n62k55": {
+   "kind": "classical",
+   "n": 62,
+   "k": 55,
+   "d_reported": 4
+  },
+  "n62k56": {
+   "kind": "classical",
+   "n": 62,
+   "k": 56,
+   "d_reported": 3
+  },
+  "n62k57": {
+   "kind": "classical",
+   "n": 62,
+   "k": 57,
+   "d_reported": 2
+  },
+  "n62k58": {
+   "kind": "classical",
+   "n": 62,
+   "k": 58,
+   "d_reported": 2
+  },
+  "n62k59": {
+   "kind": "classical",
+   "n": 62,
+   "k": 59,
+   "d_reported": 2
+  },
+  "n62k60": {
+   "kind": "classical",
+   "n": 62,
+   "k": 60,
+   "d_reported": 2
+  },
+  "n62k61": {
+   "kind": "classical",
+   "n": 62,
+   "k": 61,
+   "d_reported": 2
+  },
+  "n63k1": {
+   "kind": "classical",
+   "n": 63,
+   "k": 1,
+   "d_reported": 63
+  },
+  "n63k2": {
+   "kind": "classical",
+   "n": 63,
+   "k": 2,
+   "d_reported": 42
+  },
+  "n63k3": {
+   "kind": "classical",
+   "n": 63,
+   "k": 3,
+   "d_reported": 36
+  },
+  "n63k4": {
+   "kind": "classical",
+   "n": 63,
+   "k": 4,
+   "d_reported": 32
+  },
+  "n63k5": {
+   "kind": "classical",
+   "n": 63,
+   "k": 5,
+   "d_reported": 32
+  },
+  "n63k6": {
+   "kind": "classical",
+   "n": 63,
+   "k": 6,
+   "d_reported": 32
+  },
+  "n63k7": {
+   "kind": "classical",
+   "n": 63,
+   "k": 7,
+   "d_reported": 31
+  },
+  "n63k8": {
+   "kind": "classical",
+   "n": 63,
+   "k": 8,
+   "d_reported": 28
+  },
+  "n63k9": {
+   "kind": "classical",
+   "n": 63,
+   "k": 9,
+   "d_reported": 28
+  },
+  "n63k10": {
+   "kind": "classical",
+   "n": 63,
+   "k": 10,
+   "d_reported": 27
+  },
+  "n63k11": {
+   "kind": "classical",
+   "n": 63,
+   "k": 11,
+   "d_reported": 26
+  },
+  "n63k12": {
+   "kind": "classical",
+   "n": 63,
+   "k": 12,
+   "d_reported": 24
+  },
+  "n63k13": {
+   "kind": "classical",
+   "n": 63,
+   "k": 13,
+   "d_reported": 24
+  },
+  "n63k14": {
+   "kind": "classical",
+   "n": 63,
+   "k": 14,
+   "d_reported": 24
+  },
+  "n63k15": {
+   "kind": "classical",
+   "n": 63,
+   "k": 15,
+   "d_reported": 24
+  },
+  "n63k16": {
+   "kind": "classical",
+   "n": 63,
+   "k": 16,
+   "d_reported": 23
+  },
+  "n63k17": {
+   "kind": "classical",
+   "n": 63,
+   "k": 17,
+   "d_reported": 22
+  },
+  "n63k18": {
+   "kind": "classical",
+   "n": 63,
+   "k": 18,
+   "d_reported": 21
+  },
+  "n63k19": {
+   "kind": "classical",
+   "n": 63,
+   "k": 19,
+   "d_reported": 20
+  },
+  "n63k20": {
+   "kind": "classical",
+   "n": 63,
+   "k": 20,
+   "d_reported": 18
+  },
+  "n63k21": {
+   "kind": "classical",
+   "n": 63,
+   "k": 21,
+   "d_reported": 18
+  },
+  "n63k22": {
+   "kind": "classical",
+   "n": 63,
+   "k": 22,
+   "d_reported": 17
+  },
+  "n63k23": {
+   "kind": "classical",
+   "n": 63,
+   "k": 23,
+   "d_reported": 16
+  },
+  "n63k24": {
+   "kind": "classical",
+   "n": 63,
+   "k": 24,
+   "d_reported": 16
+  },
+  "n63k25": {
+   "kind": "classical",
+   "n": 63,
+   "k": 25,
+   "d_reported": 16
+  },
+  "n63k26": {
+   "kind": "classical",
+   "n": 63,
+   "k": 26,
+   "d_reported": 16
+  },
+  "n63k27": {
+   "kind": "classical",
+   "n": 63,
+   "k": 27,
+   "d_reported": 16
+  },
+  "n63k28": {
+   "kind": "classical",
+   "n": 63,
+   "k": 28,
+   "d_reported": 15
+  },
+  "n63k29": {
+   "kind": "classical",
+   "n": 63,
+   "k": 29,
+   "d_reported": 14
+  },
+  "n63k30": {
+   "kind": "classical",
+   "n": 63,
+   "k": 30,
+   "d_reported": 13
+  },
+  "n63k31": {
+   "kind": "classical",
+   "n": 63,
+   "k": 31,
+   "d_reported": 12
+  },
+  "n63k32": {
+   "kind": "classical",
+   "n": 63,
+   "k": 32,
+   "d_reported": 12
+  },
+  "n63k33": {
+   "kind": "classical",
+   "n": 63,
+   "k": 33,
+   "d_reported": 12
+  },
+  "n63k34": {
+   "kind": "classical",
+   "n": 63,
+   "k": 34,
+   "d_reported": 12
+  },
+  "n63k35": {
+   "kind": "classical",
+   "n": 63,
+   "k": 35,
+   "d_reported": 12
+  },
+  "n63k36": {
+   "kind": "classical",
+   "n": 63,
+   "k": 36,
+   "d_reported": 11
+  },
+  "n63k37": {
+   "kind": "classical",
+   "n": 63,
+   "k": 37,
+   "d_reported": 10
+  },
+  "n63k38": {
+   "kind": "classical",
+   "n": 63,
+   "k": 38,
+   "d_reported": 10
+  },
+  "n63k39": {
+   "kind": "classical",
+   "n": 63,
+   "k": 39,
+   "d_reported": 9
+  },
+  "n63k40": {
+   "kind": "classical",
+   "n": 63,
+   "k": 40,
+   "d_reported": 8
+  },
+  "n63k41": {
+   "kind": "classical",
+   "n": 63,
+   "k": 41,
+   "d_reported": 8
+  },
+  "n63k42": {
+   "kind": "classical",
+   "n": 63,
+   "k": 42,
+   "d_reported": 8
+  },
+  "n63k43": {
+   "kind": "classical",
+   "n": 63,
+   "k": 43,
+   "d_reported": 8
+  },
+  "n63k44": {
+   "kind": "classical",
+   "n": 63,
+   "k": 44,
+   "d_reported": 8
+  },
+  "n63k45": {
+   "kind": "classical",
+   "n": 63,
+   "k": 45,
+   "d_reported": 8
+  },
+  "n63k46": {
+   "kind": "classical",
+   "n": 63,
+   "k": 46,
+   "d_reported": 7
+  },
+  "n63k47": {
+   "kind": "classical",
+   "n": 63,
+   "k": 47,
+   "d_reported": 6
+  },
+  "n63k48": {
+   "kind": "classical",
+   "n": 63,
+   "k": 48,
+   "d_reported": 6
+  },
+  "n63k49": {
+   "kind": "classical",
+   "n": 63,
+   "k": 49,
+   "d_reported": 6
+  },
+  "n63k50": {
+   "kind": "classical",
+   "n": 63,
+   "k": 50,
+   "d_reported": 6
+  },
+  "n63k51": {
+   "kind": "classical",
+   "n": 63,
+   "k": 51,
+   "d_reported": 5
+  },
+  "n63k52": {
+   "kind": "classical",
+   "n": 63,
+   "k": 52,
+   "d_reported": 4
+  },
+  "n63k53": {
+   "kind": "classical",
+   "n": 63,
+   "k": 53,
+   "d_reported": 4
+  },
+  "n63k54": {
+   "kind": "classical",
+   "n": 63,
+   "k": 54,
+   "d_reported": 4
+  },
+  "n63k55": {
+   "kind": "classical",
+   "n": 63,
+   "k": 55,
+   "d_reported": 4
+  },
+  "n63k56": {
+   "kind": "classical",
+   "n": 63,
+   "k": 56,
+   "d_reported": 4
+  },
+  "n63k57": {
+   "kind": "classical",
+   "n": 63,
+   "k": 57,
+   "d_reported": 3
+  },
+  "n63k58": {
+   "kind": "classical",
+   "n": 63,
+   "k": 58,
+   "d_reported": 2
+  },
+  "n63k59": {
+   "kind": "classical",
+   "n": 63,
+   "k": 59,
+   "d_reported": 2
+  },
+  "n63k60": {
+   "kind": "classical",
+   "n": 63,
+   "k": 60,
+   "d_reported": 2
+  },
+  "n63k61": {
+   "kind": "classical",
+   "n": 63,
+   "k": 61,
+   "d_reported": 2
+  },
+  "n63k62": {
+   "kind": "classical",
+   "n": 63,
+   "k": 62,
+   "d_reported": 2
+  },
+  "n64k1": {
+   "kind": "classical",
+   "n": 64,
+   "k": 1,
+   "d_reported": 64
+  },
+  "n64k2": {
+   "kind": "classical",
+   "n": 64,
+   "k": 2,
+   "d_reported": 42
+  },
+  "n64k3": {
+   "kind": "classical",
+   "n": 64,
+   "k": 3,
+   "d_reported": 36
+  },
+  "n64k4": {
+   "kind": "classical",
+   "n": 64,
+   "k": 4,
+   "d_reported": 33
+  },
+  "n64k5": {
+   "kind": "classical",
+   "n": 64,
+   "k": 5,
+   "d_reported": 32
+  },
+  "n64k6": {
+   "kind": "classical",
+   "n": 64,
+   "k": 6,
+   "d_reported": 32
+  },
+  "n64k7": {
+   "kind": "classical",
+   "n": 64,
+   "k": 7,
+   "d_reported": 32
+  },
+  "n64k8": {
+   "kind": "classical",
+   "n": 64,
+   "k": 8,
+   "d_reported": 29
+  },
+  "n64k9": {
+   "kind": "classical",
+   "n": 64,
+   "k": 9,
+   "d_reported": 28
+  },
+  "n64k10": {
+   "kind": "classical",
+   "n": 64,
+   "k": 10,
+   "d_reported": 28
+  },
+  "n64k11": {
+   "kind": "classical",
+   "n": 64,
+   "k": 11,
+   "d_reported": 26
+  },
+  "n64k12": {
+   "kind": "classical",
+   "n": 64,
+   "k": 12,
+   "d_reported": 25
+  },
+  "n64k13": {
+   "kind": "classical",
+   "n": 64,
+   "k": 13,
+   "d_reported": 24
+  },
+  "n64k14": {
+   "kind": "classical",
+   "n": 64,
+   "k": 14,
+   "d_reported": 24
+  },
+  "n64k15": {
+   "kind": "classical",
+   "n": 64,
+   "k": 15,
+   "d_reported": 24
+  },
+  "n64k16": {
+   "kind": "classical",
+   "n": 64,
+   "k": 16,
+   "d_reported": 24
+  },
+  "n64k17": {
+   "kind": "classical",
+   "n": 64,
+   "k": 17,
+   "d_reported": 22
+  },
+  "n64k18": {
+   "kind": "classical",
+   "n": 64,
+   "k": 18,
+   "d_reported": 22
+  },
+  "n64k19": {
+   "kind": "classical",
+   "n": 64,
+   "k": 19,
+   "d_reported": 20
+  },
+  "n64k20": {
+   "kind": "classical",
+   "n": 64,
+   "k": 20,
+   "d_reported": 19
+  },
+  "n64k21": {
+   "kind": "classical",
+   "n": 64,
+   "k": 21,
+   "d_reported": 18
+  },
+  "n64k22": {
+   "kind": "classical",
+   "n": 64,
+   "k": 22,
+   "d_reported": 18
+  },
+  "n64k23": {
+   "kind": "classical",
+   "n": 64,
+   "k": 23,
+   "d_reported": 17
+  },
+  "n64k24": {
+   "kind": "classical",
+   "n": 64,
+   "k": 24,
+   "d_reported": 16
+  },
+  "n64k25": {
+   "kind": "classical",
+   "n": 64,
+   "k": 25,
+   "d_reported": 16
+  },
+  "n64k26": {
+   "kind": "classical",
+   "n": 64,
+   "k": 26,
+   "d_reported": 16
+  },
+  "n64k27": {
+   "kind": "classical",
+   "n": 64,
+   "k": 27,
+   "d_reported": 16
+  },
+  "n64k28": {
+   "kind": "classical",
+   "n": 64,
+   "k": 28,
+   "d_reported": 16
+  },
+  "n64k29": {
+   "kind": "classical",
+   "n": 64,
+   "k": 29,
+   "d_reported": 14
+  },
+  "n64k30": {
+   "kind": "classical",
+   "n": 64,
+   "k": 30,
+   "d_reported": 14
+  },
+  "n64k31": {
+   "kind": "classical",
+   "n": 64,
+   "k": 31,
+   "d_reported": 12
+  },
+  "n64k32": {
+   "kind": "classical",
+   "n": 64,
+   "k": 32,
+   "d_reported": 12
+  },
+  "n64k33": {
+   "kind": "classical",
+   "n": 64,
+   "k": 33,
+   "d_reported": 12
+  },
+  "n64k34": {
+   "kind": "classical",
+   "n": 64,
+   "k": 34,
+   "d_reported": 12
+  },
+  "n64k35": {
+   "kind": "classical",
+   "n": 64,
+   "k": 35,
+   "d_reported": 12
+  },
+  "n64k36": {
+   "kind": "classical",
+   "n": 64,
+   "k": 36,
+   "d_reported": 12
+  },
+  "n64k37": {
+   "kind": "classical",
+   "n": 64,
+   "k": 37,
+   "d_reported": 10
+  },
+  "n64k38": {
+   "kind": "classical",
+   "n": 64,
+   "k": 38,
+   "d_reported": 10
+  },
+  "n64k39": {
+   "kind": "classical",
+   "n": 64,
+   "k": 39,
+   "d_reported": 10
+  },
+  "n64k40": {
+   "kind": "classical",
+   "n": 64,
+   "k": 40,
+   "d_reported": 9
+  },
+  "n64k41": {
+   "kind": "classical",
+   "n": 64,
+   "k": 41,
+   "d_reported": 8
+  },
+  "n64k42": {
+   "kind": "classical",
+   "n": 64,
+   "k": 42,
+   "d_reported": 8
+  },
+  "n64k43": {
+   "kind": "classical",
+   "n": 64,
+   "k": 43,
+   "d_reported": 8
+  },
+  "n64k44": {
+   "kind": "classical",
+   "n": 64,
+   "k": 44,
+   "d_reported": 8
+  },
+  "n64k45": {
+   "kind": "classical",
+   "n": 64,
+   "k": 45,
+   "d_reported": 8
+  },
+  "n64k46": {
+   "kind": "classical",
+   "n": 64,
+   "k": 46,
+   "d_reported": 8
+  },
+  "n64k47": {
+   "kind": "classical",
+   "n": 64,
+   "k": 47,
+   "d_reported": 6
+  },
+  "n64k48": {
+   "kind": "classical",
+   "n": 64,
+   "k": 48,
+   "d_reported": 6
+  },
+  "n64k49": {
+   "kind": "classical",
+   "n": 64,
+   "k": 49,
+   "d_reported": 6
+  },
+  "n64k50": {
+   "kind": "classical",
+   "n": 64,
+   "k": 50,
+   "d_reported": 6
+  },
+  "n64k51": {
+   "kind": "classical",
+   "n": 64,
+   "k": 51,
+   "d_reported": 6
+  },
+  "n64k52": {
+   "kind": "classical",
+   "n": 64,
+   "k": 52,
+   "d_reported": 5
+  },
+  "n64k53": {
+   "kind": "classical",
+   "n": 64,
+   "k": 53,
+   "d_reported": 4
+  },
+  "n64k54": {
+   "kind": "classical",
+   "n": 64,
+   "k": 54,
+   "d_reported": 4
+  },
+  "n64k55": {
+   "kind": "classical",
+   "n": 64,
+   "k": 55,
+   "d_reported": 4
+  },
+  "n64k56": {
+   "kind": "classical",
+   "n": 64,
+   "k": 56,
+   "d_reported": 4
+  },
+  "n64k57": {
+   "kind": "classical",
+   "n": 64,
+   "k": 57,
+   "d_reported": 4
+  },
+  "n64k58": {
+   "kind": "classical",
+   "n": 64,
+   "k": 58,
+   "d_reported": 2
+  },
+  "n64k59": {
+   "kind": "classical",
+   "n": 64,
+   "k": 59,
+   "d_reported": 2
+  },
+  "n64k60": {
+   "kind": "classical",
+   "n": 64,
+   "k": 60,
+   "d_reported": 2
+  },
+  "n64k61": {
+   "kind": "classical",
+   "n": 64,
+   "k": 61,
+   "d_reported": 2
+  },
+  "n64k62": {
+   "kind": "classical",
+   "n": 64,
+   "k": 62,
+   "d_reported": 2
+  },
+  "n64k63": {
+   "kind": "classical",
+   "n": 64,
+   "k": 63,
+   "d_reported": 2
+  },
+  "n65k31": {
+   "kind": "classical",
+   "n": 65,
+   "k": 31,
+   "d_reported": 13
+  },
+  "n66k32": {
+   "kind": "classical",
+   "n": 66,
+   "k": 32,
+   "d_reported": 13
+  },
+  "n67k33": {
+   "kind": "classical",
+   "n": 67,
+   "k": 33,
+   "d_reported": 13
+  },
+  "n68k34": {
+   "kind": "classical",
+   "n": 68,
+   "k": 34,
+   "d_reported": 13
+  },
+  "n69k35": {
+   "kind": "classical",
+   "n": 69,
+   "k": 35,
+   "d_reported": 13
+  },
+  "n70k36": {
+   "kind": "classical",
+   "n": 70,
+   "k": 36,
+   "d_reported": 13
+  },
+  "n71k12": {
+   "kind": "classical",
+   "n": 71,
+   "k": 12,
+   "d_reported": 29
+  },
+  "n72k37": {
+   "kind": "classical",
+   "n": 72,
+   "k": 37,
+   "d_reported": 13
+  },
+  "n73k38": {
+   "kind": "classical",
+   "n": 73,
+   "k": 38,
+   "d_reported": 13
+  },
+  "n74k9": {
+   "kind": "classical",
+   "n": 74,
+   "k": 9,
+   "d_reported": 32
+  },
+  "n75k28": {
+   "kind": "classical",
+   "n": 75,
+   "k": 28,
+   "d_reported": 19
+  },
+  "n76k40": {
+   "kind": "classical",
+   "n": 76,
+   "k": 40,
+   "d_reported": 12
+  },
+  "n77k40": {
+   "kind": "classical",
+   "n": 77,
+   "k": 40,
+   "d_reported": 13
+  },
+  "n78k29": {
+   "kind": "classical",
+   "n": 78,
+   "k": 29,
+   "d_reported": 19
+  },
+  "n79k20": {
+   "kind": "classical",
+   "n": 79,
+   "k": 20,
+   "d_reported": 24
+  },
+  "n80k47": {
+   "kind": "classical",
+   "n": 80,
+   "k": 47,
+   "d_reported": 11
+  },
+  "n81k48": {
+   "kind": "classical",
+   "n": 81,
+   "k": 48,
+   "d_reported": 11
+  },
+  "n82k43": {
+   "kind": "classical",
+   "n": 82,
+   "k": 43,
+   "d_reported": 13
+  },
+  "n83k41": {
+   "kind": "classical",
+   "n": 83,
+   "k": 41,
+   "d_reported": 15
+  },
+  "n84k42": {
+   "kind": "classical",
+   "n": 84,
+   "k": 42,
+   "d_reported": 15
+  },
+  "n85k23": {
+   "kind": "classical",
+   "n": 85,
+   "k": 23,
+   "d_reported": 24
+  },
+  "n86k23": {
+   "kind": "classical",
+   "n": 86,
+   "k": 23,
+   "d_reported": 25
+  },
+  "n87k45": {
+   "kind": "classical",
+   "n": 87,
+   "k": 45,
+   "d_reported": 15
+  },
+  "n88k49": {
+   "kind": "classical",
+   "n": 88,
+   "k": 49,
+   "d_reported": 13
+  },
+  "n89k32": {
+   "kind": "classical",
+   "n": 89,
+   "k": 32,
+   "d_reported": 21
+  },
+  "n90k33": {
+   "kind": "classical",
+   "n": 90,
+   "k": 33,
+   "d_reported": 21
+  },
+  "n91k26": {
+   "kind": "classical",
+   "n": 91,
+   "k": 26,
+   "d_reported": 25
+  },
+  "n92k52": {
+   "kind": "classical",
+   "n": 92,
+   "k": 52,
+   "d_reported": 13
+  },
+  "n93k53": {
+   "kind": "classical",
+   "n": 93,
+   "k": 53,
+   "d_reported": 13
+  },
+  "n94k54": {
+   "kind": "classical",
+   "n": 94,
+   "k": 54,
+   "d_reported": 13
+  },
+  "n95k46": {
+   "kind": "classical",
+   "n": 95,
+   "k": 46,
+   "d_reported": 17
+  },
+  "n96k48": {
+   "kind": "classical",
+   "n": 96,
+   "k": 48,
+   "d_reported": 16
+  },
+  "n97k50": {
+   "kind": "classical",
+   "n": 97,
+   "k": 50,
+   "d_reported": 15
+  },
+  "n98k51": {
+   "kind": "classical",
+   "n": 98,
+   "k": 51,
+   "d_reported": 15
+  },
+  "n99k52": {
+   "kind": "classical",
+   "n": 99,
+   "k": 52,
+   "d_reported": 15
+  },
+  "n100k52": {
+   "kind": "classical",
+   "n": 100,
+   "k": 52,
+   "d_reported": 16
+  },
+  "n101k53": {
+   "kind": "classical",
+   "n": 101,
+   "k": 53,
+   "d_reported": 15
+  },
+  "n102k54": {
+   "kind": "classical",
+   "n": 102,
+   "k": 54,
+   "d_reported": 15
+  },
+  "n103k34": {
+   "kind": "classical",
+   "n": 103,
+   "k": 34,
+   "d_reported": 25
+  },
+  "n104k28": {
+   "kind": "classical",
+   "n": 104,
+   "k": 28,
+   "d_reported": 29
+  },
+  "n105k54": {
+   "kind": "classical",
+   "n": 105,
+   "k": 54,
+   "d_reported": 17
+  },
+  "n106k44": {
+   "kind": "classical",
+   "n": 106,
+   "k": 44,
+   "d_reported": 21
+  },
+  "n107k45": {
+   "kind": "classical",
+   "n": 107,
+   "k": 45,
+   "d_reported": 21
+  },
+  "n108k55": {
+   "kind": "classical",
+   "n": 108,
+   "k": 55,
+   "d_reported": 17
+  },
+  "n109k37": {
+   "kind": "classical",
+   "n": 109,
+   "k": 37,
+   "d_reported": 25
+  },
+  "n110k33": {
+   "kind": "classical",
+   "n": 110,
+   "k": 33,
+   "d_reported": 28
+  },
+  "n111k57": {
+   "kind": "classical",
+   "n": 111,
+   "k": 57,
+   "d_reported": 17
+  },
+  "n112k36": {
+   "kind": "classical",
+   "n": 112,
+   "k": 36,
+   "d_reported": 27
+  },
+  "n113k26": {
+   "kind": "classical",
+   "n": 113,
+   "k": 26,
+   "d_reported": 34
+  },
+  "n114k27": {
+   "kind": "classical",
+   "n": 114,
+   "k": 27,
+   "d_reported": 34
+  },
+  "n115k29": {
+   "kind": "classical",
+   "n": 115,
+   "k": 29,
+   "d_reported": 33
+  },
+  "n116k28": {
+   "kind": "classical",
+   "n": 116,
+   "k": 28,
+   "d_reported": 34
+  },
+  "n117k29": {
+   "kind": "classical",
+   "n": 117,
+   "k": 29,
+   "d_reported": 34
+  },
+  "n118k29": {
+   "kind": "classical",
+   "n": 118,
+   "k": 29,
+   "d_reported": 35
+  },
+  "n119k28": {
+   "kind": "classical",
+   "n": 119,
+   "k": 28,
+   "d_reported": 36
+  },
+  "n120k29": {
+   "kind": "classical",
+   "n": 120,
+   "k": 29,
+   "d_reported": 36
+  },
+  "n121k29": {
+   "kind": "classical",
+   "n": 121,
+   "k": 29,
+   "d_reported": 37
+  },
+  "n122k47": {
+   "kind": "classical",
+   "n": 122,
+   "k": 47,
+   "d_reported": 25
+  },
+  "n123k48": {
+   "kind": "classical",
+   "n": 123,
+   "k": 48,
+   "d_reported": 25
+  },
+  "n124k49": {
+   "kind": "classical",
+   "n": 124,
+   "k": 49,
+   "d_reported": 25
+  },
+  "n125k50": {
+   "kind": "classical",
+   "n": 125,
+   "k": 50,
+   "d_reported": 25
+  },
+  "n126k50": {
+   "kind": "classical",
+   "n": 126,
+   "k": 50,
+   "d_reported": 26
+  },
+  "n127k30": {
+   "kind": "classical",
+   "n": 127,
+   "k": 30,
+   "d_reported": 37
+  },
+  "n128k44": {
+   "kind": "classical",
+   "n": 128,
+   "k": 44,
+   "d_reported": 29
+  }
+ }
+}

@@ -1,0 +1,30 @@
+# Static-analysis set for `make lint` (scripts/lint_cpp.sh): bug-prone
+# patterns, performance pitfalls and the clang static analyzer's core,
+# C++, security, unix and dead-code checkers. Disabled checks are style or
+# high-noise heuristics that produced no real defect on this tree:
+#   easily-swappable-parameters, narrowing-conversions, implicit/misplaced
+#   widening (constant or bounded int products), branch-clone (parser
+#   chains), exception-escape (only `main`), random-generator-seed (fixed
+#   seeds are deliberate for reproducibility), suspicious-include (test
+#   harnesses include the translation unit they exercise), enum-size.
+# Suppress a true false positive with `// NOLINT(<check>)` plus a reason.
+Checks: >
+  -*,
+  bugprone-*,
+  -bugprone-easily-swappable-parameters,
+  -bugprone-narrowing-conversions,
+  -bugprone-implicit-widening-of-multiplication-result,
+  -bugprone-misplaced-widening-cast,
+  -bugprone-branch-clone,
+  -bugprone-exception-escape,
+  -bugprone-random-generator-seed,
+  -bugprone-suspicious-include,
+  performance-*,
+  -performance-enum-size,
+  clang-analyzer-core.*,
+  clang-analyzer-cplusplus.*,
+  clang-analyzer-security.*,
+  clang-analyzer-unix.*,
+  clang-analyzer-deadcode.*
+HeaderFilterRegex: 'src/cpp/.*'
+WarningsAsErrors: ''

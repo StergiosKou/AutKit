@@ -1,0 +1,18 @@
+{"code":"surface_13_1_3","source":"planar surface code with rows of three and two qubits","kind":"css","n":13,"k":1,"stabilizer_rowspace_sha256":"a5a493d2c8731e5a051ebbd6d5f6820434d91c4ef7db918c6605c0a69805a8d5","stabilizers_sha256":"7ded37c3dde37632b7afe80c78246abdd19d494c673168cb5493fc8e05dbeaab","logical_basis":{"lx":{"shape":[1,26],"encoding":"hex-rows","rows":["0842000"]},"lz":{"shape":[1,26],"encoding":"hex-rows","rows":["0000007"]}},"levels":{"a":{"physical_order":"1","logical_order":"1"},"b":{"physical_order":"4","logical_order":"1"},"c":{"physical_order":"8","logical_order":"2"},"d":{"fold_gates":2,"logical_order":"6","logical_order_from":"find_logical_group","generators":"levels a and c with the fold generators"}},"scopes":{"a":"certified","b":"certified","c":"certified","d":"certified"},"generators":{
+"a":[
+
+],
+"b":[
+{"id":"qubit-permutation:0","physical":{"kind":"automorphism","pauli_correction":"IIIIIIIIIIIII","single_qubit_cliffords":["I","I","I","I","I","I","I","I","I","I","I","I","I"],"qubit_permutation":[2,1,0,4,3,7,6,5,9,8,12,11,10]},"logical":{"type":"identity","symplectic":{"shape":[2,2],"encoding":"hex-rows","rows":["2","1"]},"signs":"00"}},
+{"id":"qubit-permutation:1","physical":{"kind":"automorphism","pauli_correction":"IIIIIIIIIIIII","single_qubit_cliffords":["I","I","I","I","I","I","I","I","I","I","I","I","I"],"qubit_permutation":[10,11,12,8,9,5,6,7,3,4,0,1,2]},"logical":{"type":"identity","symplectic":{"shape":[2,2],"encoding":"hex-rows","rows":["2","1"]},"signs":"00"}}
+],
+"c":[
+{"id":"swap-transversal:0","physical":{"kind":"automorphism","pauli_correction":"IIIIIIIIIIIII","single_qubit_cliffords":["I","I","I","I","I","I","I","I","I","I","I","I","I"],"qubit_permutation":[10,11,12,8,9,5,6,7,3,4,0,1,2]},"logical":{"type":"identity","symplectic":{"shape":[2,2],"encoding":"hex-rows","rows":["2","1"]},"signs":"00"}},
+{"id":"swap-transversal:1","physical":{"kind":"automorphism","pauli_correction":"IIIIIIIIIIIII","single_qubit_cliffords":["I","I","I","I","I","I","I","I","I","I","I","I","I"],"qubit_permutation":[2,1,0,4,3,7,6,5,9,8,12,11,10]},"logical":{"type":"identity","symplectic":{"shape":[2,2],"encoding":"hex-rows","rows":["2","1"]},"signs":"00"}},
+{"id":"swap-transversal:2","physical":{"kind":"automorphism","pauli_correction":"IIIIIIIIIIIII","single_qubit_cliffords":["H","H","H","H","H","H","H","H","H","H","H","H","H"],"qubit_permutation":[0,5,10,3,8,1,6,11,4,9,2,7,12]},"logical":{"type":"hadamard","symplectic":{"shape":[2,2],"encoding":"hex-rows","rows":["1","2"]},"signs":"00"}}
+],
+"fold":[
+{"id":"fold:0","physical":{"kind":"fold","plane":"z","pauli_correction":"IIIZIIIIIZIII","frames":"zzzzzzzzzzzzz","qubit_permutation":[0,5,10,3,8,1,6,11,4,9,2,7,12]},"logical":{"type":"phase-z","symplectic":{"shape":[2,2],"encoding":"hex-rows","rows":["3","1"]},"signs":"00"}},
+{"id":"fold:1","physical":{"kind":"fold","plane":"x","pauli_correction":"XIXIIIXXIIIII","frames":"xxxxxxxxxxxxx","qubit_permutation":[0,5,10,3,8,1,6,11,4,9,2,7,12]},"logical":{"type":"phase-x","symplectic":{"shape":[2,2],"encoding":"hex-rows","rows":["2","3"]},"signs":"01"}}
+]
+}}

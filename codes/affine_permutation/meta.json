@@ -1,0 +1,112 @@
+{
+ "description": "Affine permutation (APM) quantum LDPC codes of Kenta Kasai; params.txt is the upstream compact parameter file and hx/hz (.npy, or sparse .mtx for the larger cases) are the matrices reconstructed from it.",
+ "source": "Kenta Kasai, code catalogue https://kasai.ict.eng.isct.ac.jp/kasai-code-catalog.html (parameter files of K. Kasai, \"Breaking the Orthogonality Barrier in Quantum LDPC Codes\", Quantum 10, 2205 (2026), arXiv:2601.08824); each case's upstream field names its parameter file",
+ "licence": "no licence stated upstream; redistributed with attribution (see codes/NOTICE.md)",
+ "aut_order_source": "aut_order is the order returned by an AutKit find_code_automorphisms run of this kind: full = certified full code group (group_scope full-code-group), uncertified = order of the validated group an uncertified search returned, a lower bound that divides the full order",
+ "cases": {
+  "n1104_k556": {
+   "kind": "css",
+   "n": 1104,
+   "k": 556,
+   "upstream": "https://kasai.ict.eng.isct.ac.jp/files/2601.08824_codes/girth6/H_P92_J3_L12_dmax2_nc0-3_1-2_seed92312005.txt",
+   "aut_order": 92,
+   "aut_order_scope": "uncertified"
+  },
+  "n1152_k580": {
+   "kind": "css",
+   "n": 1152,
+   "k": 580,
+   "upstream": "https://kasai.ict.eng.isct.ac.jp/files/2601.08824_codes/girth6/H_P96_J3_L12_dmax2_nc0-3_seed960590001.txt",
+   "aut_order": 64,
+   "aut_order_scope": "uncertified"
+  },
+  "n1296_k652": {
+   "kind": "css",
+   "n": 1296,
+   "k": 652,
+   "upstream": "https://kasai.ict.eng.isct.ac.jp/files/2601.08824_codes/girth6/H_P108_J3_L12_dmax2_nc0-3_1-2_seed108312001_4ba89874.txt",
+   "aut_order": 18,
+   "aut_order_scope": "uncertified"
+  },
+  "n1440_k724": {
+   "kind": "css",
+   "n": 1440,
+   "k": 724,
+   "upstream": "https://kasai.ict.eng.isct.ac.jp/files/2601.08824_codes/girth6/H_P120_J3_L12_dmax2_nc0-3_1-2_seed1203320015_best20_ub24_att164.txt",
+   "aut_order": 60,
+   "aut_order_scope": "uncertified"
+  },
+  "n1512_k760": {
+   "kind": "css",
+   "n": 1512,
+   "k": 760,
+   "upstream": "https://kasai.ict.eng.isct.ac.jp/files/2601.08824_codes/girth6/H_P126_J3_L12_dmax2_nc0-3_1-2_seed126312002.txt",
+   "aut_order": 42,
+   "aut_order_scope": "uncertified"
+  },
+  "n1800_k904": {
+   "kind": "css",
+   "n": 1800,
+   "k": 904,
+   "upstream": "https://kasai.ict.eng.isct.ac.jp/files/2601.08824_codes/girth6/H_P150_J3_L12_dmax2_nc0-3_1-2_seed150312001_5bfbc58d.txt",
+   "aut_order": 100,
+   "aut_order_scope": "uncertified"
+  },
+  "n2016_k1012": {
+   "kind": "css",
+   "n": 2016,
+   "k": 1012,
+   "upstream": "https://kasai.ict.eng.isct.ac.jp/files/2601.08824_codes/girth6/H_P168_J3_L12_dmax2_nc0-3_1-2_seed168312004_aa363b92.txt",
+   "aut_order": 42,
+   "aut_order_scope": "uncertified"
+  },
+  "n2304_k1156": {
+   "kind": "css",
+   "n": 2304,
+   "k": 1156,
+   "upstream": "https://kasai.ict.eng.isct.ac.jp/files/2601.08824_codes/girth6/H_P192_J3_L12_dmax2_nc0-3_1-2_seed1924120265_best1_ub32_att37_d6c00a13.txt",
+   "aut_order": 128,
+   "aut_order_scope": "uncertified"
+  },
+  "n2880_k1444": {
+   "kind": "css",
+   "n": 2880,
+   "k": 1444,
+   "upstream": "https://kasai.ict.eng.isct.ac.jp/files/2601.08824_codes/H_P240_J3_L12_dmax3_nc0-3_seed2404844464_best1_ub24_att126.txt",
+   "aut_order": 20,
+   "aut_order_scope": "uncertified"
+  },
+  "n3456_k1732": {
+   "kind": "css",
+   "n": 3456,
+   "k": 1732,
+   "upstream": "https://kasai.ict.eng.isct.ac.jp/files/2601.08824_codes/H_P288_J3_L12_dmax3_nc0-3_seed17230036422081291_ub24.txt",
+   "aut_order": 24,
+   "aut_order_scope": "uncertified"
+  },
+  "n4608_k2308": {
+   "kind": "css",
+   "n": 4608,
+   "k": 2308,
+   "upstream": "https://kasai.ict.eng.isct.ac.jp/files/2601.08824_codes/H_P384_J3_L12_dmax3_nc0-3_seed17229885754182916_ub24.txt",
+   "aut_order": 32,
+   "aut_order_scope": "uncertified"
+  },
+  "n6912_k3460": {
+   "kind": "css",
+   "n": 6912,
+   "k": 3460,
+   "upstream": "https://kasai.ict.eng.isct.ac.jp/files/2601.08824_codes/H_P576_J3_L12_dmax3_nc0-3_seed17646913617314833_best2_ub48_att9401.txt",
+   "aut_order": 24,
+   "aut_order_scope": "uncertified"
+  },
+  "n9216_k4612": {
+   "kind": "css",
+   "n": 9216,
+   "k": 4612,
+   "upstream": "https://kasai.ict.eng.isct.ac.jp/files/2601.08824_codes/H_P768_J3_L12_dmax3_nc0-3_seed17592239305062458_best300_ub48_att109700.txt",
+   "aut_order": 32,
+   "aut_order_scope": "uncertified"
+  }
+ }
+}

@@ -1,0 +1,7084 @@
+{
+ "description": "Stabilizer codes of the codetables.de tables as [X|Z] matrices, packed in codetables.npz (key n{n}k{k}). aut_order is the Magma order from benchmarking/reference/magma_codetables.",
+ "source": "maintainer-generated stabilizer matrices of the codetables.de codes (M. Grassl)",
+ "licence": "repository MIT licence",
+ "container": "codetables.npz",
+ "cases": {
+  "n1k0": {
+   "kind": "qpcm",
+   "n": 1,
+   "k": 0,
+   "aut_order": 2,
+   "aut_order_scope": "full"
+  },
+  "n2k0": {
+   "kind": "qpcm",
+   "n": 2,
+   "k": 0,
+   "aut_order": 12,
+   "aut_order_scope": "full"
+  },
+  "n2k1": {
+   "kind": "qpcm",
+   "n": 2,
+   "k": 1,
+   "aut_order": 12,
+   "aut_order_scope": "full"
+  },
+  "n3k0": {
+   "kind": "qpcm",
+   "n": 3,
+   "k": 0,
+   "aut_order": 24,
+   "aut_order_scope": "full"
+  },
+  "n3k1": {
+   "kind": "qpcm",
+   "n": 3,
+   "k": 1,
+   "aut_order": 48,
+   "aut_order_scope": "full"
+  },
+  "n3k2": {
+   "kind": "qpcm",
+   "n": 3,
+   "k": 2,
+   "aut_order": 144,
+   "aut_order_scope": "full"
+  },
+  "n4k0": {
+   "kind": "qpcm",
+   "n": 4,
+   "k": 0,
+   "aut_order": 288,
+   "aut_order_scope": "full"
+  },
+  "n4k1": {
+   "kind": "qpcm",
+   "n": 4,
+   "k": 1,
+   "aut_order": 32,
+   "aut_order_scope": "full"
+  },
+  "n4k2": {
+   "kind": "qpcm",
+   "n": 4,
+   "k": 2,
+   "aut_order": 144,
+   "aut_order_scope": "full"
+  },
+  "n4k3": {
+   "kind": "qpcm",
+   "n": 4,
+   "k": 3,
+   "aut_order": 2592,
+   "aut_order_scope": "full"
+  },
+  "n5k0": {
+   "kind": "qpcm",
+   "n": 5,
+   "k": 0,
+   "aut_order": 120,
+   "aut_order_scope": "full"
+  },
+  "n5k1": {
+   "kind": "qpcm",
+   "n": 5,
+   "k": 1,
+   "aut_order": 360,
+   "aut_order_scope": "full"
+  },
+  "n5k2": {
+   "kind": "qpcm",
+   "n": 5,
+   "k": 2,
+   "aut_order": 288,
+   "aut_order_scope": "full"
+  },
+  "n5k3": {
+   "kind": "qpcm",
+   "n": 5,
+   "k": 3,
+   "aut_order": 10368,
+   "aut_order_scope": "full"
+  },
+  "n5k4": {
+   "kind": "qpcm",
+   "n": 5,
+   "k": 4,
+   "aut_order": 62208,
+   "aut_order_scope": "full"
+  },
+  "n6k0": {
+   "kind": "qpcm",
+   "n": 6,
+   "k": 0,
+   "aut_order": 2160,
+   "aut_order_scope": "full"
+  },
+  "n6k1": {
+   "kind": "qpcm",
+   "n": 6,
+   "k": 1,
+   "aut_order": 720,
+   "aut_order_scope": "full"
+  },
+  "n6k2": {
+   "kind": "qpcm",
+   "n": 6,
+   "k": 2,
+   "aut_order": 1152,
+   "aut_order_scope": "full"
+  },
+  "n6k3": {
+   "kind": "qpcm",
+   "n": 6,
+   "k": 3,
+   "aut_order": 192,
+   "aut_order_scope": "full"
+  },
+  "n6k4": {
+   "kind": "qpcm",
+   "n": 6,
+   "k": 4,
+   "aut_order": 4320,
+   "aut_order_scope": "full"
+  },
+  "n6k5": {
+   "kind": "qpcm",
+   "n": 6,
+   "k": 5,
+   "aut_order": 1866240,
+   "aut_order_scope": "full"
+  },
+  "n7k0": {
+   "kind": "qpcm",
+   "n": 7,
+   "k": 0,
+   "aut_order": 336,
+   "aut_order_scope": "full"
+  },
+  "n7k1": {
+   "kind": "qpcm",
+   "n": 7,
+   "k": 1,
+   "aut_order": 1008,
+   "aut_order_scope": "full"
+  },
+  "n7k2": {
+   "kind": "qpcm",
+   "n": 7,
+   "k": 2,
+   "aut_order": 6912,
+   "aut_order_scope": "full"
+  },
+  "n7k3": {
+   "kind": "qpcm",
+   "n": 7,
+   "k": 3,
+   "aut_order": 384,
+   "aut_order_scope": "full"
+  },
+  "n7k4": {
+   "kind": "qpcm",
+   "n": 7,
+   "k": 4,
+   "aut_order": 8640,
+   "aut_order_scope": "full"
+  },
+  "n7k5": {
+   "kind": "qpcm",
+   "n": 7,
+   "k": 5,
+   "aut_order": 7464960,
+   "aut_order_scope": "full"
+  },
+  "n7k6": {
+   "kind": "qpcm",
+   "n": 7,
+   "k": 6,
+   "aut_order": 67184640,
+   "aut_order_scope": "full"
+  },
+  "n8k0": {
+   "kind": "qpcm",
+   "n": 8,
+   "k": 0,
+   "aut_order": 336,
+   "aut_order_scope": "full"
+  },
+  "n8k1": {
+   "kind": "qpcm",
+   "n": 8,
+   "k": 1,
+   "aut_order": 17280,
+   "aut_order_scope": "full"
+  },
+  "n8k2": {
+   "kind": "qpcm",
+   "n": 8,
+   "k": 2,
+   "aut_order": 6,
+   "aut_order_scope": "full"
+  },
+  "n8k3": {
+   "kind": "qpcm",
+   "n": 8,
+   "k": 3,
+   "aut_order": 168,
+   "aut_order_scope": "full"
+  },
+  "n8k4": {
+   "kind": "qpcm",
+   "n": 8,
+   "k": 4,
+   "aut_order": 34560,
+   "aut_order_scope": "full"
+  },
+  "n8k5": {
+   "kind": "qpcm",
+   "n": 8,
+   "k": 5,
+   "aut_order": 5760,
+   "aut_order_scope": "full"
+  },
+  "n8k6": {
+   "kind": "qpcm",
+   "n": 8,
+   "k": 6,
+   "aut_order": 241920,
+   "aut_order_scope": "full"
+  },
+  "n8k7": {
+   "kind": "qpcm",
+   "n": 8,
+   "k": 7,
+   "aut_order": 2821754880,
+   "aut_order_scope": "full"
+  },
+  "n9k0": {
+   "kind": "qpcm",
+   "n": 9,
+   "k": 0,
+   "aut_order": 18,
+   "aut_order_scope": "full"
+  },
+  "n9k1": {
+   "kind": "qpcm",
+   "n": 9,
+   "k": 1,
+   "aut_order": 138240,
+   "aut_order_scope": "full"
+  },
+  "n9k2": {
+   "kind": "qpcm",
+   "n": 9,
+   "k": 2,
+   "aut_order": 12,
+   "aut_order_scope": "full"
+  },
+  "n9k3": {
+   "kind": "qpcm",
+   "n": 9,
+   "k": 3,
+   "aut_order": 336,
+   "aut_order_scope": "full"
+  },
+  "n9k4": {
+   "kind": "qpcm",
+   "n": 9,
+   "k": 4,
+   "aut_order": 207360,
+   "aut_order_scope": "full"
+  },
+  "n9k5": {
+   "kind": "qpcm",
+   "n": 9,
+   "k": 5,
+   "aut_order": 9216,
+   "aut_order_scope": "full"
+  },
+  "n9k6": {
+   "kind": "qpcm",
+   "n": 9,
+   "k": 6,
+   "aut_order": 483840,
+   "aut_order_scope": "full"
+  },
+  "n9k7": {
+   "kind": "qpcm",
+   "n": 9,
+   "k": 7,
+   "aut_order": 11287019520,
+   "aut_order_scope": "full"
+  },
+  "n9k8": {
+   "kind": "qpcm",
+   "n": 9,
+   "k": 8,
+   "aut_order": 135444234240,
+   "aut_order_scope": "full"
+  },
+  "n10k0": {
+   "kind": "qpcm",
+   "n": 10,
+   "k": 0,
+   "aut_order": 20,
+   "aut_order_scope": "full"
+  },
+  "n10k1": {
+   "kind": "qpcm",
+   "n": 10,
+   "k": 1,
+   "aut_order": 9,
+   "aut_order_scope": "full"
+  },
+  "n10k2": {
+   "kind": "qpcm",
+   "n": 10,
+   "k": 2,
+   "aut_order": 54,
+   "aut_order_scope": "full"
+  },
+  "n10k3": {
+   "kind": "qpcm",
+   "n": 10,
+   "k": 3,
+   "aut_order": 1344,
+   "aut_order_scope": "full"
+  },
+  "n10k4": {
+   "kind": "qpcm",
+   "n": 10,
+   "k": 4,
+   "aut_order": 360,
+   "aut_order_scope": "full"
+  },
+  "n10k5": {
+   "kind": "qpcm",
+   "n": 10,
+   "k": 5,
+   "aut_order": 36864,
+   "aut_order_scope": "full"
+  },
+  "n10k6": {
+   "kind": "qpcm",
+   "n": 10,
+   "k": 6,
+   "aut_order": 1935360,
+   "aut_order_scope": "full"
+  },
+  "n10k7": {
+   "kind": "qpcm",
+   "n": 10,
+   "k": 7,
+   "aut_order": 322560,
+   "aut_order_scope": "full"
+  },
+  "n10k8": {
+   "kind": "qpcm",
+   "n": 10,
+   "k": 8,
+   "aut_order": 21772800,
+   "aut_order_scope": "full"
+  },
+  "n10k9": {
+   "kind": "qpcm",
+   "n": 10,
+   "k": 9,
+   "aut_order": 7313988648960,
+   "aut_order_scope": "full"
+  },
+  "n11k0": {
+   "kind": "qpcm",
+   "n": 11,
+   "k": 0,
+   "aut_order": 18,
+   "aut_order_scope": "full"
+  },
+  "n11k1": {
+   "kind": "qpcm",
+   "n": 11,
+   "k": 1,
+   "aut_order": 54,
+   "aut_order_scope": "full"
+  },
+  "n11k2": {
+   "kind": "qpcm",
+   "n": 11,
+   "k": 2,
+   "aut_order": 108,
+   "aut_order_scope": "full"
+  },
+  "n11k3": {
+   "kind": "qpcm",
+   "n": 11,
+   "k": 3,
+   "aut_order": 8064,
+   "aut_order_scope": "full"
+  },
+  "n11k4": {
+   "kind": "qpcm",
+   "n": 11,
+   "k": 4,
+   "aut_order": 720,
+   "aut_order_scope": "full"
+  },
+  "n11k5": {
+   "kind": "qpcm",
+   "n": 11,
+   "k": 5,
+   "aut_order": 360,
+   "aut_order_scope": "full"
+  },
+  "n11k6": {
+   "kind": "qpcm",
+   "n": 11,
+   "k": 6,
+   "aut_order": 11612160,
+   "aut_order_scope": "full"
+  },
+  "n11k7": {
+   "kind": "qpcm",
+   "n": 11,
+   "k": 7,
+   "aut_order": 8,
+   "aut_order_scope": "full"
+  },
+  "n11k8": {
+   "kind": "qpcm",
+   "n": 11,
+   "k": 8,
+   "aut_order": 43545600,
+   "aut_order_scope": "full"
+  },
+  "n11k9": {
+   "kind": "qpcm",
+   "n": 11,
+   "k": 9,
+   "aut_order": 29255954595840,
+   "aut_order_scope": "full"
+  },
+  "n11k10": {
+   "kind": "qpcm",
+   "n": 11,
+   "k": 10,
+   "aut_order": 438839318937600,
+   "aut_order_scope": "full"
+  },
+  "n12k0": {
+   "kind": "qpcm",
+   "n": 12,
+   "k": 0,
+   "aut_order": 648,
+   "aut_order_scope": "full"
+  },
+  "n12k1": {
+   "kind": "qpcm",
+   "n": 12,
+   "k": 1,
+   "aut_order": 108,
+   "aut_order_scope": "full"
+  },
+  "n12k2": {
+   "kind": "qpcm",
+   "n": 12,
+   "k": 2,
+   "aut_order": 432,
+   "aut_order_scope": "full"
+  },
+  "n12k3": {
+   "kind": "qpcm",
+   "n": 12,
+   "k": 3,
+   "aut_order": 6,
+   "aut_order_scope": "full"
+  },
+  "n12k4": {
+   "kind": "qpcm",
+   "n": 12,
+   "k": 4,
+   "aut_order": 720,
+   "aut_order_scope": "full"
+  },
+  "n12k5": {
+   "kind": "qpcm",
+   "n": 12,
+   "k": 5,
+   "aut_order": 720,
+   "aut_order_scope": "full"
+  },
+  "n12k6": {
+   "kind": "qpcm",
+   "n": 12,
+   "k": 6,
+   "aut_order": 1296,
+   "aut_order_scope": "full"
+  },
+  "n12k7": {
+   "kind": "qpcm",
+   "n": 12,
+   "k": 7,
+   "aut_order": 16,
+   "aut_order_scope": "full"
+  },
+  "n12k8": {
+   "kind": "qpcm",
+   "n": 12,
+   "k": 8,
+   "aut_order": 174182400,
+   "aut_order_scope": "full"
+  },
+  "n12k9": {
+   "kind": "qpcm",
+   "n": 12,
+   "k": 9,
+   "aut_order": 29030400,
+   "aut_order_scope": "full"
+  },
+  "n12k10": {
+   "kind": "qpcm",
+   "n": 12,
+   "k": 10,
+   "aut_order": 2874009600,
+   "aut_order_scope": "full"
+  },
+  "n12k11": {
+   "kind": "qpcm",
+   "n": 12,
+   "k": 11,
+   "aut_order": 28963395049881600,
+   "aut_order_scope": "full"
+  },
+  "n13k0": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 0,
+   "aut_order": 52,
+   "aut_order_scope": "full"
+  },
+  "n13k1": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 1,
+   "aut_order": 432,
+   "aut_order_scope": "full"
+  },
+  "n13k2": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 2,
+   "aut_order": 2592,
+   "aut_order_scope": "full"
+  },
+  "n13k3": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 3,
+   "aut_order": 12,
+   "aut_order_scope": "full"
+  },
+  "n13k4": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 4,
+   "aut_order": 1440,
+   "aut_order_scope": "full"
+  },
+  "n13k5": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 5,
+   "aut_order": 2880,
+   "aut_order_scope": "full"
+  },
+  "n13k6": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 6,
+   "aut_order": 2592,
+   "aut_order_scope": "full"
+  },
+  "n13k7": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 7,
+   "aut_order": 1728,
+   "aut_order_scope": "full"
+  },
+  "n13k8": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 8,
+   "aut_order": 1045094400,
+   "aut_order_scope": "full"
+  },
+  "n13k9": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 9,
+   "aut_order": 93312,
+   "aut_order_scope": "full"
+  },
+  "n13k10": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 10,
+   "aut_order": 5748019200,
+   "aut_order_scope": "full"
+  },
+  "n13k11": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 11,
+   "aut_order": 115853580199526400,
+   "aut_order_scope": "full"
+  },
+  "n13k12": {
+   "kind": "qpcm",
+   "n": 13,
+   "k": 12,
+   "aut_order": 2085364443591475200,
+   "aut_order_scope": "full"
+  },
+  "n14k0": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 0,
+   "aut_order": 28,
+   "aut_order_scope": "full"
+  },
+  "n14k1": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 1,
+   "aut_order": 2592,
+   "aut_order_scope": "full"
+  },
+  "n14k2": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 2,
+   "aut_order": 252,
+   "aut_order_scope": "full"
+  },
+  "n14k3": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 3,
+   "aut_order": 48,
+   "aut_order_scope": "full"
+  },
+  "n14k4": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 4,
+   "aut_order": 5760,
+   "aut_order_scope": "full"
+  },
+  "n14k5": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 5,
+   "aut_order": 12,
+   "aut_order_scope": "full"
+  },
+  "n14k6": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 6,
+   "aut_order": 8064,
+   "aut_order_scope": "full"
+  },
+  "n14k7": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 7,
+   "aut_order": 3456,
+   "aut_order_scope": "full"
+  },
+  "n14k8": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 8,
+   "aut_order": 1008,
+   "aut_order_scope": "full"
+  },
+  "n14k9": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 9,
+   "aut_order": 186624,
+   "aut_order_scope": "full"
+  },
+  "n14k10": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 10,
+   "aut_order": 22992076800,
+   "aut_order_scope": "full"
+  },
+  "n14k11": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 11,
+   "aut_order": 3832012800,
+   "aut_order_scope": "full"
+  },
+  "n14k12": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 12,
+   "aut_order": 523069747200,
+   "aut_order_scope": "full"
+  },
+  "n14k13": {
+   "kind": "qpcm",
+   "n": 14,
+   "k": 13,
+   "aut_order": 162658426600135065600,
+   "aut_order_scope": "full"
+  },
+  "n15k0": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 0,
+   "aut_order": 60,
+   "aut_order_scope": "full"
+  },
+  "n15k1": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 1,
+   "aut_order": 20736,
+   "aut_order_scope": "full"
+  },
+  "n15k2": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 2,
+   "aut_order": 504,
+   "aut_order_scope": "full"
+  },
+  "n15k3": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 3,
+   "aut_order": 360,
+   "aut_order_scope": "full"
+  },
+  "n15k4": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 4,
+   "aut_order": 34560,
+   "aut_order_scope": "full"
+  },
+  "n15k5": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 5,
+   "aut_order": 24,
+   "aut_order_scope": "full"
+  },
+  "n15k6": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 6,
+   "aut_order": 16128,
+   "aut_order_scope": "full"
+  },
+  "n15k7": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 7,
+   "aut_order": 13824,
+   "aut_order_scope": "full"
+  },
+  "n15k8": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 8,
+   "aut_order": 2016,
+   "aut_order_scope": "full"
+  },
+  "n15k9": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 9,
+   "aut_order": 2160,
+   "aut_order_scope": "full"
+  },
+  "n15k10": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 10,
+   "aut_order": 137952460800,
+   "aut_order_scope": "full"
+  },
+  "n15k11": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 11,
+   "aut_order": 7664025600,
+   "aut_order_scope": "full"
+  },
+  "n15k12": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 12,
+   "aut_order": 1046139494400,
+   "aut_order_scope": "full"
+  },
+  "n15k13": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 13,
+   "aut_order": 650633706400540262400,
+   "aut_order_scope": "full"
+  },
+  "n15k14": {
+   "kind": "qpcm",
+   "n": 15,
+   "k": 14,
+   "aut_order": 13663307834411345510400,
+   "aut_order_scope": "full"
+  },
+  "n16k0": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 0,
+   "aut_order": 32,
+   "aut_order_scope": "full"
+  },
+  "n16k1": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 1,
+   "aut_order": 320,
+   "aut_order_scope": "full"
+  },
+  "n16k2": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 2,
+   "aut_order": 2880,
+   "aut_order_scope": "full"
+  },
+  "n16k3": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 3,
+   "aut_order": 720,
+   "aut_order_scope": "full"
+  },
+  "n16k4": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 4,
+   "aut_order": 15,
+   "aut_order_scope": "full"
+  },
+  "n16k5": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 5,
+   "aut_order": 96,
+   "aut_order_scope": "full"
+  },
+  "n16k6": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 6,
+   "aut_order": 64512,
+   "aut_order_scope": "full"
+  },
+  "n16k7": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 7,
+   "aut_order": 8,
+   "aut_order_scope": "full"
+  },
+  "n16k8": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 8,
+   "aut_order": 8064,
+   "aut_order_scope": "full"
+  },
+  "n16k9": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 9,
+   "aut_order": 4320,
+   "aut_order_scope": "full"
+  },
+  "n16k10": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 10,
+   "aut_order": 17280,
+   "aut_order_scope": "full"
+  },
+  "n16k11": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 11,
+   "aut_order": 45984153600,
+   "aut_order_scope": "full"
+  },
+  "n16k12": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 12,
+   "aut_order": 4184557977600,
+   "aut_order_scope": "full"
+  },
+  "n16k13": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 13,
+   "aut_order": 697426329600,
+   "aut_order_scope": "full"
+  },
+  "n16k14": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 14,
+   "aut_order": 125536739328000,
+   "aut_order_scope": "full"
+  },
+  "n16k15": {
+   "kind": "qpcm",
+   "n": 16,
+   "k": 15,
+   "aut_order": 1229697705097021095936000,
+   "aut_order_scope": "full"
+  },
+  "n17k0": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 0,
+   "aut_order": 16320,
+   "aut_order_scope": "full"
+  },
+  "n17k1": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 1,
+   "aut_order": 48960,
+   "aut_order_scope": "full"
+  },
+  "n17k2": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 2,
+   "aut_order": 5760,
+   "aut_order_scope": "full"
+  },
+  "n17k3": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 3,
+   "aut_order": 2880,
+   "aut_order_scope": "full"
+  },
+  "n17k4": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 4,
+   "aut_order": 30,
+   "aut_order_scope": "full"
+  },
+  "n17k5": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 5,
+   "aut_order": 576,
+   "aut_order_scope": "full"
+  },
+  "n17k6": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 6,
+   "aut_order": 387072,
+   "aut_order_scope": "full"
+  },
+  "n17k7": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 7,
+   "aut_order": 576,
+   "aut_order_scope": "full"
+  },
+  "n17k8": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 8,
+   "aut_order": 48,
+   "aut_order_scope": "full"
+  },
+  "n17k9": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 9,
+   "aut_order": 48960,
+   "aut_order_scope": "full"
+  },
+  "n17k10": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 10,
+   "aut_order": 34560,
+   "aut_order_scope": "full"
+  },
+  "n17k11": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 11,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n17k12": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 12,
+   "aut_order": 25107347865600,
+   "aut_order_scope": "full"
+  },
+  "n17k13": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 13,
+   "aut_order": 1394852659200,
+   "aut_order_scope": "full"
+  },
+  "n17k14": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 14,
+   "aut_order": 251073478656000,
+   "aut_order_scope": "full"
+  },
+  "n17k15": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 15,
+   "aut_order": 4918790820388084383744000,
+   "aut_order_scope": "full"
+  },
+  "n17k16": {
+   "kind": "qpcm",
+   "n": 17,
+   "k": 16,
+   "aut_order": 118050979689314025209856000,
+   "aut_order_scope": "full"
+  },
+  "n18k0": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 0,
+   "aut_order": 48960,
+   "aut_order_scope": "full"
+  },
+  "n18k1": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 1,
+   "aut_order": 97920,
+   "aut_order_scope": "full"
+  },
+  "n18k2": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 2,
+   "aut_order": 23040,
+   "aut_order_scope": "full"
+  },
+  "n18k3": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 3,
+   "aut_order": 17280,
+   "aut_order_scope": "full"
+  },
+  "n18k4": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 4,
+   "aut_order": 120,
+   "aut_order_scope": "full"
+  },
+  "n18k5": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 5,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n18k6": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 6,
+   "aut_order": 108,
+   "aut_order_scope": "full"
+  },
+  "n18k7": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 7,
+   "aut_order": 1152,
+   "aut_order_scope": "full"
+  },
+  "n18k8": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 8,
+   "aut_order": 96,
+   "aut_order_scope": "full"
+  },
+  "n18k9": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 9,
+   "aut_order": 97920,
+   "aut_order_scope": "full"
+  },
+  "n18k10": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 10,
+   "aut_order": 138240,
+   "aut_order_scope": "full"
+  },
+  "n18k11": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 11,
+   "aut_order": 2,
+   "aut_order_scope": "full"
+  },
+  "n18k12": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 12,
+   "aut_order": 200858782924800,
+   "aut_order_scope": "full"
+  },
+  "n18k13": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 13,
+   "aut_order": 5579410636800,
+   "aut_order_scope": "full"
+  },
+  "n18k14": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 14,
+   "aut_order": 1004293914624000,
+   "aut_order_scope": "full"
+  },
+  "n18k15": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 15,
+   "aut_order": 167382319104000,
+   "aut_order_scope": "full"
+  },
+  "n18k16": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 16,
+   "aut_order": 38414242234368000,
+   "aut_order_scope": "full"
+  },
+  "n18k17": {
+   "kind": "qpcm",
+   "n": 18,
+   "k": 17,
+   "aut_order": 12041199928310030571405312000,
+   "aut_order_scope": "full"
+  },
+  "n19k0": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 0,
+   "aut_order": 114,
+   "aut_order_scope": "full"
+  },
+  "n19k1": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 1,
+   "aut_order": 391680,
+   "aut_order_scope": "full"
+  },
+  "n19k2": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 2,
+   "aut_order": 138240,
+   "aut_order_scope": "full"
+  },
+  "n19k3": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 3,
+   "aut_order": 138240,
+   "aut_order_scope": "full"
+  },
+  "n19k4": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 4,
+   "aut_order": 720,
+   "aut_order_scope": "full"
+  },
+  "n19k5": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 5,
+   "aut_order": 2,
+   "aut_order_scope": "full"
+  },
+  "n19k6": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 6,
+   "aut_order": 216,
+   "aut_order_scope": "full"
+  },
+  "n19k7": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 7,
+   "aut_order": 4608,
+   "aut_order_scope": "full"
+  },
+  "n19k8": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 8,
+   "aut_order": 384,
+   "aut_order_scope": "full"
+  },
+  "n19k9": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 9,
+   "aut_order": 391680,
+   "aut_order_scope": "full"
+  },
+  "n19k10": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 10,
+   "aut_order": 829440,
+   "aut_order_scope": "full"
+  },
+  "n19k11": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 11,
+   "aut_order": 8,
+   "aut_order_scope": "full"
+  },
+  "n19k12": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 12,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n19k13": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 13,
+   "aut_order": 33476463820800,
+   "aut_order_scope": "full"
+  },
+  "n19k14": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 14,
+   "aut_order": 6025763487744000,
+   "aut_order_scope": "full"
+  },
+  "n19k15": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 15,
+   "aut_order": 334764638208000,
+   "aut_order_scope": "full"
+  },
+  "n19k16": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 16,
+   "aut_order": 76828484468736000,
+   "aut_order_scope": "full"
+  },
+  "n19k17": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 17,
+   "aut_order": 48164799713240122285621248000,
+   "aut_order_scope": "full"
+  },
+  "n19k18": {
+   "kind": "qpcm",
+   "n": 19,
+   "k": 18,
+   "aut_order": 1300449592257483301711773696000,
+   "aut_order_scope": "full"
+  },
+  "n20k0": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 0,
+   "aut_order": 6840,
+   "aut_order_scope": "full"
+  },
+  "n20k1": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 1,
+   "aut_order": 2350080,
+   "aut_order_scope": "full"
+  },
+  "n20k2": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 2,
+   "aut_order": 1105920,
+   "aut_order_scope": "full"
+  },
+  "n20k3": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 3,
+   "aut_order": 2,
+   "aut_order_scope": "full"
+  },
+  "n20k4": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 4,
+   "aut_order": 30,
+   "aut_order_scope": "full"
+  },
+  "n20k5": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 5,
+   "aut_order": 8,
+   "aut_order_scope": "full"
+  },
+  "n20k6": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 6,
+   "aut_order": 864,
+   "aut_order_scope": "full"
+  },
+  "n20k7": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 7,
+   "aut_order": 27648,
+   "aut_order_scope": "full"
+  },
+  "n20k8": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 8,
+   "aut_order": 2304,
+   "aut_order_scope": "full"
+  },
+  "n20k9": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 9,
+   "aut_order": 2350080,
+   "aut_order_scope": "full"
+  },
+  "n20k10": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 10,
+   "aut_order": 30,
+   "aut_order_scope": "full"
+  },
+  "n20k11": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 11,
+   "aut_order": 48,
+   "aut_order_scope": "full"
+  },
+  "n20k12": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 12,
+   "aut_order": 2,
+   "aut_order_scope": "full"
+  },
+  "n20k13": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 13,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n20k14": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 14,
+   "aut_order": 48206107901952000,
+   "aut_order_scope": "full"
+  },
+  "n20k15": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 15,
+   "aut_order": 1339058552832000,
+   "aut_order_scope": "full"
+  },
+  "n20k16": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 16,
+   "aut_order": 307313937874944000,
+   "aut_order_scope": "full"
+  },
+  "n20k17": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 17,
+   "aut_order": 51218989645824000,
+   "aut_order_scope": "full"
+  },
+  "n20k18": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 18,
+   "aut_order": 14597412049059840000,
+   "aut_order_scope": "full"
+  },
+  "n20k19": {
+   "kind": "qpcm",
+   "n": 20,
+   "k": 19,
+   "aut_order": 148251253517353096395142201344000,
+   "aut_order_scope": "full"
+  },
+  "n21k0": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 0,
+   "aut_order": 60480,
+   "aut_order_scope": "full"
+  },
+  "n21k1": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 1,
+   "aut_order": 18800640,
+   "aut_order_scope": "full"
+  },
+  "n21k2": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 2,
+   "aut_order": 11059200,
+   "aut_order_scope": "full"
+  },
+  "n21k3": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 3,
+   "aut_order": 4,
+   "aut_order_scope": "full"
+  },
+  "n21k4": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 4,
+   "aut_order": 60,
+   "aut_order_scope": "full"
+  },
+  "n21k5": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 5,
+   "aut_order": 21,
+   "aut_order_scope": "full"
+  },
+  "n21k6": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 6,
+   "aut_order": 5184,
+   "aut_order_scope": "full"
+  },
+  "n21k7": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 7,
+   "aut_order": 21,
+   "aut_order_scope": "full"
+  },
+  "n21k8": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 8,
+   "aut_order": 18432,
+   "aut_order_scope": "full"
+  },
+  "n21k9": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 9,
+   "aut_order": 18800640,
+   "aut_order_scope": "full"
+  },
+  "n21k10": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 10,
+   "aut_order": 60,
+   "aut_order_scope": "full"
+  },
+  "n21k11": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 11,
+   "aut_order": 3,
+   "aut_order_scope": "full"
+  },
+  "n21k12": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 12,
+   "aut_order": 96,
+   "aut_order_scope": "full"
+  },
+  "n21k13": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 13,
+   "aut_order": 576,
+   "aut_order_scope": "full"
+  },
+  "n21k14": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 14,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n21k15": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 15,
+   "aut_order": 362880,
+   "aut_order_scope": "full"
+  },
+  "n21k16": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 16,
+   "aut_order": 1843883627249664000,
+   "aut_order_scope": "full"
+  },
+  "n21k17": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 17,
+   "aut_order": 102437979291648000,
+   "aut_order_scope": "full"
+  },
+  "n21k18": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 18,
+   "aut_order": 29194824098119680000,
+   "aut_order_scope": "full"
+  },
+  "n21k19": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 19,
+   "aut_order": 593005014069412385580568805376000,
+   "aut_order_scope": "full"
+  },
+  "n21k20": {
+   "kind": "qpcm",
+   "n": 21,
+   "k": 20,
+   "aut_order": 17790150422082371567417064161280000,
+   "aut_order_scope": "full"
+  },
+  "n22k0": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 0,
+   "aut_order": 44,
+   "aut_order_scope": "full"
+  },
+  "n22k1": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 1,
+   "aut_order": 188006400,
+   "aut_order_scope": "full"
+  },
+  "n22k2": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 2,
+   "aut_order": 132710400,
+   "aut_order_scope": "full"
+  },
+  "n22k3": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 3,
+   "aut_order": 16,
+   "aut_order_scope": "full"
+  },
+  "n22k4": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 4,
+   "aut_order": 240,
+   "aut_order_scope": "full"
+  },
+  "n22k5": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 5,
+   "aut_order": 42,
+   "aut_order_scope": "full"
+  },
+  "n22k6": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 6,
+   "aut_order": 41472,
+   "aut_order_scope": "full"
+  },
+  "n22k7": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 7,
+   "aut_order": 42,
+   "aut_order_scope": "full"
+  },
+  "n22k8": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 8,
+   "aut_order": 3,
+   "aut_order_scope": "full"
+  },
+  "n22k9": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 9,
+   "aut_order": 188006400,
+   "aut_order_scope": "full"
+  },
+  "n22k10": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 10,
+   "aut_order": 240,
+   "aut_order_scope": "full"
+  },
+  "n22k11": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 11,
+   "aut_order": 6,
+   "aut_order_scope": "full"
+  },
+  "n22k12": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 12,
+   "aut_order": 6,
+   "aut_order_scope": "full"
+  },
+  "n22k13": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 13,
+   "aut_order": 1152,
+   "aut_order_scope": "full"
+  },
+  "n22k14": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 14,
+   "aut_order": 2,
+   "aut_order_scope": "full"
+  },
+  "n22k15": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 15,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n22k16": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 16,
+   "aut_order": 14751069017997312000,
+   "aut_order_scope": "full"
+  },
+  "n22k17": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 17,
+   "aut_order": 409751917166592000,
+   "aut_order_scope": "full"
+  },
+  "n22k18": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 18,
+   "aut_order": 116779296392478720000,
+   "aut_order_scope": "full"
+  },
+  "n22k19": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 19,
+   "aut_order": 19463216065413120000,
+   "aut_order_scope": "full"
+  },
+  "n22k20": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 20,
+   "aut_order": 6744004366665646080000,
+   "aut_order_scope": "full"
+  },
+  "n22k21": {
+   "kind": "qpcm",
+   "n": 22,
+   "k": 21,
+   "aut_order": 2241558953182378817494550084321280000,
+   "aut_order_scope": "full"
+  },
+  "n23k0": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 0,
+   "aut_order": 46,
+   "aut_order_scope": "full"
+  },
+  "n23k1": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 1,
+   "aut_order": 2256076800,
+   "aut_order_scope": "full"
+  },
+  "n23k2": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 2,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n23k3": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 3,
+   "aut_order": 96,
+   "aut_order_scope": "full"
+  },
+  "n23k4": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 4,
+   "aut_order": 1440,
+   "aut_order_scope": "full"
+  },
+  "n23k5": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 5,
+   "aut_order": 168,
+   "aut_order_scope": "full"
+  },
+  "n23k6": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 6,
+   "aut_order": 414720,
+   "aut_order_scope": "full"
+  },
+  "n23k7": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 7,
+   "aut_order": 168,
+   "aut_order_scope": "full"
+  },
+  "n23k8": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 8,
+   "aut_order": 6,
+   "aut_order_scope": "full"
+  },
+  "n23k9": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 9,
+   "aut_order": 2256076800,
+   "aut_order_scope": "full"
+  },
+  "n23k10": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 10,
+   "aut_order": 1440,
+   "aut_order_scope": "full"
+  },
+  "n23k11": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 11,
+   "aut_order": 24,
+   "aut_order_scope": "full"
+  },
+  "n23k12": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 12,
+   "aut_order": 12,
+   "aut_order_scope": "full"
+  },
+  "n23k13": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 13,
+   "aut_order": 3,
+   "aut_order_scope": "full"
+  },
+  "n23k14": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 14,
+   "aut_order": 8,
+   "aut_order_scope": "full"
+  },
+  "n23k15": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 15,
+   "aut_order": 2903040,
+   "aut_order_scope": "full"
+  },
+  "n23k16": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 16,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n23k17": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 17,
+   "aut_order": 2458511502999552000,
+   "aut_order_scope": "full"
+  },
+  "n23k18": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 18,
+   "aut_order": 700675778354872320000,
+   "aut_order_scope": "full"
+  },
+  "n23k19": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 19,
+   "aut_order": 38926432130826240000,
+   "aut_order_scope": "full"
+  },
+  "n23k20": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 20,
+   "aut_order": 13488008733331292160000,
+   "aut_order_scope": "full"
+  },
+  "n23k21": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 21,
+   "aut_order": 8966235812729515269978200337285120000,
+   "aut_order_scope": "full"
+  },
+  "n23k22": {
+   "kind": "qpcm",
+   "n": 23,
+   "k": 22,
+   "aut_order": 295885781820074003909280611130408960000,
+   "aut_order_scope": "full"
+  },
+  "n24k0": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 0,
+   "aut_order": 48,
+   "aut_order_scope": "full"
+  },
+  "n24k1": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 1,
+   "aut_order": 24,
+   "aut_order_scope": "full"
+  },
+  "n24k2": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 2,
+   "aut_order": 4,
+   "aut_order_scope": "full"
+  },
+  "n24k3": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 3,
+   "aut_order": 24,
+   "aut_order_scope": "full"
+  },
+  "n24k4": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 4,
+   "aut_order": 11520,
+   "aut_order_scope": "full"
+  },
+  "n24k5": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 5,
+   "aut_order": 1008,
+   "aut_order_scope": "full"
+  },
+  "n24k6": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 6,
+   "aut_order": 12,
+   "aut_order_scope": "full"
+  },
+  "n24k7": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 7,
+   "aut_order": 1008,
+   "aut_order_scope": "full"
+  },
+  "n24k8": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 8,
+   "aut_order": 24,
+   "aut_order_scope": "full"
+  },
+  "n24k9": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 9,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n24k10": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 10,
+   "aut_order": 3,
+   "aut_order_scope": "full"
+  },
+  "n24k11": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 11,
+   "aut_order": 144,
+   "aut_order_scope": "full"
+  },
+  "n24k12": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 12,
+   "aut_order": 48,
+   "aut_order_scope": "full"
+  },
+  "n24k13": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 13,
+   "aut_order": 6,
+   "aut_order_scope": "full"
+  },
+  "n24k14": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 14,
+   "aut_order": 6,
+   "aut_order_scope": "full"
+  },
+  "n24k15": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 15,
+   "aut_order": 17418240,
+   "aut_order_scope": "full"
+  },
+  "n24k16": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 16,
+   "aut_order": 2,
+   "aut_order_scope": "full"
+  },
+  "n24k17": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 17,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n24k18": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 18,
+   "aut_order": 5605406226838978560000,
+   "aut_order_scope": "full"
+  },
+  "n24k19": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 19,
+   "aut_order": 155705728523304960000,
+   "aut_order_scope": "full"
+  },
+  "n24k20": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 20,
+   "aut_order": 53952034933325168640000,
+   "aut_order_scope": "full"
+  },
+  "n24k21": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 21,
+   "aut_order": 8992005822220861440000,
+   "aut_order_scope": "full"
+  },
+  "n24k22": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 22,
+   "aut_order": 3722690410399436636160000,
+   "aut_order_scope": "full"
+  },
+  "n24k23": {
+   "kind": "qpcm",
+   "n": 24,
+   "k": 23,
+   "aut_order": 40832237891170212539480724335996436480000,
+   "aut_order_scope": "full"
+  },
+  "n25k0": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 0,
+   "aut_order": 50,
+   "aut_order_scope": "full"
+  },
+  "n25k1": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 1,
+   "aut_order": 279936000000,
+   "aut_order_scope": "full"
+  },
+  "n25k2": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 2,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n25k3": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 3,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n25k4": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 4,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n25k5": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 5,
+   "aut_order": 6,
+   "aut_order_scope": "full"
+  },
+  "n25k6": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 6,
+   "aut_order": 24,
+   "aut_order_scope": "full"
+  },
+  "n25k7": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 7,
+   "aut_order": 8064,
+   "aut_order_scope": "full"
+  },
+  "n25k8": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 8,
+   "aut_order": 48,
+   "aut_order_scope": "full"
+  },
+  "n25k9": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 9,
+   "aut_order": 2,
+   "aut_order_scope": "full"
+  },
+  "n25k10": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 10,
+   "aut_order": 6,
+   "aut_order_scope": "full"
+  },
+  "n25k11": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 11,
+   "aut_order": 1152,
+   "aut_order_scope": "full"
+  },
+  "n25k12": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 12,
+   "aut_order": 288,
+   "aut_order_scope": "full"
+  },
+  "n25k13": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 13,
+   "aut_order": 24,
+   "aut_order_scope": "full"
+  },
+  "n25k14": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 14,
+   "aut_order": 12,
+   "aut_order_scope": "full"
+  },
+  "n25k15": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 15,
+   "aut_order": 15,
+   "aut_order_scope": "full"
+  },
+  "n25k16": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 16,
+   "aut_order": 8,
+   "aut_order_scope": "full"
+  },
+  "n25k17": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 17,
+   "aut_order": 2,
+   "aut_order_scope": "full"
+  },
+  "n25k18": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 18,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n25k19": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 19,
+   "aut_order": 934234371139829760000,
+   "aut_order_scope": "full"
+  },
+  "n25k20": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 20,
+   "aut_order": 323712209599951011840000,
+   "aut_order_scope": "full"
+  },
+  "n25k21": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 21,
+   "aut_order": 17984011644441722880000,
+   "aut_order_scope": "full"
+  },
+  "n25k22": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 22,
+   "aut_order": 7445380820798873272320000,
+   "aut_order_scope": "full"
+  },
+  "n25k23": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 23,
+   "aut_order": 163328951564680850157922897343985745920000,
+   "aut_order_scope": "full"
+  },
+  "n25k24": {
+   "kind": "qpcm",
+   "n": 25,
+   "k": 24,
+   "aut_order": 5879842256328510605685224304383486853120000,
+   "aut_order_scope": "full"
+  },
+  "n26k0": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 0,
+   "aut_order": 52,
+   "aut_order_scope": "full"
+  },
+  "n26k1": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 1,
+   "aut_order": 559872000000,
+   "aut_order_scope": "full"
+  },
+  "n26k2": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 2,
+   "aut_order": 6,
+   "aut_order_scope": "full"
+  },
+  "n26k3": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 3,
+   "aut_order": 2,
+   "aut_order_scope": "full"
+  },
+  "n26k4": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 4,
+   "aut_order": 24,
+   "aut_order_scope": "full"
+  },
+  "n26k5": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 5,
+   "aut_order": 12,
+   "aut_order_scope": "full"
+  },
+  "n26k6": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 6,
+   "aut_order": 96,
+   "aut_order_scope": "full"
+  },
+  "n26k7": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 7,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n26k8": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 8,
+   "aut_order": 6,
+   "aut_order_scope": "full"
+  },
+  "n26k9": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 9,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n26k10": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 10,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n26k11": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 11,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n26k12": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 12,
+   "aut_order": 39,
+   "aut_order_scope": "full"
+  },
+  "n26k13": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 13,
+   "aut_order": 144,
+   "aut_order_scope": "full"
+  },
+  "n26k14": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 14,
+   "aut_order": 48,
+   "aut_order_scope": "full"
+  },
+  "n26k15": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 15,
+   "aut_order": 30,
+   "aut_order_scope": "full"
+  },
+  "n26k16": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 16,
+   "aut_order": 6,
+   "aut_order_scope": "full"
+  },
+  "n26k17": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 17,
+   "aut_order": 8,
+   "aut_order_scope": "full"
+  },
+  "n26k18": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 18,
+   "aut_order": 2,
+   "aut_order_scope": "full"
+  },
+  "n26k19": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 19,
+   "aut_order": 1,
+   "aut_order_scope": "full"
+  },
+  "n26k20": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 20,
+   "aut_order": 2589697676799608094720000,
+   "aut_order_scope": "full"
+  },
+  "n26k21": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 21
+  },
+  "n26k22": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 22
+  },
+  "n26k23": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 23
+  },
+  "n26k24": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 24
+  },
+  "n26k25": {
+   "kind": "qpcm",
+   "n": 26,
+   "k": 25
+  },
+  "n27k0": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 0
+  },
+  "n27k1": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 1,
+   "aut_order": 2239488000000,
+   "aut_order_scope": "full"
+  },
+  "n27k2": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 2
+  },
+  "n27k3": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 3
+  },
+  "n27k4": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 4
+  },
+  "n27k5": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 5
+  },
+  "n27k6": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 6
+  },
+  "n27k7": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 7
+  },
+  "n27k8": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 8
+  },
+  "n27k9": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 9
+  },
+  "n27k10": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 10
+  },
+  "n27k11": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 11
+  },
+  "n27k12": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 12
+  },
+  "n27k13": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 13
+  },
+  "n27k14": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 14
+  },
+  "n27k15": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 15
+  },
+  "n27k16": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 16
+  },
+  "n27k17": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 17
+  },
+  "n27k18": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 18
+  },
+  "n27k19": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 19
+  },
+  "n27k20": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 20
+  },
+  "n27k21": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 21
+  },
+  "n27k22": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 22
+  },
+  "n27k23": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 23
+  },
+  "n27k24": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 24
+  },
+  "n27k25": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 25
+  },
+  "n27k26": {
+   "kind": "qpcm",
+   "n": 27,
+   "k": 26
+  },
+  "n28k0": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 0
+  },
+  "n28k1": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 1,
+   "aut_order": 28,
+   "aut_order_scope": "full"
+  },
+  "n28k2": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 2
+  },
+  "n28k3": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 3
+  },
+  "n28k4": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 4
+  },
+  "n28k5": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 5
+  },
+  "n28k6": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 6
+  },
+  "n28k7": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 7
+  },
+  "n28k8": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 8
+  },
+  "n28k9": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 9
+  },
+  "n28k10": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 10
+  },
+  "n28k11": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 11
+  },
+  "n28k12": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 12
+  },
+  "n28k13": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 13
+  },
+  "n28k14": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 14
+  },
+  "n28k15": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 15
+  },
+  "n28k16": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 16
+  },
+  "n28k17": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 17
+  },
+  "n28k18": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 18
+  },
+  "n28k19": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 19
+  },
+  "n28k20": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 20
+  },
+  "n28k21": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 21
+  },
+  "n28k22": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 22
+  },
+  "n28k23": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 23
+  },
+  "n28k24": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 24
+  },
+  "n28k25": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 25
+  },
+  "n28k26": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 26
+  },
+  "n28k27": {
+   "kind": "qpcm",
+   "n": 28,
+   "k": 27
+  },
+  "n29k0": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 0
+  },
+  "n29k1": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 1
+  },
+  "n29k2": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 2
+  },
+  "n29k3": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 3
+  },
+  "n29k4": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 4
+  },
+  "n29k5": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 5
+  },
+  "n29k6": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 6
+  },
+  "n29k7": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 7
+  },
+  "n29k8": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 8
+  },
+  "n29k9": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 9
+  },
+  "n29k10": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 10
+  },
+  "n29k11": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 11
+  },
+  "n29k12": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 12
+  },
+  "n29k13": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 13
+  },
+  "n29k14": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 14
+  },
+  "n29k15": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 15
+  },
+  "n29k16": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 16
+  },
+  "n29k17": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 17
+  },
+  "n29k18": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 18
+  },
+  "n29k19": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 19
+  },
+  "n29k20": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 20
+  },
+  "n29k21": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 21
+  },
+  "n29k22": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 22
+  },
+  "n29k23": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 23
+  },
+  "n29k24": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 24
+  },
+  "n29k25": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 25
+  },
+  "n29k26": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 26
+  },
+  "n29k27": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 27
+  },
+  "n29k28": {
+   "kind": "qpcm",
+   "n": 29,
+   "k": 28
+  },
+  "n30k0": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 0
+  },
+  "n30k1": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 1
+  },
+  "n30k2": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 2
+  },
+  "n30k3": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 3
+  },
+  "n30k4": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 4
+  },
+  "n30k5": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 5
+  },
+  "n30k6": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 6
+  },
+  "n30k7": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 7
+  },
+  "n30k8": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 8
+  },
+  "n30k9": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 9
+  },
+  "n30k10": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 10
+  },
+  "n30k11": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 11
+  },
+  "n30k12": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 12
+  },
+  "n30k13": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 13
+  },
+  "n30k14": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 14
+  },
+  "n30k15": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 15
+  },
+  "n30k16": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 16
+  },
+  "n30k17": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 17
+  },
+  "n30k18": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 18
+  },
+  "n30k19": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 19
+  },
+  "n30k20": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 20
+  },
+  "n30k21": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 21
+  },
+  "n30k22": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 22
+  },
+  "n30k23": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 23
+  },
+  "n30k24": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 24
+  },
+  "n30k25": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 25
+  },
+  "n30k26": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 26
+  },
+  "n30k27": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 27
+  },
+  "n30k28": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 28
+  },
+  "n30k29": {
+   "kind": "qpcm",
+   "n": 30,
+   "k": 29
+  },
+  "n31k0": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 0
+  },
+  "n31k1": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 1
+  },
+  "n31k2": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 2
+  },
+  "n31k3": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 3
+  },
+  "n31k4": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 4
+  },
+  "n31k5": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 5
+  },
+  "n31k6": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 6
+  },
+  "n31k7": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 7
+  },
+  "n31k8": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 8
+  },
+  "n31k9": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 9
+  },
+  "n31k10": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 10
+  },
+  "n31k11": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 11
+  },
+  "n31k12": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 12
+  },
+  "n31k13": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 13
+  },
+  "n31k14": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 14
+  },
+  "n31k15": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 15
+  },
+  "n31k16": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 16
+  },
+  "n31k17": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 17
+  },
+  "n31k18": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 18
+  },
+  "n31k19": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 19
+  },
+  "n31k20": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 20
+  },
+  "n31k21": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 21
+  },
+  "n31k22": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 22
+  },
+  "n31k23": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 23
+  },
+  "n31k24": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 24
+  },
+  "n31k25": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 25
+  },
+  "n31k26": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 26
+  },
+  "n31k27": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 27
+  },
+  "n31k28": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 28
+  },
+  "n31k29": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 29
+  },
+  "n31k30": {
+   "kind": "qpcm",
+   "n": 31,
+   "k": 30
+  },
+  "n32k0": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 0
+  },
+  "n32k1": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 1
+  },
+  "n32k2": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 2
+  },
+  "n32k3": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 3
+  },
+  "n32k4": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 4
+  },
+  "n32k5": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 5
+  },
+  "n32k6": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 6
+  },
+  "n32k7": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 7
+  },
+  "n32k8": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 8
+  },
+  "n32k9": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 9
+  },
+  "n32k10": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 10
+  },
+  "n32k11": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 11
+  },
+  "n32k12": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 12
+  },
+  "n32k13": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 13
+  },
+  "n32k14": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 14
+  },
+  "n32k15": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 15
+  },
+  "n32k16": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 16
+  },
+  "n32k17": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 17
+  },
+  "n32k18": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 18
+  },
+  "n32k19": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 19
+  },
+  "n32k20": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 20
+  },
+  "n32k21": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 21
+  },
+  "n32k22": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 22
+  },
+  "n32k23": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 23
+  },
+  "n32k24": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 24
+  },
+  "n32k25": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 25
+  },
+  "n32k26": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 26
+  },
+  "n32k27": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 27
+  },
+  "n32k28": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 28
+  },
+  "n32k29": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 29
+  },
+  "n32k30": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 30
+  },
+  "n32k31": {
+   "kind": "qpcm",
+   "n": 32,
+   "k": 31
+  },
+  "n33k0": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 0
+  },
+  "n33k1": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 1
+  },
+  "n33k2": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 2
+  },
+  "n33k3": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 3
+  },
+  "n33k4": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 4
+  },
+  "n33k5": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 5
+  },
+  "n33k6": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 6
+  },
+  "n33k7": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 7
+  },
+  "n33k8": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 8
+  },
+  "n33k9": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 9
+  },
+  "n33k10": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 10
+  },
+  "n33k11": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 11
+  },
+  "n33k12": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 12
+  },
+  "n33k13": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 13
+  },
+  "n33k14": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 14
+  },
+  "n33k15": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 15
+  },
+  "n33k16": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 16
+  },
+  "n33k17": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 17
+  },
+  "n33k18": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 18
+  },
+  "n33k19": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 19
+  },
+  "n33k20": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 20
+  },
+  "n33k21": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 21
+  },
+  "n33k22": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 22
+  },
+  "n33k23": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 23
+  },
+  "n33k24": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 24
+  },
+  "n33k25": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 25
+  },
+  "n33k26": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 26
+  },
+  "n33k27": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 27
+  },
+  "n33k28": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 28
+  },
+  "n33k29": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 29
+  },
+  "n33k30": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 30
+  },
+  "n33k31": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 31
+  },
+  "n33k32": {
+   "kind": "qpcm",
+   "n": 33,
+   "k": 32
+  },
+  "n34k0": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 0
+  },
+  "n34k1": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 1
+  },
+  "n34k2": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 2
+  },
+  "n34k3": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 3
+  },
+  "n34k4": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 4
+  },
+  "n34k5": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 5
+  },
+  "n34k6": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 6
+  },
+  "n34k7": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 7
+  },
+  "n34k8": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 8
+  },
+  "n34k9": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 9
+  },
+  "n34k10": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 10
+  },
+  "n34k11": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 11
+  },
+  "n34k12": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 12
+  },
+  "n34k13": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 13
+  },
+  "n34k14": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 14
+  },
+  "n34k15": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 15
+  },
+  "n34k16": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 16
+  },
+  "n34k17": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 17
+  },
+  "n34k18": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 18
+  },
+  "n34k19": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 19
+  },
+  "n34k20": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 20
+  },
+  "n34k21": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 21
+  },
+  "n34k22": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 22
+  },
+  "n34k23": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 23
+  },
+  "n34k24": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 24
+  },
+  "n34k25": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 25
+  },
+  "n34k26": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 26
+  },
+  "n34k27": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 27
+  },
+  "n34k28": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 28
+  },
+  "n34k29": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 29
+  },
+  "n34k30": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 30
+  },
+  "n34k31": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 31
+  },
+  "n34k32": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 32
+  },
+  "n34k33": {
+   "kind": "qpcm",
+   "n": 34,
+   "k": 33
+  },
+  "n35k0": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 0
+  },
+  "n35k1": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 1
+  },
+  "n35k2": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 2
+  },
+  "n35k3": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 3
+  },
+  "n35k4": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 4
+  },
+  "n35k5": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 5
+  },
+  "n35k6": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 6
+  },
+  "n35k7": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 7
+  },
+  "n35k8": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 8
+  },
+  "n35k9": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 9
+  },
+  "n35k10": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 10
+  },
+  "n35k11": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 11
+  },
+  "n35k12": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 12
+  },
+  "n35k13": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 13
+  },
+  "n35k14": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 14
+  },
+  "n35k15": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 15
+  },
+  "n35k16": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 16
+  },
+  "n35k17": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 17
+  },
+  "n35k18": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 18
+  },
+  "n35k19": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 19
+  },
+  "n35k20": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 20
+  },
+  "n35k21": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 21
+  },
+  "n35k22": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 22
+  },
+  "n35k23": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 23
+  },
+  "n35k24": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 24
+  },
+  "n35k25": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 25
+  },
+  "n35k26": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 26
+  },
+  "n35k27": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 27
+  },
+  "n35k28": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 28
+  },
+  "n35k29": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 29
+  },
+  "n35k30": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 30
+  },
+  "n35k31": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 31
+  },
+  "n35k32": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 32
+  },
+  "n35k33": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 33
+  },
+  "n35k34": {
+   "kind": "qpcm",
+   "n": 35,
+   "k": 34
+  },
+  "n36k0": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 0
+  },
+  "n36k1": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 1
+  },
+  "n36k2": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 2
+  },
+  "n36k3": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 3
+  },
+  "n36k4": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 4
+  },
+  "n36k5": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 5
+  },
+  "n36k6": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 6
+  },
+  "n36k7": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 7
+  },
+  "n36k8": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 8
+  },
+  "n36k9": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 9
+  },
+  "n36k10": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 10
+  },
+  "n36k11": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 11
+  },
+  "n36k12": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 12
+  },
+  "n36k13": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 13
+  },
+  "n36k14": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 14
+  },
+  "n36k15": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 15
+  },
+  "n36k16": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 16
+  },
+  "n36k17": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 17
+  },
+  "n36k18": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 18
+  },
+  "n36k19": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 19
+  },
+  "n36k20": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 20
+  },
+  "n36k21": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 21
+  },
+  "n36k22": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 22
+  },
+  "n36k23": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 23
+  },
+  "n36k24": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 24
+  },
+  "n36k25": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 25
+  },
+  "n36k26": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 26
+  },
+  "n36k27": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 27
+  },
+  "n36k28": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 28
+  },
+  "n36k29": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 29
+  },
+  "n36k30": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 30
+  },
+  "n36k31": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 31
+  },
+  "n36k32": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 32
+  },
+  "n36k33": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 33
+  },
+  "n36k34": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 34
+  },
+  "n36k35": {
+   "kind": "qpcm",
+   "n": 36,
+   "k": 35
+  },
+  "n37k0": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 0
+  },
+  "n37k1": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 1
+  },
+  "n37k2": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 2
+  },
+  "n37k3": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 3
+  },
+  "n37k4": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 4
+  },
+  "n37k5": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 5
+  },
+  "n37k6": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 6
+  },
+  "n37k7": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 7
+  },
+  "n37k8": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 8
+  },
+  "n37k9": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 9
+  },
+  "n37k10": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 10
+  },
+  "n37k11": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 11
+  },
+  "n37k12": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 12
+  },
+  "n37k13": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 13
+  },
+  "n37k14": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 14
+  },
+  "n37k15": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 15
+  },
+  "n37k16": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 16
+  },
+  "n37k17": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 17
+  },
+  "n37k18": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 18
+  },
+  "n37k19": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 19
+  },
+  "n37k20": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 20
+  },
+  "n37k21": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 21
+  },
+  "n37k22": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 22
+  },
+  "n37k23": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 23
+  },
+  "n37k24": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 24
+  },
+  "n37k25": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 25
+  },
+  "n37k26": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 26
+  },
+  "n37k27": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 27
+  },
+  "n37k28": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 28
+  },
+  "n37k29": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 29
+  },
+  "n37k30": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 30
+  },
+  "n37k31": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 31
+  },
+  "n37k32": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 32
+  },
+  "n37k33": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 33
+  },
+  "n37k34": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 34
+  },
+  "n37k35": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 35
+  },
+  "n37k36": {
+   "kind": "qpcm",
+   "n": 37,
+   "k": 36
+  },
+  "n38k0": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 0
+  },
+  "n38k1": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 1
+  },
+  "n38k2": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 2
+  },
+  "n38k3": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 3
+  },
+  "n38k4": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 4
+  },
+  "n38k5": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 5
+  },
+  "n38k6": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 6
+  },
+  "n38k7": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 7
+  },
+  "n38k8": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 8
+  },
+  "n38k9": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 9
+  },
+  "n38k10": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 10
+  },
+  "n38k11": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 11
+  },
+  "n38k12": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 12
+  },
+  "n38k13": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 13
+  },
+  "n38k14": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 14
+  },
+  "n38k15": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 15
+  },
+  "n38k16": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 16
+  },
+  "n38k17": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 17
+  },
+  "n38k18": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 18
+  },
+  "n38k19": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 19
+  },
+  "n38k20": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 20
+  },
+  "n38k21": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 21
+  },
+  "n38k22": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 22
+  },
+  "n38k23": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 23
+  },
+  "n38k24": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 24
+  },
+  "n38k25": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 25
+  },
+  "n38k26": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 26
+  },
+  "n38k27": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 27
+  },
+  "n38k28": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 28
+  },
+  "n38k29": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 29
+  },
+  "n38k30": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 30
+  },
+  "n38k31": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 31
+  },
+  "n38k32": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 32
+  },
+  "n38k33": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 33
+  },
+  "n38k34": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 34
+  },
+  "n38k35": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 35
+  },
+  "n38k36": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 36
+  },
+  "n38k37": {
+   "kind": "qpcm",
+   "n": 38,
+   "k": 37
+  },
+  "n39k0": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 0
+  },
+  "n39k1": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 1
+  },
+  "n39k2": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 2
+  },
+  "n39k3": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 3
+  },
+  "n39k4": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 4
+  },
+  "n39k5": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 5
+  },
+  "n39k6": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 6
+  },
+  "n39k7": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 7
+  },
+  "n39k8": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 8
+  },
+  "n39k9": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 9
+  },
+  "n39k10": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 10
+  },
+  "n39k11": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 11
+  },
+  "n39k12": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 12
+  },
+  "n39k13": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 13
+  },
+  "n39k14": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 14
+  },
+  "n39k15": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 15
+  },
+  "n39k16": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 16
+  },
+  "n39k17": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 17
+  },
+  "n39k18": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 18
+  },
+  "n39k19": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 19
+  },
+  "n39k20": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 20
+  },
+  "n39k21": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 21
+  },
+  "n39k22": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 22
+  },
+  "n39k23": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 23
+  },
+  "n39k24": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 24
+  },
+  "n39k25": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 25
+  },
+  "n39k26": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 26
+  },
+  "n39k27": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 27
+  },
+  "n39k28": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 28
+  },
+  "n39k29": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 29
+  },
+  "n39k30": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 30
+  },
+  "n39k31": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 31
+  },
+  "n39k32": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 32
+  },
+  "n39k33": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 33
+  },
+  "n39k34": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 34
+  },
+  "n39k35": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 35
+  },
+  "n39k36": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 36
+  },
+  "n39k37": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 37
+  },
+  "n39k38": {
+   "kind": "qpcm",
+   "n": 39,
+   "k": 38
+  },
+  "n40k0": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 0
+  },
+  "n40k1": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 1
+  },
+  "n40k2": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 2
+  },
+  "n40k3": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 3
+  },
+  "n40k4": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 4
+  },
+  "n40k5": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 5
+  },
+  "n40k6": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 6
+  },
+  "n40k7": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 7
+  },
+  "n40k8": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 8
+  },
+  "n40k9": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 9
+  },
+  "n40k10": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 10
+  },
+  "n40k11": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 11
+  },
+  "n40k12": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 12
+  },
+  "n40k13": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 13
+  },
+  "n40k14": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 14
+  },
+  "n40k15": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 15
+  },
+  "n40k16": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 16
+  },
+  "n40k17": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 17
+  },
+  "n40k18": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 18
+  },
+  "n40k19": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 19
+  },
+  "n40k20": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 20
+  },
+  "n40k21": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 21
+  },
+  "n40k22": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 22
+  },
+  "n40k23": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 23
+  },
+  "n40k24": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 24
+  },
+  "n40k25": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 25
+  },
+  "n40k26": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 26
+  },
+  "n40k27": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 27
+  },
+  "n40k28": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 28
+  },
+  "n40k29": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 29
+  },
+  "n40k30": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 30
+  },
+  "n40k31": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 31
+  },
+  "n40k32": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 32
+  },
+  "n40k33": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 33
+  },
+  "n40k34": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 34
+  },
+  "n40k35": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 35
+  },
+  "n40k36": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 36
+  },
+  "n40k37": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 37
+  },
+  "n40k38": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 38
+  },
+  "n40k39": {
+   "kind": "qpcm",
+   "n": 40,
+   "k": 39
+  },
+  "n41k0": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 0
+  },
+  "n41k1": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 1
+  },
+  "n41k2": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 2
+  },
+  "n41k3": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 3
+  },
+  "n41k4": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 4
+  },
+  "n41k5": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 5
+  },
+  "n41k6": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 6
+  },
+  "n41k7": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 7
+  },
+  "n41k8": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 8
+  },
+  "n41k9": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 9
+  },
+  "n41k10": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 10
+  },
+  "n41k11": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 11
+  },
+  "n41k12": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 12
+  },
+  "n41k13": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 13
+  },
+  "n41k14": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 14
+  },
+  "n41k15": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 15
+  },
+  "n41k16": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 16
+  },
+  "n41k17": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 17
+  },
+  "n41k18": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 18
+  },
+  "n41k19": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 19
+  },
+  "n41k20": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 20
+  },
+  "n41k21": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 21
+  },
+  "n41k22": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 22
+  },
+  "n41k23": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 23
+  },
+  "n41k24": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 24
+  },
+  "n41k25": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 25
+  },
+  "n41k26": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 26
+  },
+  "n41k27": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 27
+  },
+  "n41k28": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 28
+  },
+  "n41k29": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 29
+  },
+  "n41k30": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 30
+  },
+  "n41k31": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 31
+  },
+  "n41k32": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 32
+  },
+  "n41k33": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 33
+  },
+  "n41k34": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 34
+  },
+  "n41k35": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 35
+  },
+  "n41k36": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 36
+  },
+  "n41k37": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 37
+  },
+  "n41k38": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 38
+  },
+  "n41k39": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 39
+  },
+  "n41k40": {
+   "kind": "qpcm",
+   "n": 41,
+   "k": 40
+  },
+  "n42k0": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 0
+  },
+  "n42k1": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 1
+  },
+  "n42k2": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 2
+  },
+  "n42k3": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 3
+  },
+  "n42k4": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 4
+  },
+  "n42k5": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 5
+  },
+  "n42k6": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 6
+  },
+  "n42k7": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 7
+  },
+  "n42k8": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 8
+  },
+  "n42k9": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 9
+  },
+  "n42k10": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 10
+  },
+  "n42k11": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 11
+  },
+  "n42k12": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 12
+  },
+  "n42k13": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 13
+  },
+  "n42k14": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 14
+  },
+  "n42k15": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 15
+  },
+  "n42k16": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 16
+  },
+  "n42k17": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 17
+  },
+  "n42k18": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 18
+  },
+  "n42k19": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 19
+  },
+  "n42k20": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 20
+  },
+  "n42k21": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 21
+  },
+  "n42k22": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 22
+  },
+  "n42k23": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 23
+  },
+  "n42k24": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 24
+  },
+  "n42k25": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 25
+  },
+  "n42k26": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 26
+  },
+  "n42k27": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 27
+  },
+  "n42k28": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 28
+  },
+  "n42k29": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 29
+  },
+  "n42k30": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 30
+  },
+  "n42k31": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 31
+  },
+  "n42k32": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 32
+  },
+  "n42k33": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 33
+  },
+  "n42k34": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 34
+  },
+  "n42k35": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 35
+  },
+  "n42k36": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 36
+  },
+  "n42k37": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 37
+  },
+  "n42k38": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 38
+  },
+  "n42k39": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 39
+  },
+  "n42k40": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 40
+  },
+  "n42k41": {
+   "kind": "qpcm",
+   "n": 42,
+   "k": 41
+  },
+  "n43k0": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 0
+  },
+  "n43k1": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 1
+  },
+  "n43k2": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 2
+  },
+  "n43k3": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 3
+  },
+  "n43k4": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 4
+  },
+  "n43k5": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 5
+  },
+  "n43k6": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 6
+  },
+  "n43k7": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 7
+  },
+  "n43k8": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 8
+  },
+  "n43k9": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 9
+  },
+  "n43k10": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 10
+  },
+  "n43k11": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 11
+  },
+  "n43k12": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 12
+  },
+  "n43k13": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 13
+  },
+  "n43k14": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 14
+  },
+  "n43k15": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 15
+  },
+  "n43k16": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 16
+  },
+  "n43k17": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 17
+  },
+  "n43k18": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 18
+  },
+  "n43k19": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 19
+  },
+  "n43k20": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 20
+  },
+  "n43k21": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 21
+  },
+  "n43k22": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 22
+  },
+  "n43k23": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 23
+  },
+  "n43k24": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 24
+  },
+  "n43k25": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 25
+  },
+  "n43k26": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 26
+  },
+  "n43k27": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 27
+  },
+  "n43k28": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 28
+  },
+  "n43k29": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 29
+  },
+  "n43k30": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 30
+  },
+  "n43k31": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 31
+  },
+  "n43k32": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 32
+  },
+  "n43k33": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 33
+  },
+  "n43k34": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 34
+  },
+  "n43k35": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 35
+  },
+  "n43k36": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 36
+  },
+  "n43k37": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 37
+  },
+  "n43k38": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 38
+  },
+  "n43k39": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 39
+  },
+  "n43k40": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 40
+  },
+  "n43k41": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 41
+  },
+  "n43k42": {
+   "kind": "qpcm",
+   "n": 43,
+   "k": 42
+  },
+  "n44k0": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 0
+  },
+  "n44k1": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 1
+  },
+  "n44k2": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 2
+  },
+  "n44k3": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 3
+  },
+  "n44k4": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 4
+  },
+  "n44k5": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 5
+  },
+  "n44k6": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 6
+  },
+  "n44k7": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 7
+  },
+  "n44k8": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 8
+  },
+  "n44k9": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 9
+  },
+  "n44k10": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 10
+  },
+  "n44k11": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 11
+  },
+  "n44k12": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 12
+  },
+  "n44k13": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 13
+  },
+  "n44k14": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 14
+  },
+  "n44k15": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 15
+  },
+  "n44k16": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 16
+  },
+  "n44k17": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 17
+  },
+  "n44k18": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 18
+  },
+  "n44k19": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 19
+  },
+  "n44k20": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 20
+  },
+  "n44k21": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 21
+  },
+  "n44k22": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 22
+  },
+  "n44k23": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 23
+  },
+  "n44k24": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 24
+  },
+  "n44k25": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 25
+  },
+  "n44k26": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 26
+  },
+  "n44k27": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 27
+  },
+  "n44k28": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 28
+  },
+  "n44k29": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 29
+  },
+  "n44k30": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 30
+  },
+  "n44k31": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 31
+  },
+  "n44k32": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 32
+  },
+  "n44k33": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 33
+  },
+  "n44k34": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 34
+  },
+  "n44k35": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 35
+  },
+  "n44k36": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 36
+  },
+  "n44k37": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 37
+  },
+  "n44k38": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 38
+  },
+  "n44k39": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 39
+  },
+  "n44k40": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 40
+  },
+  "n44k41": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 41
+  },
+  "n44k42": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 42
+  },
+  "n44k43": {
+   "kind": "qpcm",
+   "n": 44,
+   "k": 43
+  },
+  "n45k0": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 0
+  },
+  "n45k1": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 1
+  },
+  "n45k2": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 2
+  },
+  "n45k3": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 3
+  },
+  "n45k4": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 4
+  },
+  "n45k5": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 5
+  },
+  "n45k6": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 6
+  },
+  "n45k7": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 7
+  },
+  "n45k8": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 8
+  },
+  "n45k9": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 9
+  },
+  "n45k10": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 10
+  },
+  "n45k11": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 11
+  },
+  "n45k12": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 12
+  },
+  "n45k13": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 13
+  },
+  "n45k14": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 14
+  },
+  "n45k15": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 15
+  },
+  "n45k16": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 16
+  },
+  "n45k17": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 17
+  },
+  "n45k18": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 18
+  },
+  "n45k19": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 19
+  },
+  "n45k20": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 20
+  },
+  "n45k21": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 21
+  },
+  "n45k22": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 22
+  },
+  "n45k23": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 23
+  },
+  "n45k24": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 24
+  },
+  "n45k25": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 25
+  },
+  "n45k26": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 26
+  },
+  "n45k27": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 27
+  },
+  "n45k28": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 28
+  },
+  "n45k29": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 29
+  },
+  "n45k30": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 30
+  },
+  "n45k31": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 31
+  },
+  "n45k32": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 32
+  },
+  "n45k33": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 33
+  },
+  "n45k34": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 34
+  },
+  "n45k35": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 35
+  },
+  "n45k36": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 36
+  },
+  "n45k37": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 37
+  },
+  "n45k38": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 38
+  },
+  "n45k39": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 39
+  },
+  "n45k40": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 40
+  },
+  "n45k41": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 41
+  },
+  "n45k42": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 42
+  },
+  "n45k43": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 43
+  },
+  "n45k44": {
+   "kind": "qpcm",
+   "n": 45,
+   "k": 44
+  },
+  "n46k0": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 0
+  },
+  "n46k1": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 1
+  },
+  "n46k2": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 2
+  },
+  "n46k3": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 3
+  },
+  "n46k4": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 4
+  },
+  "n46k5": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 5
+  },
+  "n46k6": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 6
+  },
+  "n46k7": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 7
+  },
+  "n46k8": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 8
+  },
+  "n46k9": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 9
+  },
+  "n46k10": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 10
+  },
+  "n46k11": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 11
+  },
+  "n46k12": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 12
+  },
+  "n46k13": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 13
+  },
+  "n46k14": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 14
+  },
+  "n46k15": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 15
+  },
+  "n46k16": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 16
+  },
+  "n46k17": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 17
+  },
+  "n46k18": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 18
+  },
+  "n46k19": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 19
+  },
+  "n46k20": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 20
+  },
+  "n46k21": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 21
+  },
+  "n46k22": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 22
+  },
+  "n46k23": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 23
+  },
+  "n46k24": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 24
+  },
+  "n46k25": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 25
+  },
+  "n46k26": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 26
+  },
+  "n46k27": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 27
+  },
+  "n46k28": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 28
+  },
+  "n46k29": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 29
+  },
+  "n46k30": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 30
+  },
+  "n46k31": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 31
+  },
+  "n46k32": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 32
+  },
+  "n46k33": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 33
+  },
+  "n46k34": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 34
+  },
+  "n46k35": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 35
+  },
+  "n46k36": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 36
+  },
+  "n46k37": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 37
+  },
+  "n46k38": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 38
+  },
+  "n46k39": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 39
+  },
+  "n46k40": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 40
+  },
+  "n46k41": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 41
+  },
+  "n46k42": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 42
+  },
+  "n46k43": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 43
+  },
+  "n46k44": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 44
+  },
+  "n46k45": {
+   "kind": "qpcm",
+   "n": 46,
+   "k": 45
+  },
+  "n47k0": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 0
+  },
+  "n47k1": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 1
+  },
+  "n47k2": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 2
+  },
+  "n47k3": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 3
+  },
+  "n47k4": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 4
+  },
+  "n47k5": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 5
+  },
+  "n47k6": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 6
+  },
+  "n47k7": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 7
+  },
+  "n47k8": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 8
+  },
+  "n47k9": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 9
+  },
+  "n47k10": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 10
+  },
+  "n47k11": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 11
+  },
+  "n47k12": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 12
+  },
+  "n47k13": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 13
+  },
+  "n47k14": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 14
+  },
+  "n47k15": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 15
+  },
+  "n47k16": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 16
+  },
+  "n47k17": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 17
+  },
+  "n47k18": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 18
+  },
+  "n47k19": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 19
+  },
+  "n47k20": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 20
+  },
+  "n47k21": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 21
+  },
+  "n47k22": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 22
+  },
+  "n47k23": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 23
+  },
+  "n47k24": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 24
+  },
+  "n47k25": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 25
+  },
+  "n47k26": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 26
+  },
+  "n47k27": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 27
+  },
+  "n47k28": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 28
+  },
+  "n47k29": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 29
+  },
+  "n47k30": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 30
+  },
+  "n47k31": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 31
+  },
+  "n47k32": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 32
+  },
+  "n47k33": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 33
+  },
+  "n47k34": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 34
+  },
+  "n47k35": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 35
+  },
+  "n47k36": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 36
+  },
+  "n47k37": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 37
+  },
+  "n47k38": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 38
+  },
+  "n47k39": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 39
+  },
+  "n47k40": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 40
+  },
+  "n47k41": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 41
+  },
+  "n47k42": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 42
+  },
+  "n47k43": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 43
+  },
+  "n47k44": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 44
+  },
+  "n47k45": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 45
+  },
+  "n47k46": {
+   "kind": "qpcm",
+   "n": 47,
+   "k": 46
+  },
+  "n48k0": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 0
+  },
+  "n48k1": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 1
+  },
+  "n48k2": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 2
+  },
+  "n48k3": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 3
+  },
+  "n48k4": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 4
+  },
+  "n48k5": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 5
+  },
+  "n48k6": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 6
+  },
+  "n48k7": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 7
+  },
+  "n48k8": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 8
+  },
+  "n48k9": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 9
+  },
+  "n48k10": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 10
+  },
+  "n48k11": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 11
+  },
+  "n48k12": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 12
+  },
+  "n48k13": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 13
+  },
+  "n48k14": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 14
+  },
+  "n48k15": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 15
+  },
+  "n48k16": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 16
+  },
+  "n48k17": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 17
+  },
+  "n48k18": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 18
+  },
+  "n48k19": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 19
+  },
+  "n48k20": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 20
+  },
+  "n48k21": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 21
+  },
+  "n48k22": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 22
+  },
+  "n48k23": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 23
+  },
+  "n48k24": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 24
+  },
+  "n48k25": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 25
+  },
+  "n48k26": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 26
+  },
+  "n48k27": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 27
+  },
+  "n48k28": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 28
+  },
+  "n48k29": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 29
+  },
+  "n48k30": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 30
+  },
+  "n48k31": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 31
+  },
+  "n48k32": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 32
+  },
+  "n48k33": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 33
+  },
+  "n48k34": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 34
+  },
+  "n48k35": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 35
+  },
+  "n48k36": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 36
+  },
+  "n48k37": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 37
+  },
+  "n48k38": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 38
+  },
+  "n48k39": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 39
+  },
+  "n48k40": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 40
+  },
+  "n48k41": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 41
+  },
+  "n48k42": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 42
+  },
+  "n48k43": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 43
+  },
+  "n48k44": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 44
+  },
+  "n48k45": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 45
+  },
+  "n48k46": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 46
+  },
+  "n48k47": {
+   "kind": "qpcm",
+   "n": 48,
+   "k": 47
+  },
+  "n49k0": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 0
+  },
+  "n49k1": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 1
+  },
+  "n49k2": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 2
+  },
+  "n49k3": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 3
+  },
+  "n49k4": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 4
+  },
+  "n49k5": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 5
+  },
+  "n49k6": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 6
+  },
+  "n49k7": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 7
+  },
+  "n49k8": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 8
+  },
+  "n49k9": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 9
+  },
+  "n49k10": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 10
+  },
+  "n49k11": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 11
+  },
+  "n49k12": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 12
+  },
+  "n49k13": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 13
+  },
+  "n49k14": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 14
+  },
+  "n49k15": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 15
+  },
+  "n49k16": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 16
+  },
+  "n49k17": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 17
+  },
+  "n49k18": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 18
+  },
+  "n49k19": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 19
+  },
+  "n49k20": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 20
+  },
+  "n49k21": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 21
+  },
+  "n49k22": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 22
+  },
+  "n49k23": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 23
+  },
+  "n49k24": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 24
+  },
+  "n49k25": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 25
+  },
+  "n49k26": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 26
+  },
+  "n49k27": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 27
+  },
+  "n49k28": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 28
+  },
+  "n49k29": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 29
+  },
+  "n49k30": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 30
+  },
+  "n49k31": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 31
+  },
+  "n49k32": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 32
+  },
+  "n49k33": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 33
+  },
+  "n49k34": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 34
+  },
+  "n49k35": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 35
+  },
+  "n49k36": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 36
+  },
+  "n49k37": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 37
+  },
+  "n49k38": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 38
+  },
+  "n49k39": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 39
+  },
+  "n49k40": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 40
+  },
+  "n49k41": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 41
+  },
+  "n49k42": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 42
+  },
+  "n49k43": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 43
+  },
+  "n49k44": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 44
+  },
+  "n49k45": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 45
+  },
+  "n49k46": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 46
+  },
+  "n49k47": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 47
+  },
+  "n49k48": {
+   "kind": "qpcm",
+   "n": 49,
+   "k": 48
+  },
+  "n50k0": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 0
+  },
+  "n50k1": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 1
+  },
+  "n50k2": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 2
+  },
+  "n50k3": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 3
+  },
+  "n50k4": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 4
+  },
+  "n50k5": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 5
+  },
+  "n50k6": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 6
+  },
+  "n50k7": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 7
+  },
+  "n50k8": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 8
+  },
+  "n50k9": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 9
+  },
+  "n50k10": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 10
+  },
+  "n50k11": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 11
+  },
+  "n50k12": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 12
+  },
+  "n50k13": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 13
+  },
+  "n50k14": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 14
+  },
+  "n50k15": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 15
+  },
+  "n50k16": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 16
+  },
+  "n50k17": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 17
+  },
+  "n50k18": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 18
+  },
+  "n50k19": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 19
+  },
+  "n50k20": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 20
+  },
+  "n50k21": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 21
+  },
+  "n50k22": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 22
+  },
+  "n50k23": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 23
+  },
+  "n50k24": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 24
+  },
+  "n50k25": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 25
+  },
+  "n50k26": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 26
+  },
+  "n50k27": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 27
+  },
+  "n50k28": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 28
+  },
+  "n50k29": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 29
+  },
+  "n50k30": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 30
+  },
+  "n50k31": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 31
+  },
+  "n50k32": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 32
+  },
+  "n50k33": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 33
+  },
+  "n50k34": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 34
+  },
+  "n50k35": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 35
+  },
+  "n50k36": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 36
+  },
+  "n50k37": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 37
+  },
+  "n50k38": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 38
+  },
+  "n50k39": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 39
+  },
+  "n50k40": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 40
+  },
+  "n50k41": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 41
+  },
+  "n50k42": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 42
+  },
+  "n50k43": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 43
+  },
+  "n50k44": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 44
+  },
+  "n50k45": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 45
+  },
+  "n50k46": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 46
+  },
+  "n50k47": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 47
+  },
+  "n50k48": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 48
+  },
+  "n50k49": {
+   "kind": "qpcm",
+   "n": 50,
+   "k": 49
+  },
+  "n108k36": {
+   "kind": "qpcm",
+   "n": 108,
+   "k": 36
+  }
+ }
+}

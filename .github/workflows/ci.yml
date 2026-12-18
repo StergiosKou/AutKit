@@ -1,0 +1,235 @@
+# One complete portable build with the fast and medium test tiers; separate source/report checks.
+# Smoke jobs exercise Python-version and macOS ABI behavior without repeating
+# the full core panel. Extended suites and sanitizers have separate workflows.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+# Cancel superseded runs on the same ref to save CI minutes.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  source-checks:
+    uses: ./.github/workflows/source-checks.yml
+
+  correctness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install package (builds the development profile)
+        id: native
+        env:
+          PORTABLE: "1"
+        run: |
+          python -m pip install -U pip
+          timeout 900 python -m pip install -e '.[dev,bench,qiskit,stimflow]'
+          python -m pip check
+          autkit doctor --profile development
+
+      - name: Measure packed kernels on the host CPU
+        run: |
+          python -m benchmarking.bench_simd --widths 1,8,32,128 --iterations 500000 --repeats 5 --out-dir benchmarking/runs/simd
+          lscpu | sed -n '/^Model name:/p' | tee -a "$GITHUB_STEP_SUMMARY"
+          cat benchmarking/runs/simd/summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Fast and medium test tiers
+        if: ${{ !cancelled() && steps.native.outcome == 'success' }}
+        run: timeout 1500 make test-ci
+
+      - name: Benchmark smoke pass
+        if: ${{ !cancelled() && steps.native.outcome == 'success' }}
+        run: timeout 300 python -m benchmarking quick
+
+      - name: Exact inline order anchors
+        if: ${{ !cancelled() && steps.native.outcome == 'success' }}
+        run: timeout 60 python -m benchmarking.bench_backends --tier small
+
+      - name: CodeTables 28-32 qubit automorphism regression anchors
+        if: ${{ !cancelled() && steps.native.outcome == 'success' }}
+        run: |
+          timeout 120 python -m benchmarking.bench_quantum_codetables --corpus codetables \
+            --codes n28k1,n28k2,n28k14,n29k0,n29k2,n29k15,n30k2,n30k4,n31k0,n31k2,n31k3,n31k11,n32k0,n32k2,n32k3,n32k4,n32k5,n32k12 \
+            --low-weight-timeout-sec 1.0 --rank-aware-exit
+          timeout 120 python -m benchmarking.bench_classical_codetables \
+            --codes n28k14,n29k6,n30k6,n31k3,n31k16,n32k6,n32k17
+
+      - name: Remove regression scratch
+        if: always()
+        run: rm -rf benchmarking/runs
+
+  # A GitHub runner has AVX2 but not always AVX-512 with VPOPCNTDQ, and nothing else executes the x86 vector
+  # kernels: the portable-dispatch harnesses run under Intel SDE as an Ice Lake server, which advertises and
+  # emulates AVX-512, and must report every x86 backend as run.
+  x86-kernels-sde:
+    name: x86 AVX2 and AVX-512 kernels under Intel SDE
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SDE_DIR: sde-external-10.13.1-2026-07-28-lin
+      SDE_URL: https://downloadmirror.intel.com/924984/sde-external-10.13.1-2026-07-28-lin.tar.xz
+      SDE_SHA256: 94e97d623fec54385686e1e7ba65ebc9941748c05ee451423948334892bf2b50
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+
+      - name: Install Intel SDE
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/sde.tar.xz" "$SDE_URL"
+          echo "$SDE_SHA256  $RUNNER_TEMP/sde.tar.xz" | sha256sum -c -
+          tar -xJf "$RUNNER_TEMP/sde.tar.xz" -C "$RUNNER_TEMP"
+          # SDE attaches to the program through ptrace, which Ubuntu's yama restricts to descendants.
+          echo 0 | sudo tee /proc/sys/kernel/yama/ptrace_scope
+          echo "$RUNNER_TEMP/$SDE_DIR" >> "$GITHUB_PATH"
+
+      - name: Build the kernel harnesses at the portable baseline (runtime dispatch)
+        run: |
+          arch_flags="$(bash scripts/native_arch_flags.sh --portable g++)"
+          test "$arch_flags" = "-march=x86-64-v2"
+          mkdir -p build/sde
+          for harness in packed_simd_main css_logical_word_howell_main bz_last_level_main; do
+            g++ -std=c++17 -O2 -pthread $arch_flags -Isrc/cpp -Isrc/cpp/core \
+              "src/cpp/tests/$harness.cpp" -o "build/sde/$harness"
+          done
+
+      - name: Run them as an Ice Lake server (AVX-512 with VPOPCNTDQ)
+        run: |
+          set -o pipefail
+          timeout 1200 sde64 -icx -- build/sde/packed_simd_main | tee build/sde/packed_simd.out
+          grep -qx 'backends run: popcount scalar avx2 avx512; block support scalar avx2 avx512; byte pack scalar avx2 avx512' \
+            build/sde/packed_simd.out
+          timeout 600 sde64 -icx -- build/sde/css_logical_word_howell_main 200 | tee build/sde/howell.out
+          grep -qx 'byte scan backends run: scalar avx2 avx512' build/sde/howell.out
+          timeout 600 sde64 -icx -- build/sde/bz_last_level_main
+
+  # Python 3.11 gets the fast and medium tiers; these lanes cover the minimum version,
+  # another Python ABI and macOS without repeating the core compilation tests.
+  smoke:
+    name: smoke ${{ matrix.os }} py${{ matrix.python-version }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python-version: ["3.10", "3.12"]
+        include:
+          # Every other Linux lane compiles with GCC: the Python 3.12 lane builds its helpers with Clang.
+          - os: ubuntu-latest
+            python-version: "3.12"
+            cc: clang
+            cxx: clang++
+          # macOS requires a native extension and scalar/SIMD agreement.
+          - os: macos-latest
+            python-version: "3.12"
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      # The pure-Python install keeps these lanes fast; they build only the
+      # representative helpers below.
+      - name: Install package
+        env:
+          AUTKIT_PURE_PYTHON: "1"
+        run: |
+          python -m pip install -U pip
+          python -m pip install -e '.[dev]'
+          python -m pip check
+
+      - name: Build representative native helpers (Linux)
+        if: runner.os == 'Linux'
+        # nauty first: the public-API smoke imports every native extension.
+        env:
+          CC: ${{ matrix.cc || 'cc' }}
+          CXX: ${{ matrix.cxx || 'g++' }}
+          COMPILE: ${{ matrix.cc || 'cc' }}
+        run: |
+          "$CXX" --version | head -n 1
+          timeout 300 ./scripts/build_nauty.sh --mode auto --portable
+          timeout 600 make build-automorphisms build-python-native build-leon PORTABLE=1
+
+      - name: Install libomp (macOS)
+        if: runner.os == 'macOS'
+        uses: ./.github/actions/macos-libomp
+
+      - name: Build a native extension (macOS)
+        if: runner.os == 'macOS'
+        # Exercises the macOS universal2 linker-flag path. macOS
+        # runners lack GNU `timeout`, so this step is not wrapped in one.
+        run: CXXFLAGS=-Werror=pass-failed make build-python-native
+
+      - name: Bounded subprocess smoke
+        # The bounded call reads its memory budget from the native extension.
+        run: |
+          python -m pytest -q -m "" \
+            tests/runtime/test_binding_transport.py::test_bounded_transport_runs_on_supported_install
+
+      - name: Required native import (macOS)
+        if: runner.os == 'macOS'
+        # Import the low-weight extension so an architecture
+        # regression fails the lane.
+        run: |
+          python -c "import autkit._stern_ge_lw_native as m; assert hasattr(m, 'run_stern_ge_low_weight_packed'), 'stern packed entrypoint missing'; print('native stern extension OK:', m.__file__)"
+
+      - name: Scalar and native SIMD parity (macOS)
+        if: runner.os == 'macOS'
+        run: |
+          python -m pytest -q -m "" -k "native-explicit or portable-scalar" \
+            tests/native/test_cpp_simd_word_kernels.py::test_packed_kernels_match_bit_references_in_every_build
+
+      - name: Import + minimal install doctor smoke
+        # The minimal profile requires only the installed Python package and
+        # its declared dependencies, so this check is fatal on every platform.
+        run: |
+          python -c "import autkit; print('autkit stable API:', sorted(autkit.__all__))"
+          python -m autkit.console.doctor --profile minimal
+
+      - name: Public API and native low-weight smoke (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          timeout 60 python -m pytest -q -m "" \
+            tests/repository/test_public_api.py \
+            "tests/low_weight/test_low_weight_class_retention.py::test_small_completion_recovers_requested_classes[direct-sum-2-random-ge]" \
+            "tests/low_weight/test_low_weight_class_retention.py::test_small_completion_recovers_requested_classes[direct-sum-2-stern]" \
+            "tests/low_weight/test_low_weight_class_retention.py::test_small_completion_recovers_requested_classes[Steane-2-stern]"
+
+  # The default install on macOS: native build from a clean venv, every
+  # extension imported by `autkit doctor --profile development`, and the wheel
+  # tagged with the compiled architecture. macOS lacks GNU `timeout`; the job
+  # timeout bounds it.
+  macos-package:
+    name: macOS default native install
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - uses: ./.github/actions/macos-libomp
+
+      - name: Clean-venv install smoke
+        run: PYTHON=python scripts/install_smoke_clean_venv.sh

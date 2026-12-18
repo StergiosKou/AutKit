@@ -1,0 +1,86 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.coverage
+.coverage.*
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.venv/
+tmp/
+wheelhouse/
+.venv*/
+venv/
+env/
+.env
+.env.*
+.python-version
+.conda/
+.uv-cache/
+.ipynb_checkpoints/
+build/
+dist/
+htmlcov/
+pip-wheel-metadata/
+*.egg-info/
+
+# Credentials and keys
+*.pem
+*.key
+*.p12
+*.pfx
+.netrc
+.pypirc
+credentials*.json
+secrets*.json
+
+# Codeword stores written by examples and searches
+*.cw.npz
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Native build outputs
+bin/
+third_party/leon/desauto
+third_party/leon/desauto.nativebin
+third_party/leon/desauto.nativebin.candidate.*
+third_party/leon/inter
+third_party/leon/src/*.o
+third_party/leon/src/.flags.stamp
+third_party/leon/src/.autkit-build-key
+third_party/leon/src/desauto
+third_party/leon/src/inter
+# Other compiled Leon executables produced by `make` under third_party/leon/src/
+# (sources are *.c / *.h; ELF outputs do not belong in git).
+third_party/leon/src/cent
+third_party/leon/src/cjrndper
+third_party/leon/src/commut
+third_party/leon/src/compgrp
+third_party/leon/src/fndelt
+third_party/leon/src/generate
+third_party/leon/src/install
+third_party/leon/src/orbdes
+third_party/leon/src/orblist
+third_party/leon/src/randobj
+third_party/leon/src/setstab
+third_party/leon/src/stamp-h1
+third_party/leon/src/wtdist
+src/autkit/_*_native*.so
+src/autkit/_*_native*.pyd
+
+# Scratch files; safe to delete.
+*.tmp
+*.log
+
+# Only curated benchmark data belongs under benchmarking/reference/.
+benchmarking/runs/
+
+# Local nauty build trees (do not ship / do not commit)
+third_party/local/
+third_party/src/

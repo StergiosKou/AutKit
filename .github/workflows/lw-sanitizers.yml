@@ -1,0 +1,75 @@
+name: Low-weight random-GE and worker-pool sanitizers
+
+on:
+  # Release verification calls this workflow for tag and manual runs.
+  workflow_call:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "src/cpp/core/**"
+      - "src/cpp/bindings/nb_automorphisms.cpp"
+      - "src/cpp/bindings/nb_stern_ge_lw.cpp"
+      - "src/cpp/tests/**"
+      - "src/autkit/automorphism/automorphism_finder.py"
+      - "src/autkit/low_weight/**"
+      - "tests/low_weight/**"
+      - "tests/native/**"
+      - "Makefile"
+      - ".github/workflows/lw-sanitizers.yml"
+      - ".github/workflows/release-verification.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lw-sanitizers-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  asan-ubsan:
+    name: ASan+UBSan (random-GE/Stern)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ASAN_OPTIONS: detect_leaks=0:halt_on_error=1
+      UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build every C++ harness under ASan+UBSan
+        run: make build-sanitized-cpp-tests LW_SANITIZE=asan
+
+      - name: Run every C++ harness (stress, SIMD, I/O, exceptions) under ASan+UBSan
+        run: timeout 900 make sanitize-cpp-tests LW_SANITIZE=asan
+
+  tsan:
+    name: TSan (random-GE/Stern)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TSAN_OPTIONS: halt_on_error=1
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build every C++ harness under TSan
+        run: make build-sanitized-cpp-tests LW_SANITIZE=tsan
+
+      - name: Run every C++ harness under TSan
+        run: timeout 900 make sanitize-cpp-tests LW_SANITIZE=tsan
+
+  valgrind:
+    name: valgrind memcheck (C++ harnesses)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install valgrind
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends valgrind
+
+      # Uninstrumented -O1 -g build (ASan and valgrind cannot share a binary);
+      # small stress inputs because memcheck serialises threads.
+      - name: Run every C++ harness under memcheck
+        run: >-
+          timeout 1500 make sanitize-cpp-tests LW_SANITIZE=valgrind
+          RANDOM_GE_STRESS_REPETITIONS=1 RANDOM_GE_STRESS_TRIALS=8

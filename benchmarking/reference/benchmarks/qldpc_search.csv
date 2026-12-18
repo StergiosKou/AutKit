@@ -1,0 +1,8 @@
+family,code,case,n,k,action,tanner_graph_order,code_order,stern_order,default_group_scope,tanner_graph_sec,heuristic_ge_sec,heuristic_stern_sec
+qgpu,"[[24,8]]",n24_k8_d3,24,8,three-block,96,384,384,full-code-group,0.001502,0.010823,0.011261
+qgpu,"[[40,8]]",n40_k8_d5,40,8,three-block,80,160,160,full-code-group,0.012891,0.018130,0.020253
+tanner,"[[36,8]]",n36_k8,36,8,two-block,32,4608,4608,complete-two-block-group,0.001578,0.010492,0.011314
+tanner,"[[72,8]]",n72_k8,72,8,two-block,8,96,96,complete-two-block-group,0.008906,0.018005,0.013578
+tanner,"[[108,2]]",n108_k2,108,2,two-block,3,24,24,complete-two-block-group,0.012248,0.030831,0.020878
+tanner,"[[216,4]]",n216_k4,216,4,two-block,6,18,18,complete-two-block-group,0.011051,0.082186,0.046566
+tanner,"[[648,10]]",n648_k10,648,10,two-block,1,2,2,complete-two-block-group,0.017779,0.579753,0.351802

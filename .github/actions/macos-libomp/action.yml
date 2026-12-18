@@ -1,0 +1,11 @@
+name: Install libomp (macOS)
+description: Install Homebrew libomp for the OpenMP native build on a macOS runner.
+runs:
+  using: composite
+  steps:
+    - name: Install libomp
+      shell: bash
+      # The runner image's aws/tap can make every brew command fail; it is not needed here.
+      run: |
+        brew untap aws/tap >/dev/null 2>&1 || true
+        brew install libomp || true

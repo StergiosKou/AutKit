@@ -1,0 +1,177 @@
+{
+ "description": "Directed-tile CSS codes (maintainer construction). Case names encode the tile directions, w, M, N, n, k, dx and dz; group is biased, uniform, uniform_smaller, small_examples or direct.",
+ "source": "maintainer-produced",
+ "licence": "repository MIT licence",
+ "cases": {
+  "nesen_w5_M1_N1_n18_k2_dx3_dz2": {
+   "kind": "css",
+   "group": "small_examples",
+   "n": 18,
+   "k": 2,
+   "dx": 3,
+   "dz": 2,
+   "aut_order": 512,
+   "aut_order_scope": "full"
+  },
+  "n2esen2_w7_M1_N1_n24_k4_dx3_dz3": {
+   "kind": "css",
+   "group": "small_examples",
+   "n": 24,
+   "k": 4,
+   "dx": 3,
+   "dz": 3,
+   "aut_order": 512,
+   "aut_order_scope": "full"
+  },
+  "n2e2se2n2_w9_M1_N3_n52_k10_dx3_dz3": {
+   "kind": "css",
+   "group": "direct",
+   "n": 52,
+   "k": 10,
+   "dx": 3,
+   "dz": 3,
+   "aut_order": 2,
+   "aut_order_scope": "uncertified"
+  },
+  "n2esen2_w7_M3_N3_n60_k4_dx5_dz5": {
+   "kind": "css",
+   "group": "small_examples",
+   "n": 60,
+   "k": 4,
+   "dx": 5,
+   "dz": 5
+  },
+  "n2e2sese2n2_w11_M2_N6_n104_k14_dx6_dz6": {
+   "kind": "css",
+   "group": "direct",
+   "n": 104,
+   "k": 14,
+   "dx": 6,
+   "dz": 6,
+   "aut_order": 2,
+   "aut_order_scope": "uncertified"
+  },
+  "n2e2se2n2_w9_M3_N6_n115_k10_dx5_dz5": {
+   "kind": "css",
+   "group": "direct",
+   "n": 115,
+   "k": 10,
+   "dx": 5,
+   "dz": 5,
+   "aut_order": 2,
+   "aut_order_scope": "uncertified"
+  },
+  "ne2nwn3wne2n_w13_M8_N2_n130_k16_dx8_dz8": {
+   "kind": "css",
+   "group": "uniform_smaller",
+   "n": 130,
+   "k": 16,
+   "dx": 8,
+   "dz": 8
+  },
+  "n2e2se2n2_w9_M4_N8_n162_k10_dx6_dz6": {
+   "kind": "css",
+   "group": "uniform_smaller",
+   "n": 162,
+   "k": 10,
+   "dx": 6,
+   "dz": 6
+  },
+  "n2e2se3se2n2_w13_M2_N11_n167_k20_dx8_dz8": {
+   "kind": "css",
+   "group": "uniform_smaller",
+   "n": 167,
+   "k": 20,
+   "dx": 8,
+   "dz": 8
+  },
+  "n2e2sese2n2_w11_M3_N11_n182_k14_dx10_dz10": {
+   "kind": "css",
+   "group": "uniform_smaller",
+   "n": 182,
+   "k": 14,
+   "dx": 10,
+   "dz": 10
+  },
+  "n2e2se2n2_w9_M5_N10_n217_k10_dx7_dz7": {
+   "kind": "css",
+   "group": "uniform_smaller",
+   "n": 217,
+   "k": 10,
+   "dx": 7,
+   "dz": 7
+  },
+  "n2e2se3se2n2_w13_M3_N15_n248_k20_dx11_dz11": {
+   "kind": "css",
+   "group": "uniform",
+   "n": 248,
+   "k": 20,
+   "dx": 11,
+   "dz": 11
+  },
+  "nesen_w5_M22_N3_n259_k2_dx37_dz4": {
+   "kind": "css",
+   "group": "biased",
+   "n": 259,
+   "k": 2,
+   "dx": 37,
+   "dz": 4
+  },
+  "n2esen2_w7_M22_N3_n269_k4_dx28_dz5": {
+   "kind": "css",
+   "group": "biased",
+   "n": 269,
+   "k": 4,
+   "dx": 28,
+   "dz": 5
+  },
+  "n2e2sese2n2_w11_M5_N16_n323_k14_dx15_dz15": {
+   "kind": "css",
+   "group": "uniform",
+   "n": 323,
+   "k": 14,
+   "dx": 15,
+   "dz": 15
+  },
+  "n2e2se2n2_w9_M7_N14_n351_k10_dx9_dz9": {
+   "kind": "css",
+   "group": "uniform",
+   "n": 351,
+   "k": 10,
+   "dx": 9,
+   "dz": 9
+  },
+  "n2esen2_w7_M11_N11_n364_k4_dx13_dz13": {
+   "kind": "css",
+   "group": "uniform",
+   "n": 364,
+   "k": 4,
+   "dx": 13,
+   "dz": 13
+  },
+  "n2e2se2n2_w9_M19_N4_n365_k10_dx31_dz4": {
+   "kind": "css",
+   "group": "biased",
+   "n": 365,
+   "k": 10,
+   "dx": 31,
+   "dz": 4
+  },
+  "n2e2sese2n2_w11_M12_N13_n537_k14_dx35_dz12": {
+   "kind": "css",
+   "group": "biased",
+   "n": 537,
+   "k": 14,
+   "dx": 35,
+   "dz": 12
+  },
+  "n2e3sese3n2_w13_M16_N9_n611_k20_dx84_dz7": {
+   "kind": "css",
+   "group": "biased",
+   "n": 611,
+   "k": 20,
+   "dx": 84,
+   "dz": 7
+  }
+ }
+}
