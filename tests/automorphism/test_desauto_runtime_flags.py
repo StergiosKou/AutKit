@@ -143,7 +143,7 @@ def test_no_block_rows_below_two_blocks_per_coordinate() -> None:
 
 @requires_backends
 def test_an_inheritable_caller_descriptor_never_reaches_leon(tmp_path: Path) -> None:
-    """The Desauto supervisor closes every descriptor but its own two, not only those open when it was read."""
+    """An inheritable descriptor the caller holds is closed before Leon's desauto runs: the supervisor keeps only its own two."""
     import fcntl
 
     held = os.open(os.devnull, os.O_RDONLY)

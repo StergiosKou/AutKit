@@ -6,7 +6,7 @@ finds. Each cell records the median time over --repeats, the group order,
 its scope and the status. A certified order must equal the panel's full
 reference order, or be a multiple of an uncertified one. Four small quantum
 codes also get a two-block control whose order is checked by exhaustive
-search. Errors and wrong orders fail the run; timeouts alone do not.
+search. Errors and wrong orders fail the run; timeouts do not.
 
 --tier picks the panel (each tier includes the smaller ones), --code and
 --family pick codes by name. --isolate runs every call in a fresh process

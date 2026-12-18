@@ -500,7 +500,7 @@ def refuse_unrunnable_sampler(
     whether or not a certification attempt or the rowspace enumeration would
     answer it first. The checks the samplers make only when they search apply
     `above_enumeration` (the rank is above the rowspace enumeration's): a
-    request the enumeration answers is not refused. Random-GE's rank-aware
+    request the enumeration answers is accepted. Random-GE's rank-aware
     exit without stability batches is refused at every rank, as the sampler
     does. A sampler with no stop at all is `refuse_stopless_sampler`'s.
     """

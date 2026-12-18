@@ -236,8 +236,8 @@ static void resolve_stern_memory_controls(SternConfig &cfg) {
 // months of match processing before the first evaluation returns, so no
 // timeout can turn such a configuration into a result.  The bound sits about
 // three orders of magnitude above the largest estimate the Stern lanes produce
-// on the benchmark grid (about 1.3e12 matches); the refusal is for
-// configurations that are infeasible, not merely expensive.
+// on the benchmark grid (about 1.3e12 matches), so it refuses only infeasible
+// configurations; expensive ones still run.
 static constexpr double kSternDefaultPqFeasibilityBound = 1e15;
 
 // Same convention as resolve_stern_memory_controls: a positive request is

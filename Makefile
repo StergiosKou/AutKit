@@ -36,9 +36,10 @@ PROFILE ?= development
 # - PORTABLE=1 replaces host tuning with a baseline ISA (x86-64-v2 on x86-64).
 # - OPENMP=1 enables OpenMP flags and auto-detects Homebrew libomp on macOS.
 PORTABLE ?= 0
-# PORTABLE is a correctness promise, not merely a request to omit our default
-# tuning flags. Set this escape only for an explicitly non-redistributable
-# diagnostic build whose externally supplied flags are intentionally unsafe.
+# PORTABLE=1 drops our default tuning flags and fails the build when any
+# supplied flag would tie the binaries to the build host. Set
+# ALLOW_UNSAFE_PORTABLE_FLAGS=1 only for a diagnostic build that is never
+# redistributed.
 ALLOW_UNSAFE_PORTABLE_FLAGS ?= 0
 # Redistributable ISA baseline used by PORTABLE=1 (x86-64-v2 on x86-64).
 ifeq ($(origin PORTABLE_ARCH_CXXFLAGS),undefined)
@@ -181,8 +182,8 @@ NB_COMMON_CXXFLAGS := $(CXXFLAGS) -fvisibility=hidden -DNB_COMPACT_ASSERTIONS -f
 # upstream; the autkit kernels keep strict aliasing.
 NB_RUNTIME_CXXFLAGS := $(NB_COMMON_CXXFLAGS) -fno-strict-aliasing
 # Evaluate the portability promise only after every compiler/linker channel is
-# defined.  Otherwise a late default (notably Python's LDSHARED flags or graph
-# include/library flags) can escape the check even though it reaches a recipe.
+# defined.  Otherwise a late default (such as Python's LDSHARED flags or the
+# graph include and library flags) can escape the check while reaching a recipe.
 PORTABLE_FLAG_INPUT := $(strip $(CXX) $(CPPFLAGS) $(BASE_CXXFLAGS) $(ARCH_CXXFLAGS) $(CXXFLAGS) $(PRODUCTION_CXXFLAGS) $(LDFLAGS) $(LDLIBS) $(PY_LDSHARED_FLAGS) $(PY_INCLUDE_FLAGS) $(NB_INCLUDE_FLAGS) $(GRAPH_AUT_INCLUDE_FLAGS) $(GRAPH_AUT_LIBS))
 ifeq ($(PORTABLE),1)
 ifneq ($(ALLOW_UNSAFE_PORTABLE_FLAGS),1)
@@ -926,7 +927,7 @@ $(LOGICAL_GROUP_NB_EXT): FORCE_NB_LINK $(LOGICAL_GROUP_NB_OBJ) $(NB_COMBINED_OBJ
 
 clean:
 	rm -f $(AUTOMORPHISMS_BIN) $(GRAPH_AUT_BIN) $(CSS_LOGICAL_DIAG_BIN) $(CSS_LOGICAL_DEPTH1_BIN) $(CSS_LOGICAL_COMM_BIN) $(STERN_GE_LW_BIN)
-	@# Native extensions for every interpreter version, not only the current $(PY_EXT_SUFFIX).
+	@# The native extensions of every interpreter version.
 	rm -f src/autkit/_*_native*.so src/autkit/_*_native*.pyd src/autkit/_*_native*.dylib
 	rm -rf $(NB_BUILD_DIR)
 	rm -rf build dist src/autkit.egg-info

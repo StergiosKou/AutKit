@@ -234,7 +234,7 @@ def test_compact_quotient_generates_same_422_logical_module(monkeypatch, level: 
     assert compact["logical_action_representation"] == "parity_phase_v1"
     # The small exact-kernel path builds the orbit internally but returns no v_list.
     assert compact["materialized_logical_orbit"] is False and compact["V"].shape[0] == 0
-    if level >= 2:  # compact K_M and K_L match the dense quotient, not just its action span
+    if level >= 2:  # compact K_M and K_L equal the dense ones entry for entry
         assert np.array_equal(compact["K_L"], dense["K_L"])
         assert np.array_equal(compact["K_M"], dense["K_M"])
 
@@ -312,7 +312,7 @@ def test_16_10_2_cross_level_quotient_keeps_one_level3_generator(monkeypatch, he
 
 
 def test_css_logical_kernels_run_killable_under_a_deadline() -> None:
-    """Kernel work grows with the level and logical dimension, not only the width: a deadline selects the helper."""
+    """Under a deadline the kernels run in the killable helper at every level: their work grows with the level and logical dimension."""
     _require_backends()
     if not (_resolves("css_logical_comm") and _resolves("css_logical_diag")):
         pytest.skip("css_logical helpers not built")

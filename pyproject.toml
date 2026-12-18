@@ -165,7 +165,7 @@ pythonpath = [".", "src", "tests"]
 addopts = ["-m", "not slow and not medium"]
 markers = [
     "medium: takes 5 s or more; `make test-medium`, included in CI via `make test-ci`",
-    "slow: takes 30 s or more, or builds a whole native component; `make test-slow`, nightly/manual release verification",
+    "slow: takes 30 s or more, or builds a whole native component; `make test-slow`, included in release verification",
 ]
 norecursedirs = [
     "tmp",

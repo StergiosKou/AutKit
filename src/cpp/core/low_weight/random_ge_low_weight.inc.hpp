@@ -2210,10 +2210,10 @@ struct RandomGeMemoryPreflight {
   std::uint64_t pair_scan_planned_bytes = 0U;
 };
 
-// Conservative live-set planner for the randomized GE lane.  The retained
-// row budget alone is not a memory plan: width-indexed bucket/scheduler state,
-// packed RREF scratch and per-worker permutation/regroup buffers are live
-// before a retained row is materialized.  Plan
+// Conservative live-set planner for the randomized GE lane.  Besides the
+// retained rows, width-indexed bucket and scheduler state, packed RREF scratch
+// and per-worker permutation and regroup buffers are live before a retained
+// row is materialized.  Plan
 // those allocations first, reduce parallelism to the largest safe width, then
 // spend only the remaining bytes on retained rows.
 // The pair pass's plan for a search of the independent rows `basis` (pair_scan.hpp): its gate on the search's shape

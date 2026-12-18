@@ -5,7 +5,7 @@ One Desauto automorphism search feeds `find_code_gates` and
 for the automorphism and fold gates together; codes with n >= 4 also run an all-pairs embedded search.
 `--membership` adds logical-gate membership queries. `--clifford-k` adds full
 Sp(2k,2) and local Sp(2,2)^k control groups. Errors, failed or partial calls
-and wrong checked answers fail the run; timeouts alone do not.
+and wrong checked answers fail the run; timeouts do not.
 
     python -m benchmarking.bench_gates --code steane_7_1_3 --clifford-k 1,2,4,8
     python -m benchmarking.bench_gates --code qgpu/n24_k8_d3 --membership

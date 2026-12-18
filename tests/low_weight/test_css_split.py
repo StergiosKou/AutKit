@@ -1773,7 +1773,7 @@ def test_rank_only_defect_matches_full_decomposition_exhaustively_and_randomly()
     ],
 )
 def test_each_zero_budget_yields_the_within_this_budget_wording(field: str, value: object) -> None:
-    """The WORDING is the contract, not merely a false result."""
+    """Each zero budget returns a miss whose reason carries the within-this-budget wording."""
     detection = detect_lc_css_axis_maps(_scrambled_steane(), seed=SEED, budget=LcCssBudget(**{field: value}))
     assert detection.found is False, (field, detection.stats)
     reason = str(detection.stats["miss_reason"])

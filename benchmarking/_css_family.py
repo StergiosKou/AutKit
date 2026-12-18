@@ -259,8 +259,8 @@ def backend_row(
 
     Errors, inconsistent repeats, differing backend orders and no successful
     backend fail the row. A full reference order must match; an uncertified
-    reference order must divide the returned order. Timeouts alone do not
-    fail a row when another backend succeeds.
+    reference order must divide the returned order. A timeout does not fail
+    a row when another backend succeeds.
     """
     code = css(f"{family}/{case}")
     row: dict[str, Any] = {"code": f"[[{meta['n']},{meta['k']}]]", "case": case, "n": meta["n"], "k": meta["k"]}

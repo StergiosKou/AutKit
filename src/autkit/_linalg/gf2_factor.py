@@ -203,7 +203,7 @@ class _ImmutableByteChunks:
         return state.digest()
 
     def content_equals(self, other: _ImmutableByteChunks | bytes | memoryview) -> bool:
-        """Compare exact bytes; a digest match alone is never authoritative."""
+        """Compare the exact bytes: equal digests do not prove equal contents."""
         if isinstance(other, _ImmutableByteChunks):
             if self._chunks == other._chunks:
                 return True
