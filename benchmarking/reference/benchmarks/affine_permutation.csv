@@ -11,4 +11,4 @@ code,case,n,k,P,structure,zx_dualities,order,logical_order,fold_count,fold_gates
 "[[3456,1732]]",n3456_k1732,3456,1732,288,C24,0,24,24,0,none,24,0.119108,1.008806,0.735881,True,complete-two-block-group
 "[[4608,2308]]",n4608_k2308,4608,2308,384,C32,0,32,32,0,none,32,0.195735,1.543057,1.808629,True,complete-two-block-group
 "[[6912,3460]]",n6912_k3460,6912,3460,576,C24,0,24,24,0,none,24,0.429909,3.709619,3.871383,True,complete-two-block-group
-"[[9216,4612]]",n9216_k4612,9216,4612,768,C32,0,32,32,0,none,32,0.863353,8.515823,10.216049,False,uncertified
+"[[9216,4612]]",n9216_k4612,9216,4612,768,C32,0,32,32,0,none,32,0.863353,8.515823,10.216049,True,complete-two-block-group

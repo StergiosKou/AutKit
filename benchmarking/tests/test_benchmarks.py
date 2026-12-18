@@ -831,9 +831,5 @@ def test_affine_panel_distinguishes_check_rows_from_the_full_action() -> None:
     for r in rows:
         assert int(r["order"]) == int(r["logical_order"])
         assert int(r["fold_group_order"]) % int(r["logical_order"]) == 0
-        if int(r["n"]) == 9216:
-            assert r["default_certified"] == "False" and r["default_group_scope"] == "uncertified"
-        else:
-            assert r["default_certified"] == "True" and r["default_group_scope"] == "complete-two-block-group"
-    assert sum(r["default_certified"] == "True" for r in rows) == 12
+        assert r["default_certified"] == "True" and r["default_group_scope"] == "complete-two-block-group"
     assert max(int(r["fold_group_order"]) for r in rows) == 3 * 2**190

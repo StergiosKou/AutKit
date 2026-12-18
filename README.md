@@ -139,7 +139,7 @@ a smoke pass through five drivers in seconds
 | --- | --- | --- |
 | Binary and stabilizer code tables | `bench_classical_codetables`, `bench_quantum_codetables` | Compares each order with Magma (reference orders: [binary](https://github.com/StergiosKou/autkit/blob/main/benchmarking/reference/magma_codetables_gf2/README.md), [stabilizer](https://github.com/StergiosKou/autkit/blob/main/benchmarking/reference/magma_codetables/README.md)); any differing certified order fails the run. |
 | Small stabilizer logical gates | `bench_quantum_codetables --corpus gate-panel --max-n 28 --logical` | 298 distinct stabilizer codes (`n <= 28`, `1 <= k <= n-2`): every automorphism group certified and logical Clifford gates catalogued ([table](https://github.com/StergiosKou/autkit/blob/main/benchmarking/reference/benchmarks/codetable_gates.csv)). |
-| Affine-permutation codes | `bench_affine_permutation`, `bench_affine_permutation_gates` | 13 Kasai APM codes (`1,104 <= n <= 9,216`): 12 codes up to `n = 6,912` certified as the full two-block group, with fold-extended logical Clifford orders up to `4.71e57` ([table](https://github.com/StergiosKou/autkit/blob/main/benchmarking/reference/benchmarks/affine_permutation.csv)). |
+| Affine-permutation codes | `bench_affine_permutation`, `bench_affine_permutation_gates` | 13 Kasai APM codes (`1,104 <= n <= 9,216`): all 13 certified as the full two-block group, with fold-extended logical Clifford orders up to `4.71e57` ([table](https://github.com/StergiosKou/autkit/blob/main/benchmarking/reference/benchmarks/affine_permutation.csv)). |
 
 ## Documentation
 

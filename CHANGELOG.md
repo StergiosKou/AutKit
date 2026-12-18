@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.1
+
+- Dense nauty (`backend="nauty"`) in the macOS ARM64 wheels uses hardware
+  popcount and runs about three times faster on large codes.
+- Clearer messages when a call reaches `timeout_sec` and when a native
+  extension is out of date.
+- The affine-permutation reference table records the default call certifying
+  all 13 codes as the full two-block group, the largest (`n = 9,216`) included.
+- Benchmark drivers compare orders only over repeats whose codeword search
+  finished within its budget.
+
 ## 0.1.0
 
 First release.

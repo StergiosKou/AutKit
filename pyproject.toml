@@ -13,7 +13,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "autkit"
-version = "0.1.0"
+version = "0.1.1"
 description = "Automorphism finding, code isomorphism, and logical Clifford analysis for classical and quantum codes."
 readme = "README.md"
 requires-python = ">=3.10"
