@@ -9,11 +9,12 @@ from _test_paths import ROOT
 
 
 def _reference():
+    saved = list(sys.path)
     sys.path.insert(0, str(ROOT / "tools"))
     try:
         return importlib.import_module("generate_cli_reference")
     finally:
-        sys.path.remove(str(ROOT / "tools"))
+        sys.path[:] = saved  # the generator also puts src/ first
 
 
 def test_cli_reference_matches_the_help() -> None:

@@ -25,11 +25,12 @@ _SIGNATURE = re.compile(
 
 
 def _generator() -> ModuleType:
+    saved = list(sys.path)
     sys.path.insert(0, str(ROOT / "tools"))
     try:
         return importlib.import_module("generate_api_reference")
     finally:
-        sys.path.remove(str(ROOT / "tools"))
+        sys.path[:] = saved  # the generator also puts src/ first
 
 
 def _public() -> dict[str, object]:

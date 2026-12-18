@@ -67,4 +67,6 @@ def test_a_reached_timer_says_so_and_what_the_result_holds() -> None:
     )
     assert result["status"] == "timeout"
     assert result["raw"]["message"].startswith("timeout_sec=4 was reached before the search finished")
-    assert result["automorphisms"]["group_scope"] == "uncertified"
+    # The group found before the timer, labelled uncertified; a timer reached before any group leaves no scope.
+    group = result["automorphisms"]
+    assert group["group_scope"] == ("uncertified" if group["order"] is not None else None)

@@ -102,8 +102,8 @@ def call_native_extension(fn: Callable[..., object], /, *args: object, extension
         if "incompatible function arguments" in str(exc):
             raise StaleNativeExtensionError(
                 f"native extension {extension_name!r} rejected these arguments. If it was built "
-                f"from a different source tree it is stale -- {NATIVE_REBUILD_HINT}; if rebuilding "
-                f"does not help, this is a call-site bug. Original error: {exc}"
+                f"from a different source tree it is stale -- {NATIVE_REBUILD_HINT}; if that does "
+                f"not help, this is a call-site bug. Original error: {exc}"
             ) from exc
         raise
 

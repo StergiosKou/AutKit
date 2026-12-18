@@ -863,7 +863,8 @@ def _timeout_message(timeout_sec: float | None, detail: object = None) -> str:
     """The message of a timed-out call: the timer it reached, what it returns, and the engine's own words."""
     text = (
         f"timeout_sec={float(timeout_sec or 0.0):g} was reached before the search finished; the result holds the "
-        "verified group found so far (scope uncertified), or none; pass a longer timeout_sec, or none, to finish"
+        "verified group found so far (scope uncertified), if any; pass a longer timeout_sec, or timeout_sec=None, "
+        "to finish"
     )
     return f"{text} ({detail})" if isinstance(detail, str) and detail else text
 
