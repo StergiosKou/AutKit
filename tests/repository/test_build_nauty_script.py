@@ -39,23 +39,6 @@ def _native_nauty_cflags() -> str:
     return f"-O3 -DNDEBUG -fPIC {flags}".rstrip()
 
 
-@cache
-def _portable_arch_flags(target: str | None = None) -> str:
-    """The portable baseline `native_arch_flags.sh --portable` gives `target`, by default the host compiler's."""
-    env = {k: v for k, v in os.environ.items() if k != "AUTKIT_COMPILER_TARGET"}
-    if target is not None:
-        env["AUTKIT_COMPILER_TARGET"] = target
-    return subprocess.run(
-        ["bash", str(ROOT / "scripts" / "native_arch_flags.sh"), "--portable", shutil.which("cc") or "cc"],
-        cwd=ROOT,
-        env=env,
-        check=True,
-        capture_output=True,
-        text=True,
-        timeout=30,
-    ).stdout.strip()
-
-
 def _valid_nauty_stub_source(wordsize: int) -> str:
     return textwrap.dedent(
         f"""\
@@ -92,10 +75,7 @@ def _write_stamp(
         return hashlib.sha256(path.read_bytes()).hexdigest()
 
     if requested_flags is None:
-        if mode in {"portable", "portable-custom"}:
-            requested_flags = f"-O3 -DNDEBUG -fPIC {_portable_arch_flags()}".rstrip()
-        else:
-            requested_flags = _native_nauty_cflags()
+        requested_flags = "-O3 -DNDEBUG -fPIC" if mode in {"portable", "portable-custom"} else _native_nauty_cflags()
     lines = (
         "schema=autkit-nauty-artifacts-v4",
         f"mode={mode}",
@@ -312,11 +292,9 @@ def test_source_mode_uses_effective_flags_and_stages_requested_wordsize(
     target: str | None,
 ) -> None:
     if portable:
-        expected_mode = "portable"
-        arch = _portable_arch_flags(str(target))
-        expected_flags = f"-O3 -DNDEBUG -fPIC {arch}".rstrip()
-        # nauty keeps hardware popcount on the x86-64-v2 baseline and on Apple arm64 only.
-        keeps_popcnt = bool({"-march=x86-64-v2", "-mpopcnt"} & set(arch.split())) or "-apple-" in str(target)
+        expected_mode, expected_flags = "portable", "-O3 -DNDEBUG -fPIC"
+        # Of the portable targets, only Apple arm64 keeps nauty's hardware popcount.
+        keeps_popcnt = "-apple-" in str(target)
     else:
         expected_mode, expected_flags = "native", _native_nauty_cflags()
     td_path = tmp_path
